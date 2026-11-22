@@ -86,7 +86,7 @@
     },
     {
       "id": "st05",
-      "status": "planned",
+      "status": "superseded",
       "channel": "instagram",
       "dueAt": "2026-11-19T11:00:00-08:00",
       "file": "assets/social/send-this/st05-hosting-list.png",
@@ -104,11 +104,12 @@
         "rounds": 1,
         "read": "send this to the friend hosting Thanksgiving with no list; it's a week away",
         "fixed": []
-      }
+      },
+      "note": "Never drafted (routine interrupted); superseded by the Thanksgiving carts campaign. Frame kept for a later year."
     },
     {
       "id": "st06",
-      "status": "planned",
+      "status": "superseded",
       "channel": "instagram",
       "dueAt": "2026-11-29T11:00:00-08:00",
       "file": "assets/social/send-this/st06-turkey-sunday.png",
@@ -126,7 +127,8 @@
         "rounds": 1,
         "read": "send this to the friend still eating Thanksgiving turkey on Sunday",
         "fixed": []
-      }
+      },
+      "note": "Never drafted (routine interrupted); superseded by the Thanksgiving carts campaign. Frame kept for a later year."
     }
   ]
 }

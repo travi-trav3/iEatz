@@ -135,3 +135,9 @@ One entry per note or idea, newest last. Format:
   copy; a circle on cheese under "nobody roasted a bird" next to a turkey-breast card; three unrelated
   gags on the THANKFUL frame; bananas circled as "the whole dinner". F-022 written from the last three.
 - P2 and I3 were published by hand at 17:02 and 17:06 PT; go-live pings posted in #social at his request.
+
+## 2026-11-22 · Sunday routine (third run since Nov 8)
+- The Nov 8 and Nov 15 runs were each interrupted at the first Buffer `create_post` (approval left open, worker restarted). One draft went through (p16 haul pin, Nov 20 20:04 PT); Travis moved it to Mon Nov 30 12:10 PT and scheduled it.
+- Meanwhile a separate session built the Thanksgiving carts campaign with Travis (Nov 19 to 21, `reference/THANKSGIVING-HANDOFF.md`), which owns Nov 19 to 29. The rest of nov-16-29 (9 pins, o27-ig) and send-this st05/st06 are marked `superseded`, never drafted; frames stay in assets.
+- This run drafted nothing new: Buffer writes from this unattended routine keep stopping at approval, and the next two weeks overlap the campaign's Phase 2 and the Nov 30 scorecard. Asked Travis whether to keep, re-point or pause the routine.
+- Drive: 4 new clips Nov 9 (IMG_2144 to 2147, 2.4 to 4.6 MB, under the connector limit, not yet pulled or watched). Two Friendsgiving pins from the campaign show Buffer `error` (P1, P1b).
