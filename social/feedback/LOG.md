@@ -148,3 +148,4 @@ One entry per note or idea, newest last. Format:
 - `poster` marked deprecated; copy gate reads `cards[].label` as marker labels (F-022); F-023 written.
 - The 11:00 PT slot had passed with the post still a draft. Buffer draft updated in place, slot moved to 16:30 PT, left as a draft for Travis.
 - Open: the set gate still fails on i1-ig (sent Nov 21) for a missing `qa` block written by another session; not touched here.
+- Same day, v3: Travis liked v2 and asked for the "I have no clue" line, "the thing that gets them to laugh a little and keep reading". Answer band changed from "Dinner. iEatz can prove it." to "I have no clue. iEatz does."; caption opens the same way. Keep the admitted-ignorance beat when this quiz format repeats. Scheduled 16:30 PT on his approval.
