@@ -629,9 +629,9 @@
   },
   {
    "id": "l1-pin",
-   "status": "planned",
+   "status": "sent",
    "channel": "pinterest",
-   "dueAt": "2026-11-27T18:10:00-08:00",
+   "dueAt": "2026-11-27T12:17:59-08:00",
    "file": "assets/pinterest/nov19/l1-pin-leftover-lineup-v1.png",
    "renderBatchFile": "l1-pin-leftover-lineup-v1",
    "pillar": "Pantry/Fridge",
@@ -657,8 +657,9 @@
    "app": "Add the ingredients left after Thursday to iEatz by hand, or import the receipt, plus anything else in the fridge or pantry, and it writes recipes from what you already have with calories and protein estimated; anything missing goes to Instacart.",
    "photoClaim": "four leftover ingredients, each in its own photo: a bowl of fresh cranberries, celery being chopped on a board, sliced raw sweet potatoes on a cutting board, a bowl of golden chicken stock",
    "stockOk": "No own photo of cranberries, celery, raw sweet potatoes or stock exists and none arrived from the Friday shoot; four Pexels photos (free licence) pulled Nov 27 so each tag names a real ingredient.",
-   "note": "Nov 27: Travis asked for a Pinterest version of the I8 quiz ('one of the best posts we've done'). First of the brief's leftover-ingredient pins (L1), Pantry board. Links to the landing page, as the Phase 2 brief specifies. Eyebrow carries the search phrase instead of the dated 'day-after' line.",
-   "bufferId": "6b09e514c02ca0988ab1424b"
+   "note": "Nov 27: Travis asked for a Pinterest version of the I8 quiz ('one of the best posts we've done'). First of the brief's leftover-ingredient pins (L1), Pantry board. Links to the landing page, as the Phase 2 brief specifies. Eyebrow carries the search phrase instead of the dated 'day-after' line. Travis published it by hand at 12:17 PT, minutes after the draft landed.",
+   "bufferId": "6b09e514c02ca0988ab1424b",
+   "pinUrl": "https://www.pinterest.com/pin/1011339660113352583"
   }
  ],
  "pending": []
