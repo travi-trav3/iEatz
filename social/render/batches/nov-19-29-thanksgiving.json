@@ -2582,6 +2582,45 @@
    "hookType": "surprise",
    "why": "The day after Thanksgiving every fridge holds four things that have nothing to do with each other, and nobody can see a meal in them; the riddle names that exact stare into the fridge and the answer is the product.",
    "app": "Add the ingredients left after Thursday to iEatz by hand, or import the receipt, plus anything else in the fridge or pantry, and it writes recipes from what you already have with calories and protein estimated; anything missing goes to Instacart."
+  },
+  {
+   "file": "l1-pin-leftover-lineup-v1",
+   "w": 1000,
+   "h": 1500,
+   "template": "lineup",
+   "footer": "badge-bl",
+   "grade": false,
+   "eyebrow": "Leftover Thanksgiving ingredients",
+   "head": "What do these four <br>have in common?",
+   "cards": [
+    {
+     "photo": "thanksgiving/tg-left-cranberries.jpg",
+     "objPos": "92% 50%",
+     "label": "extra cranberries"
+    },
+    {
+     "photo": "thanksgiving/tg-left-celery.jpg",
+     "objPos": "62% 46%",
+     "label": "most of the celery"
+    },
+    {
+     "photo": "thanksgiving/tg-left-sweet-potatoes.jpg",
+     "objPos": "50% 34%",
+     "label": "spare sweet potatoes"
+    },
+    {
+     "photo": "thanksgiving/tg-left-stock.jpg",
+     "objPos": "50% 12%",
+     "label": "the rest of the stock"
+    }
+   ],
+   "answer": "I have no clue. <em>iEatz does.</em>",
+   "body": "Add your unused Thanksgiving ingredients and whatever else is in the fridge. It writes recipes for any meal from what you have.",
+   "photoClaim": "four leftover ingredients, each in its own photo: a bowl of fresh cranberries, celery being chopped on a board, sliced raw sweet potatoes on a cutting board, a bowl of golden chicken stock",
+   "markClaim": "each tag names the ingredient in its own photo: cranberries, celery, sweet potatoes, chicken stock",
+   "hookType": "surprise",
+   "why": "The day after Thanksgiving every fridge holds four things that have nothing to do with each other, and nobody can see a meal in them; the riddle names that exact stare into the fridge and the answer is the product.",
+   "app": "Add the ingredients left after Thursday to iEatz by hand, or import the receipt, plus anything else in the fridge or pantry, and it writes recipes from what you already have with calories and protein estimated; anything missing goes to Instacart."
   }
  ],
  "photoPool": [

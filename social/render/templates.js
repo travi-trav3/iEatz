@@ -387,9 +387,12 @@ const TEMPLATES = {
   // Positions are px on a 1080x1350 stage, scaled by frame width and centered vertically.
   lineup: { surface: 'paper', defaultFooter: 'badge-bl', render: (p, PHOTOS) => {
     need(p, 'head', 'answer'); cap(p, 'cards', 4, 4);
-    const s = p.w / 1080, top = Math.round((p.h - 1350 * s) / 2);
+    // The stage is 1080 wide and as tall as the frame allows; anything past 1350 (a 2:3 pin) goes
+    // mostly to the photos, the rest to the band.
+    const s = p.w / 1080, H = Math.round(p.h / s), extra = Math.max(0, H - 1350);
+    const card = Math.round(284 + extra * 0.43), band = Math.round(978 + extra * 0.86);
     return `<div class="pin sh-lineup">
-    <div class="lu-stage" style="top:${top}px;transform:scale(${s})">
+    <div class="lu-stage" style="top:0;height:${H}px;transform:scale(${s});--lu-card:${card}px;--lu-band:${band}px">
       <div class="lu-top">${eyebrow(p)}<h1 class="lu-head"${p.headSize ? ` style="font-size:${p.headSize}px"` : ''}>${p.head}</h1></div>
       <div class="lu-grid">${p.cards.map((c, i) => `<figure class="lu-card r${i}">${img(PHOTOS, c.photo, c.objPos)}<figcaption class="lu-tag">${c.label}</figcaption></figure>`).join('')}</div>
       <div class="lu-band"><h2 class="lu-answer">${p.answer}</h2>${p.body ? `<p class="lu-body">${p.body}</p>` : ''}

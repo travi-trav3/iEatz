@@ -626,6 +626,38 @@
    "bufferId": "6b01225320a2d09a0ad38dd3",
    "photoClaim": "four leftover ingredients, each in its own photo: a bowl of fresh cranberries, celery being chopped on a board, sliced raw sweet potatoes on a cutting board, a bowl of golden chicken stock",
    "stockOk": "No own photo of cranberries, celery, raw sweet potatoes or stock exists and none arrived from the Friday shoot; four Pexels photos (free licence) pulled Nov 27 so each tag names a real ingredient."
+  },
+  {
+   "id": "l1-pin",
+   "status": "planned",
+   "channel": "pinterest",
+   "dueAt": "2026-11-27T18:10:00-08:00",
+   "file": "assets/pinterest/nov19/l1-pin-leftover-lineup-v1.png",
+   "renderBatchFile": "l1-pin-leftover-lineup-v1",
+   "pillar": "Pantry/Fridge",
+   "topic": "After Thursday: leftover ingredients into the app",
+   "cta": "app-value",
+   "format": "static",
+   "hook": "surprise",
+   "board": "Pantry meals and fridge clean out",
+   "boardServiceId": "1011339728762228744",
+   "url": "https://ieatzhealthy.com/",
+   "title": "Leftover Thanksgiving ingredients: what to make with cranberries, celery and sweet potatoes",
+   "text": "What do extra cranberries, most of a bunch of celery, spare sweet potatoes and half a carton of stock have in common? I have no clue. iEatz does.\n\nAdd your unused Thanksgiving ingredients, plus whatever else is in the fridge or pantry, and the app writes recipes for any meal from what you already have, with calories and protein estimated. Anything missing goes to Instacart in a tap. Free on iOS and Android.",
+   "alt": "Pin on cream paper. Headline: What do these four have in common? Four labeled photos: a bowl of fresh cranberries tagged extra cranberries, celery being chopped tagged most of the celery, sliced raw sweet potatoes tagged spare sweet potatoes, a bowl of golden chicken stock tagged the rest of the stock. A dark green band below reads: I have no clue. iEatz does. Add your unused Thanksgiving ingredients and whatever else is in the fridge. It writes recipes for any meal from what you have.",
+   "qa": {
+    "verdict": "pass",
+    "rounds": 1,
+    "read": "leftover Thanksgiving ingredients: four labeled photos, what do they have in common, the poster has no clue, iEatz does and writes recipes from what you have",
+    "fixed": [
+     "the 4:5 layout left blank paper above and below at 2:3: the lineup stage now fills the frame, extra height to the photos"
+    ]
+   },
+   "why": "The day after Thanksgiving every fridge holds four things that have nothing to do with each other, and nobody can see a meal in them; the riddle names that exact stare into the fridge and the answer is the product.",
+   "app": "Add the ingredients left after Thursday to iEatz by hand, or import the receipt, plus anything else in the fridge or pantry, and it writes recipes from what you already have with calories and protein estimated; anything missing goes to Instacart.",
+   "photoClaim": "four leftover ingredients, each in its own photo: a bowl of fresh cranberries, celery being chopped on a board, sliced raw sweet potatoes on a cutting board, a bowl of golden chicken stock",
+   "stockOk": "No own photo of cranberries, celery, raw sweet potatoes or stock exists and none arrived from the Friday shoot; four Pexels photos (free licence) pulled Nov 27 so each tag names a real ingredient.",
+   "note": "Nov 27: Travis asked for a Pinterest version of the I8 quiz ('one of the best posts we've done'). First of the brief's leftover-ingredient pins (L1), Pantry board. Links to the landing page, as the Phase 2 brief specifies. Eyebrow carries the search phrase instead of the dated 'day-after' line."
   }
  ],
  "pending": []
