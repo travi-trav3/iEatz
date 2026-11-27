@@ -149,3 +149,12 @@ One entry per note or idea, newest last. Format:
 - The 11:00 PT slot had passed with the post still a draft. Buffer draft updated in place, slot moved to 16:30 PT, left as a draft for Travis.
 - Open: the set gate still fails on i1-ig (sent Nov 21) for a missing `qa` block written by another session; not touched here.
 - Same day, v3: Travis liked v2 and asked for the "I have no clue" line, "the thing that gets them to laugh a little and keep reading". Answer band changed from "Dinner. iEatz can prove it." to "I have no clue. iEatz does."; caption opens the same way. Keep the admitted-ignorance beat when this quiz format repeats. Scheduled 16:30 PT on his approval.
+
+## 2026-11-27 · Week of Nov 30 built from the approved plan
+- Travis approved the week plan (claude.ai/artifact/EsUsLFryhfQcJpBkEVjhMn): "plan looks great - build, render and write everything to buffer that you can. make best decisions if you need one from me. if you need an asset from me, try to find something comparable online. if you can't, put that one on hold."
+- Why the mix changed: Buffer metrics Oct 25 to Nov 27 show Instagram statics and carousels at 3 to 15 reach, footage reels at 30 to 179, rendered reels at 25 to 46, average watch 1.1 to 4.2 s. Reels lead from here; statics exist for comments and shares.
+- Built: two footage reels (d30r shelf to bin, d04r no-list haul) from the Nov 1 store clips and the Nov 9 bin clips, which had sat unwatched in Drive since Nov 9; fridge quiz no. 2 (d02-ig) and two quiz pins on the lineup shell; a receipt pin and a pantry pin; st07; p17, p18 and p24 re-slotted. All in Buffer as drafts at their slots.
+- Decisions taken without him: the bin reel claims only what the footage shows (label price, shelf tag, "about a week"), since he did not say whether the story is literally true; the Wednesday post ships as one frame, not a carousel, because the third slide needs a real app screenshot from his phone; st07 is a new line because the planned one repeated st04; "dinner anyway" became "next morning" because the stove clock in the eggs clip reads 8:19.
+- On hold: the Sunday reel "Fridge quiz, live". It needs a 15 minute shoot and a real screen recording of iEatz answering.
+- Caught in QA before Buffer: a pantry pin whose headline and chips named food that was not in the photo (F-022 again); swapped the photo and the line.
+- Drive connector limit is 10 MB per file (not 6.3 MB as logged earlier); clips up to 8.3 MB came through.

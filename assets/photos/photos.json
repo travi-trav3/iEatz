@@ -10,9 +10,9 @@
   "own",
   "pantry"
  ],
- "count": 112,
+ "count": 120,
  "countByCategory": {
-  "food": 39,
+  "food": 47,
   "fridge": 9,
   "grocery": 6,
   "lifestyle": 20,
@@ -31,7 +31,7 @@
  ],
  "countByStyle": {
   "plated": 41,
-  "process": 15,
+  "process": 23,
   "people": 16,
   "kitchen": 18,
   "product": 3,
@@ -946,6 +946,78 @@
    "source": "stock",
    "description": "a close shot of golden chicken stock in a bowl with a blue and white ceramic spoon resting in it",
    "note": "Pexels (free licence, no attribution required), https://www.pexels.com/photo/close-up-of-a-chicken-soup-in-a-bowl-12077982/, pulled Nov 27 2026 for the day-after leftover ingredients post; a raw ingredient, never a leftover dish"
+  },
+  {
+   "file": "food/ing-onion-halves.jpg",
+   "category": "food",
+   "url": "https://raw.githubusercontent.com/travi-trav3/iEatz/add-food-photography/assets/photos/food/ing-onion-halves.jpg",
+   "style": "process",
+   "source": "stock",
+   "description": "hands slicing a red onion on a board, two cut halves in the foreground",
+   "note": "Pexels (free licence, no attribution required), https://www.pexels.com/photo/a-person-slicing-an-onion-7601442/, pulled Nov 27 2026 for the fridge quiz series"
+  },
+  {
+   "file": "food/ing-two-eggs.jpg",
+   "category": "food",
+   "url": "https://raw.githubusercontent.com/travi-trav3/iEatz/add-food-photography/assets/photos/food/ing-two-eggs.jpg",
+   "style": "process",
+   "source": "stock",
+   "description": "two brown eggs side by side on a wooden table against a pale wall",
+   "note": "Pexels (free licence, no attribution required), https://www.pexels.com/photo/close-up-photo-of-brown-eggs-2642201/, pulled Nov 27 2026 for the fridge quiz series"
+  },
+  {
+   "file": "food/ing-cooked-rice.jpg",
+   "category": "food",
+   "url": "https://raw.githubusercontent.com/travi-trav3/iEatz/add-food-photography/assets/photos/food/ing-cooked-rice.jpg",
+   "style": "process",
+   "source": "stock",
+   "description": "a steel bowl of cooked white rice on a wooden table, shot from above",
+   "note": "Pexels (free licence, no attribution required), https://www.pexels.com/photo/a-white-rice-on-a-stainless-bowl-8956718/, pulled Nov 27 2026 for the fridge quiz series"
+  },
+  {
+   "file": "food/ing-spinach-bowl.jpg",
+   "category": "food",
+   "url": "https://raw.githubusercontent.com/travi-trav3/iEatz/add-food-photography/assets/photos/food/ing-spinach-bowl.jpg",
+   "style": "process",
+   "source": "stock",
+   "description": "a white bowl piled with fresh spinach leaves on a bright counter",
+   "note": "Pexels (free licence, no attribution required), https://www.pexels.com/photo/bowl-of-spinach-2325843/, pulled Nov 27 2026 for the fridge quiz series"
+  },
+  {
+   "file": "food/ing-open-can-beans.jpg",
+   "category": "food",
+   "url": "https://raw.githubusercontent.com/travi-trav3/iEatz/add-food-photography/assets/photos/food/ing-open-can-beans.jpg",
+   "style": "process",
+   "source": "stock",
+   "description": "a person holding an open can of red kidney beans, seen from above",
+   "note": "Pexels (free licence, no attribution required), https://www.pexels.com/photo/person-holding-canned-beans-9902268/, pulled Nov 27 2026 for the fridge quiz series"
+  },
+  {
+   "file": "food/ing-raw-rice-scoop.jpg",
+   "category": "food",
+   "url": "https://raw.githubusercontent.com/travi-trav3/iEatz/add-food-photography/assets/photos/food/ing-raw-rice-scoop.jpg",
+   "style": "process",
+   "source": "stock",
+   "description": "uncooked white rice in a wooden scoop, grains spilled on a dark stone surface",
+   "note": "Pexels (free licence, no attribution required), https://www.pexels.com/photo/close-up-photo-of-rice-grains-on-measuring-wooden-scoop-13362298/, pulled Nov 27 2026 for the fridge quiz series"
+  },
+  {
+   "file": "food/ing-dry-penne.jpg",
+   "category": "food",
+   "url": "https://raw.githubusercontent.com/travi-trav3/iEatz/add-food-photography/assets/photos/food/ing-dry-penne.jpg",
+   "style": "process",
+   "source": "stock",
+   "description": "uncooked penne pasta scattered on a rustic wooden table, close up",
+   "note": "Pexels (free licence, no attribution required), https://www.pexels.com/photo/uncooked-penne-pasta-scattered-on-table-6287454/, pulled Nov 27 2026 for the fridge quiz series"
+  },
+  {
+   "file": "food/ing-salsa-jars.jpg",
+   "category": "food",
+   "url": "https://raw.githubusercontent.com/travi-trav3/iEatz/add-food-photography/assets/photos/food/ing-salsa-jars.jpg",
+   "style": "process",
+   "source": "stock",
+   "description": "three mason jars of chunky red tomato salsa on a dark tray against a blue wall",
+   "note": "Pexels (free licence, no attribution required), https://www.pexels.com/photo/salsa-on-glass-bottles-9396137/, pulled Nov 27 2026 for the fridge quiz series"
   }
  ],
  "sources": {
@@ -954,7 +1026,7 @@
   "ai": "AI-generated images (Nov 2026 on). Gags and concepts only, never as proof of a real meal or kitchen; the gates treat them as stock (F-008)"
  },
  "countBySource": {
-  "stock": 84,
+  "stock": 92,
   "own": 10,
   "ai": 1
  },
