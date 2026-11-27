@@ -2504,6 +2504,45 @@
    "hookType": "problem",
    "why": "The day after, every fridge holds the half-used ingredients nobody planned for; naming the half bag of cranberries is the true thing, and the app's actual job is writing dinner from what is left.",
    "app": "Type the ingredients left after Thursday into iEatz, or import the receipt, and it writes recipes from those ingredients with calories and protein estimated; anything missing goes to Instacart."
+  },
+  {
+   "file": "i8-ig-leftover-lineup-v2",
+   "w": 1080,
+   "h": 1350,
+   "template": "lineup",
+   "footer": "badge-bl",
+   "grade": false,
+   "eyebrow": "The day-after fridge quiz",
+   "head": "What do these four <br>have in common?",
+   "cards": [
+    {
+     "photo": "thanksgiving/tg-left-cranberries.jpg",
+     "objPos": "100% 50%",
+     "label": "extra cranberries"
+    },
+    {
+     "photo": "thanksgiving/tg-left-celery.jpg",
+     "objPos": "70% 48%",
+     "label": "most of the celery"
+    },
+    {
+     "photo": "thanksgiving/tg-left-sweet-potatoes.jpg",
+     "objPos": "50% 30%",
+     "label": "spare sweet potatoes"
+    },
+    {
+     "photo": "thanksgiving/tg-left-stock.jpg",
+     "objPos": "50% 6%",
+     "label": "the rest of the stock"
+    }
+   ],
+   "answer": "Dinner. <em>iEatz can prove it.</em>",
+   "body": "Tell iEatz what Thursday left behind, plus whatever else is in the fridge. It writes recipes for any meal from what you already have.",
+   "photoClaim": "four leftover ingredients, each in its own photo: a bowl of fresh cranberries, celery being chopped on a board, sliced raw sweet potatoes on a cutting board, a bowl of golden chicken stock",
+   "markClaim": "each tag names the ingredient in its own photo: cranberries, celery, sweet potatoes, chicken stock",
+   "hookType": "surprise",
+   "why": "The day after Thanksgiving every fridge holds four things that have nothing to do with each other, and nobody can see a meal in them; the riddle names that exact stare into the fridge and the answer is the product.",
+   "app": "Add the ingredients left after Thursday to iEatz by hand, or import the receipt, plus anything else in the fridge or pantry, and it writes recipes from what you already have with calories and protein estimated; anything missing goes to Instacart."
   }
  ],
  "photoPool": [

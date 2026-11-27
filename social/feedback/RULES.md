@@ -542,3 +542,24 @@ belonged to the occasion, or whether the headline, the marker note and the card 
 5. Humor rides on a true observation about the occasion (the uncle, mom's review, the person who still
    has not bought butter). It never rides on the product mechanic and never asks the photo to be
    something it is not.
+
+### F-023 · 2026-11-27 · The type-only poster is retired; a single frame carries a real photo and a payoff
+
+**What happened.** The day-after post (I8) went to Buffer as a type-only poster: "Half the cranberries
+are still in there." on paper, no image. Travis, Nov 27: "today's post is pretty weak... the concept is
+sound... the design is pretty weak. i want to retire that template, we can do better. find an image to
+use as well so its more engaging." He supplied the direction: a riddle ("what do leftover cranberries,
+chicken stock, celery and sweet potatoes have in common?") that is fun and lands the value prop.
+
+**The rule.**
+1. `poster` is deprecated in `templates.js`. No new single frame is type on paper. If there is no photo
+   that honestly shows the subject, find one (own first, then a free-licence stock photo with a
+   `stockOk` reason) before cutting the frame.
+2. The replacement for a single-frame hook is `lineup`: four labeled photos, one question, the answer
+   and the value prop in the green band. Each tag names what its own photo shows (`markClaim`; the copy
+   gate now reads card tags as marker labels).
+3. A frame that names ingredients shows those ingredients. Copy that lists four things over a photo of
+   something else is the F-022 failure again.
+4. Sourcing: Unsplash, Pexels search, Pixabay, StockSnap and rawpixel refuse automated clients. What
+   works from the container is finding a Pexels photo page through web search and fetching the file
+   from `images.pexels.com/photos/<id>/pexels-photo-<id>.jpeg`. Record the photo page in `photos.json`.

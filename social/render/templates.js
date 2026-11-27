@@ -332,7 +332,7 @@ const TEMPLATES = {
   // poster: type is the picture. One tomato underline (.u), one green italic (.i), mono readout,
   // optional ticker strip. Replaces statdark as the type-only shell. Motion: readout counts up,
   // underline draws in.
-  poster: { surface: 'paper', defaultFooter: 'badge-tr', motion: posterMotion, render: (p) => {
+  poster: { surface: 'paper', defaultFooter: 'badge-tr', deprecated: 'type-only poster retired Nov 27 2026 (Travis: weak design, no image): use lineup or a photo shell', motion: posterMotion, render: (p) => {
     need(p, 'head'); once(p, p.head, 'u'); once(p, p.head, 'i'); cap(p, 'readout', 3);
     const hasU = /class="u"/.test(p.head);
     const bars = Array.from({ length: 8 }, (_, i) => `<i class="${i % 2 ? (hasU ? 'k' : 't') : 'g'}"></i>`).join('');
@@ -378,6 +378,23 @@ const TEMPLATES = {
     </div>
     ${p.grain === false ? '' : '<div class="grain-layer"></div>'}
     ${footer(p, { url: foot, row: rowPaper, bottom: 'paper', top: 'paper', def: 'badge-tl' })}
+  </div>`; } },
+
+  // lineup (Nov 27 2026): four photos in a 2x2 "what do these have in common?" board on paper,
+  // one handwritten tag per photo, then a dark green answer band that carries the payoff, the
+  // value prop and the badge. Built for the leftover-ingredients riddle; replaces the type-only
+  // poster for single-frame hooks. Every tag names what its photo shows (F-022: markClaim).
+  // Positions are px on a 1080x1350 stage, scaled by frame width and centered vertically.
+  lineup: { surface: 'paper', defaultFooter: 'badge-bl', render: (p, PHOTOS) => {
+    need(p, 'head', 'answer'); cap(p, 'cards', 4, 4);
+    const s = p.w / 1080, top = Math.round((p.h - 1350 * s) / 2);
+    return `<div class="pin sh-lineup">
+    <div class="lu-stage" style="top:${top}px;transform:scale(${s})">
+      <div class="lu-top">${eyebrow(p)}<h1 class="lu-head"${p.headSize ? ` style="font-size:${p.headSize}px"` : ''}>${p.head}</h1></div>
+      <div class="lu-grid">${p.cards.map((c, i) => `<figure class="lu-card r${i}">${img(PHOTOS, c.photo, c.objPos)}<figcaption class="lu-tag">${c.label}</figcaption></figure>`).join('')}</div>
+      <div class="lu-band"><h2 class="lu-answer">${p.answer}</h2>${p.body ? `<p class="lu-body">${p.body}</p>` : ''}
+      ${footer(p, { row: rowDark, bottom: 'dark', top: 'paper', def: 'badge-bl' })}</div>
+    </div>
   </div>`; } },
 
   // footage: the type layer for a real phone clip (render-footage.js). Same scrim, headline, sub

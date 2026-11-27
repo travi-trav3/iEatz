@@ -10,7 +10,7 @@
   "own",
   "pantry"
  ],
- "count": 108,
+ "count": 112,
  "countByCategory": {
   "food": 39,
   "fridge": 9,
@@ -18,7 +18,8 @@
   "lifestyle": 20,
   "pantry": 4,
   "app": 3,
-  "own": 10
+  "own": 10,
+  "thanksgiving": 21
  },
  "styles": [
   "kitchen",
@@ -30,7 +31,7 @@
  ],
  "countByStyle": {
   "plated": 41,
-  "process": 11,
+  "process": 15,
   "people": 16,
   "kitchen": 18,
   "product": 3,
@@ -909,6 +910,42 @@
    "source": "stock",
    "description": "crop of tg-carving-turkey: a plate of sauteed green beans with garlic and bacon bits",
    "note": "derived crop, Nov 19 2026"
+  },
+  {
+   "file": "thanksgiving/tg-left-cranberries.jpg",
+   "category": "thanksgiving",
+   "url": "https://raw.githubusercontent.com/travi-trav3/iEatz/add-food-photography/assets/photos/thanksgiving/tg-left-cranberries.jpg",
+   "style": "process",
+   "source": "stock",
+   "description": "a blue glazed bowl full of fresh whole cranberries on a weathered wooden table, shot from above",
+   "note": "Pexels (free licence, no attribution required), https://www.pexels.com/photo/bowl-of-red-round-fruits-699387/, pulled Nov 27 2026 for the day-after leftover ingredients post; a raw ingredient, never a leftover dish"
+  },
+  {
+   "file": "thanksgiving/tg-left-celery.jpg",
+   "category": "thanksgiving",
+   "url": "https://raw.githubusercontent.com/travi-trav3/iEatz/add-food-photography/assets/photos/thanksgiving/tg-left-celery.jpg",
+   "style": "process",
+   "source": "stock",
+   "description": "a hand chopping celery into small pieces with a santoku knife on a pale wooden board",
+   "note": "Pexels (free licence, no attribution required), https://www.pexels.com/photo/person-chopping-celery-on-wooden-chopping-board-8805280/, pulled Nov 27 2026 for the day-after leftover ingredients post; a raw ingredient, never a leftover dish"
+  },
+  {
+   "file": "thanksgiving/tg-left-sweet-potatoes.jpg",
+   "category": "thanksgiving",
+   "url": "https://raw.githubusercontent.com/travi-trav3/iEatz/add-food-photography/assets/photos/thanksgiving/tg-left-sweet-potatoes.jpg",
+   "style": "process",
+   "source": "stock",
+   "description": "sliced raw sweet potatoes fanned out on a bamboo cutting board with rosemary sprigs and a small bowl of pink salt",
+   "note": "Pexels (free licence, no attribution required), https://www.pexels.com/photo/photograph-of-chopped-sweet-potatoes-on-a-chopping-board-5505462/, pulled Nov 27 2026 for the day-after leftover ingredients post; a raw ingredient, never a leftover dish"
+  },
+  {
+   "file": "thanksgiving/tg-left-stock.jpg",
+   "category": "thanksgiving",
+   "url": "https://raw.githubusercontent.com/travi-trav3/iEatz/add-food-photography/assets/photos/thanksgiving/tg-left-stock.jpg",
+   "style": "process",
+   "source": "stock",
+   "description": "a close shot of golden chicken stock in a bowl with a blue and white ceramic spoon resting in it",
+   "note": "Pexels (free licence, no attribution required), https://www.pexels.com/photo/close-up-of-a-chicken-soup-in-a-bowl-12077982/, pulled Nov 27 2026 for the day-after leftover ingredients post; a raw ingredient, never a leftover dish"
   }
  ],
  "sources": {
@@ -917,7 +954,7 @@
   "ai": "AI-generated images (Nov 2026 on). Gags and concepts only, never as proof of a real meal or kitchen; the gates treat them as stock (F-008)"
  },
  "countBySource": {
-  "stock": 80,
+  "stock": 84,
   "own": 10,
   "ai": 1
  },

@@ -104,7 +104,7 @@ function check(loaded) {
     //     round bananas labelled "the whole dinner" passed every gate because no gate asked.
     for (const u of (r.slides ? r.slides.map((s, i) => ({ id: `${p.id} slide ${i + 1}`, r: s })) : [{ id: p.id, r }])) {
       const x = u.r || {};
-      const labels = [].concat(x.label ? [x.label.text] : [], (x.marks || []).map(m => m.label).filter(Boolean));
+      const labels = [].concat(x.label ? [x.label.text] : [], (x.marks || []).map(m => m.label).filter(Boolean), (x.cards || []).map(c => c.label).filter(Boolean));
       if (!labels.length) continue;
       if (!x.markClaim) { fails.push(`${u.id}: a marker label (${labels.map(l => `"${l}"`).join(', ')}) with no markClaim (say literally what the mark surrounds; F-022)`); continue; }
       const mc = nouns(x.markClaim), pc = nouns(x.photoClaim || '');

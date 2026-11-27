@@ -141,3 +141,10 @@ One entry per note or idea, newest last. Format:
 - Meanwhile a separate session built the Thanksgiving carts campaign with Travis (Nov 19 to 21, `reference/THANKSGIVING-HANDOFF.md`), which owns Nov 19 to 29. The rest of nov-16-29 (9 pins, o27-ig) and send-this st05/st06 are marked `superseded`, never drafted; frames stay in assets.
 - This run drafted nothing new: Buffer writes from this unattended routine keep stopping at approval, and the next two weeks overlap the campaign's Phase 2 and the Nov 30 scorecard. Asked Travis whether to keep, re-point or pause the routine.
 - Drive: 4 new clips Nov 9 (IMG_2144 to 2147, 2.4 to 4.6 MB, under the connector limit, not yet pulled or watched). Two Friendsgiving pins from the campaign show Buffer `error` (P1, P1b).
+
+## 2026-11-27 · I8 recut: poster retired, lineup shell added
+- Travis on the I8 poster ("Half the cranberries are still in there."): concept sound, execution weak, retire the template, find an image, make it fun and clear on the value prop. Direction given: "what do leftover cranberries, chicken stock, celery, and sweet potatoes have in common?"
+- Recut as `i8-ig-leftover-lineup-v2` on a new `lineup` shell: "What do these four have in common?" over four labeled ingredient photos, answer band "Dinner. iEatz can prove it." Four Pexels photos added under `assets/photos/thanksgiving/tg-left-*.jpg`.
+- `poster` marked deprecated; copy gate reads `cards[].label` as marker labels (F-022); F-023 written.
+- The 11:00 PT slot had passed with the post still a draft. Buffer draft updated in place, slot moved to 16:30 PT, left as a draft for Travis.
+- Open: the set gate still fails on i1-ig (sent Nov 21) for a missing `qa` block written by another session; not touched here.
