@@ -158,3 +158,8 @@ One entry per note or idea, newest last. Format:
 - On hold: the Sunday reel "Fridge quiz, live". It needs a 15 minute shoot and a real screen recording of iEatz answering.
 - Caught in QA before Buffer: a pantry pin whose headline and chips named food that was not in the photo (F-022 again); swapped the photo and the line.
 - Drive connector limit is 10 MB per file (not 6.3 MB as logged earlier); clips up to 8.3 MB came through.
+
+## 2026-11-29 · Sunday routine
+- The Nov 30 to Dec 6 week (built Nov 27, every row `qa: pass`, every asset 200) had reached Buffer with only 2 of 11 drafts (dp30 pancake pin, d30r reel), and the ledger carried no Buffer ids. This run created the other 9 drafts (dp01 to dp06 pins, d02-ig, st07, d04r reel with the Needs Music tag and the 🎵 block) and wrote all 11 ids to the ledgers.
+- d30r (Mon 17:15 PT), drafted by the earlier session, has no 🎵 block and no Needs Music tag in Buffer. Not edited (reel; F-012); flagged to Travis.
+- Not done this run: the weeks of Dec 7 and Dec 14 (no plan yet, nothing in Buffer). Holding until the campaign scorecard and the Nov 30 week's plan are reviewed; see the message to Travis.
