@@ -45,7 +45,11 @@ with Club Pilot: never read, edit or comment on any other channel. (Pinterest
    Reconnect), then carry on with the review. Also list posts with `status: error` in the Queue
    query result (step 2) and name them in the summary: an errored post is a post that did not go
    out, whatever the ledger says.
-2. **Pull.** `fb since` prints the window start; use it as `$since` in the Window and Queue
+2. **Pull (changed Dec 2 2026, F-027).** `node social/feedback/buffer-api.js dump "$(fb since | tail -1)" $S`
+   writes `$S/window-1.json`, `$S/queue-1.json` and `$S/ideas.json` straight from Buffer's API,
+   notes included. Use those files in step 3. The Buffer connector cannot read notes (its token
+   lacks `notes:read`), so the queries below are kept only as a record of the old method.
+   Old method: `fb since` prints the window start; use it as `$since` in the Window and Queue
    queries (below), with `$org` = `6a138b7d82bb2ed009fed356`. Follow `pageInfo.endCursor` until
    `hasNextPage` is false. Run the Ideas query once. Save each result **exactly as returned**
    (no reformatting, no trimming) as `$S/window-1.json`, `$S/queue-1.json`, `$S/ideas.json`.
@@ -116,6 +120,9 @@ from a complete Window listing was deleted in Buffer: Travis rejected it.
 - Log it with its topic and pillar. Never recreate it.
 
 ### Editing a post in Buffer
+- **Preferred since Dec 2 2026:** write the change as `{ "id": "<bufferId>", ...only the fields that change }`
+  and run `node social/feedback/buffer-api.js edit <file.json>`. It calls Buffer's `editPost` with the
+  saved API key and does not raise a permission prompt. The same rules below apply to what is sent.
 - `edit_post` re-validates the whole post: carry `text`, every asset (with its `altText`) and
   the metadata forward and change only what the fix needs. Instagram: `metadata.instagram`
   `type` and `shouldShareToFeed` (omit `firstComment` to keep it). Pinterest:

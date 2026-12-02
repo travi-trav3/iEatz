@@ -1,6 +1,49 @@
 {
-  "processed": {},
-  "runs": [],
+  "processed": {
+    "6b0da465aefd5627e65fa80e": {
+      "outcome": "rule+fix",
+      "at": "2026-12-02T23:38:30.850Z"
+    },
+    "6b0da4a4d76abdd688193539": {
+      "outcome": "rule+fix",
+      "at": "2026-12-02T23:38:30.850Z"
+    },
+    "6b0da542d805cc5da515be17": {
+      "outcome": "rule+fix",
+      "at": "2026-12-02T23:38:30.850Z"
+    },
+    "6b0da59ad5c277d7716175bc": {
+      "outcome": "rule+fix",
+      "at": "2026-12-02T23:38:30.850Z"
+    },
+    "6b0da5d46ece13f3ccd5508f": {
+      "outcome": "rule+fix",
+      "at": "2026-12-02T23:38:30.850Z"
+    },
+    "6b0da48ce648faa94d0cbe65": {
+      "outcome": "fix",
+      "at": "2026-12-02T23:38:30.883Z"
+    },
+    "6b0da4bfb001ef173ea77db1": {
+      "outcome": "fix",
+      "at": "2026-12-02T23:38:30.883Z"
+    },
+    "6aebc913a449f517319913e4": {
+      "outcome": "logged",
+      "at": "2026-12-02T23:38:30.920Z"
+    },
+    "6b012e5eb69680d578a81b25": {
+      "outcome": "logged",
+      "at": "2026-12-02T23:38:30.920Z"
+    }
+  },
+  "runs": [
+    {
+      "at": "2026-12-02T23:38:47.830Z",
+      "result": "ok",
+      "note": "9 item(s)"
+    }
+  ],
   "captions": {},
   "baseline": {
     "at": "2026-10-16T22:18:44.091Z",

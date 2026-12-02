@@ -268,6 +268,26 @@ if (require.main === module) {
     const unused = live.filter(n => !used.has(n));
     if (unused.length) warns.push(`shells unused across the last ${ledgers.length} ledgers: ${unused.join(', ')} (a reminder, not a rule: the post's job picks the shell)`);
   } catch (e) { warns.push(`shell coverage check skipped: ${e.message}`); }
+  // 13. F-024 (Dec 2 2026): concept fatigue. Per channel, across every ledger: the lineup layout at
+  //     most once in 14 days, and the "what do these have in common / I have no clue" quiz at most
+  //     once in 28 days. Only posts in this ledger due from 2026-12-02 can fail.
+  try {
+    const dir = path.dirname(file), mine = path.basename(file), all = [];
+    for (const f of fs.readdirSync(dir).filter(f => /-batch\.json$/.test(f))) for (const p of load(path.join(dir, f)).posts) {
+      if (!p.dueAt || !p.channel) continue;
+      const r = p.render || {};
+      const words = [p.text, r.head, r.answer, r.body].filter(Boolean).join(' ');
+      all.push({ id: p.id, ledger: f, channel: p.channel, day: p.dueAt.slice(0, 10), lineup: r.template === 'lineup', quiz: /no clue|have in common/i.test(words) });
+    }
+    const gapDays = (a, b) => Math.round((new Date(b) - new Date(a)) / 864e5);
+    for (const p of all.filter(x => x.ledger === mine && x.day >= '2026-12-02')) {
+      for (const [key, gap, what] of [['lineup', 14, 'the lineup layout'], ['quiz', 28, 'the "no clue" quiz concept']]) {
+        if (!p[key]) continue;
+        const prior = all.filter(x => x[key] && x.channel === p.channel && x.id !== p.id && x.day <= p.day && gapDays(x.day, p.day) < gap).sort((a, b) => b.day.localeCompare(a.day))[0];
+        if (prior) fails.push(`${p.channel}: ${p.id} uses ${what} ${gapDays(prior.day, p.day)} day(s) after ${prior.id} (${prior.day}); leave ${gap} days between uses on a channel (F-024)`);
+      }
+    }
+  } catch (e) { warns.push(`F-024 spacing check skipped: ${e.message}`); }
   if (warns.length) { console.log('\nWarnings:'); warns.forEach(w => console.log(' ~ ' + w)); }
   if (fails.length) { console.error('\nSET GATE FAILED:'); fails.forEach(f => console.error(' - ' + f)); process.exit(1); }
   console.log('\nSet gate PASSED.');

@@ -163,3 +163,19 @@ One entry per note or idea, newest last. Format:
 - The Nov 30 to Dec 6 week (built Nov 27, every row `qa: pass`, every asset 200) had reached Buffer with only 2 of 11 drafts (dp30 pancake pin, d30r reel), and the ledger carried no Buffer ids. This run created the other 9 drafts (dp01 to dp06 pins, d02-ig, st07, d04r reel with the Needs Music tag and the 🎵 block) and wrote all 11 ids to the ledgers.
 - d30r (Mon 17:15 PT), drafted by the earlier session, has no 🎵 block and no Needs Music tag in Buffer. Not edited (reel; F-012); flagged to Travis.
 - Not done this run: the weeks of Dec 7 and Dec 14 (no plan yet, nothing in Buffer). Holding until the campaign scorecard and the Nov 30 week's plan are reviewed; see the message to Travis.
+
+## 2026-12-02 · Travis's Buffer notes, read for the first time
+- Travis, Nov 30 in session: "i left notes on the buffer content for the next 7 days". Every post came back with an empty notes list through the connector. He sent a screenshot of a note on dp04 on Dec 1: "the mcp should allow this, tell me what you need... this is how you should receive my feedback and then revise. please figure it out."
+- Cause: Buffer notes need the `notes:read` permission and the connector's token does not carry it, so `get_post.notes` (and the older `notes` selection every run since Oct 3 used) always returns nothing. Fix: a personal Buffer API key on the iEatz environment and `social/feedback/buffer-api.js` (F-027). The feedback loop had been blind for two months; three earlier notes were never seen.
+- Notes found and what was done:
+  - d02-ig, Nov 30: "dont just reuse this concept over and over... once a month. the layout is good to use every other week, but the content copy and the 'i have no clue' line get played out" → F-024, gate check 13; the Wednesday quiz replaced by "You have chicken, asparagus, spinach and no opinions." on the device layout with a real recipe screen.
+  - dp06-pin, Nov 30: "change content copy - 'i have no clue' concept is played out. dont use" → replaced by a high-protein recipe pin on the device layout.
+  - st07, Nov 30: "revise to: '...then ordered delivery anyway'" → done, re-rendered.
+  - dp03-pin, Nov 30: "not squash. these are potatoes" → headline, title, caption, alt and the photo index corrected (F-026). The same photo was captioned as squash on the Thanksgiving vegetarian pin (sent Nov 22) and on the site's Thanksgiving page; not changed there, flagged to Travis.
+  - dp04-pin, Nov 30: "weak content copy is not strong enough" → headline "You bought these lentils in January." and a new caption.
+  - d04r-ig, Nov 30: "good start and building up the problem, but you never really hit the value prop... 'eggs and that cheese' sounds non-human... this is typically for more advanced recipes than 2 ingredient combos" → F-025; reel recut without the eggs, ending 4.4 s on a real receipt-scan screen.
+  - dp05-pin, Nov 30: "'forgot the buns' isnt really a reason to use ieatz... drop the concept" → F-025; replaced by "A can of beans is not a plan."
+  - i8-ig, Nov 21 (never seen at the time): "try something new and fresh - thanksgiving is over. do somehting humourous" → he said the same in session on Nov 27 and the post was recut then. Logged.
+  - p28a-pin, Nov 5 (never seen at the time): "what does this even mean??" on a pin sent Oct 28. Logged; my reading is that the headline was unclear without the caption. Not confirmed with him.
+- Travis, Dec 2: "you have the api token - so just authorize ALL read & write to buffer. stop asking me for permission for each write". Buffer writes now go through `buffer-api.js edit` (F-027).
+- Sent with no note from him: dp30 pancake pin, d30r bin reel, dp01 quiz pin, dp02 receipt pin. Ledger statuses set from Buffer; the Sunday routine had left every row as `draft`, which made both gates check zero posts.

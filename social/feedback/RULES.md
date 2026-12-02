@@ -563,3 +563,66 @@ chicken stock, celery and sweet potatoes have in common?") that is fun and lands
 4. Sourcing: Unsplash, Pexels search, Pixabay, StockSnap and rawpixel refuse automated clients. What
    works from the container is finding a Pexels photo page through web search and fetching the file
    from `images.pexels.com/photos/<id>/pexels-photo-<id>.jpeg`. Record the photo page in `photos.json`.
+
+### F-024 · 2026-12-02 · A concept that worked is not a weekly format
+
+**Source.** Travis's Buffer notes of Nov 30 on d02-ig ("dont just reuse this concept over and over.
+this was good for thanksgiving - but its gonna get played out if you use it every week. you can use it
+once a month. the layout is good to use every other week, but the content copy and the 'i have no
+clue' line get played out") and dp06-pin ("'i have no clue' concept is played out. dont use").
+
+**What happened.** The "What do these four have in common? / I have no clue. iEatz does." post landed
+on Nov 27. The week of Nov 30 then used it three more times (a Tuesday pin, a Wednesday Instagram
+post, a Sunday pin) and called it a series.
+
+**The rule.**
+1. The quiz concept (the question plus the "I have no clue" answer) runs at most once in 28 days
+   on a channel.
+2. The lineup layout runs at most once in 14 days on a channel, and with different copy each time.
+3. One good post is evidence about a concept, not a licence to repeat it. The next week starts from
+   new ideas; a repeat needs a reason written in the ledger note.
+
+**Enforced by.** `render/diversity-gate.js` check 13 fails a post that breaks either gap.
+
+### F-025 · 2026-12-02 · The scenario has to need the app, and the reel has to say how it helps
+
+**Source.** Travis's Buffer notes of Nov 30 on d04r-ig ("good start and building up the problem, but
+you never really hit the value prop or made it clear how ieatz helps with the problem. 'eggs and that
+cheese' sounds non-human. and if you need an app to tell you to combine eggs and cheese you are a
+special kind of human, this is typically for more advanced recipes than 2 ingredient combos") and
+dp05-pin ("'forgot the buns' isnt really a reason to use ieatz - your intention was already burger
+bowl... drop the concept").
+
+**The rule.**
+1. Before a post is cut, answer in the ledger `why`: what could this person not have done without
+   iEatz? If the answer is "nothing" (two ingredients anyone would combine, a dish they had already
+   decided on), the concept is dead. Pick a situation with real ingredients and no obvious meal.
+2. A reel that builds a problem ends by showing the fix: the last beat is a real app screen and one
+   plain sentence saying what iEatz does about the problem just shown. A tagline is not enough.
+3. Lines are things a person would say out loud. "Eggs and that cheese" is not.
+
+### F-026 · 2026-12-02 · Name the food that is in the photo
+
+**Source.** Travis's Buffer note of Nov 30 on dp03-pin: "not squash. these are potatoes". The photo
+index described own/2026-10-29-travis-img6358.jpg as squash, and three posts repeated it.
+
+**The rule.** The description in `assets/photos/photos.json` is a claim, checked against the photo
+itself before it is first used. If the food cannot be told for certain from the picture, the copy
+uses the word Travis would (ask him), or a word that is safely true. img6358 is potatoes.
+
+### F-027 · 2026-12-02 · Buffer notes are read through Buffer's API, and Buffer writes do not ask
+
+**What happened.** From Oct 3 to Dec 1 every feedback run reported "no notes". The query it used
+(a `notes` field on posts, later the connector's `get_post`) returns an empty list whatever is in
+Buffer, because note access needs the `notes:read` permission and the connector's token does not
+have it. Travis's notes of Nov 5, Nov 21 and Nov 30 were never seen until he sent a screenshot.
+
+**The rule.**
+1. Notes are read with `node social/feedback/buffer-api.js dump <since> <dir>` (Buffer's own API at
+   api.buffer.com, a personal API key saved on the iEatz cloud environment). The connector's `notes`
+   field is never trusted.
+2. An empty result is checked once against a post known to carry a note before "No new feedback" is
+   reported. Silence from a tool is not evidence that Travis said nothing.
+3. Travis, Dec 2: full permission for every Buffer read and write. Writes go through
+   `buffer-api.js edit`, which does not prompt. New creative still lands as a draft for him to
+   schedule; that is his review step, not a permission question.

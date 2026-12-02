@@ -30,7 +30,7 @@
  "posts": [
   {
    "id": "dp30-pin",
-   "status": "draft",
+   "status": "sent",
    "channel": "pinterest",
    "dueAt": "2026-11-30T12:10:00-08:00",
    "file": "assets/pinterest/nov16/p18-pin-pancakes-thread.png",
@@ -62,7 +62,7 @@
   },
   {
    "id": "d30r-ig",
-   "status": "draft",
+   "status": "sent",
    "channel": "instagram",
    "format": "reel",
    "dueAt": "2026-11-30T17:15:00-08:00",
@@ -115,7 +115,7 @@
   },
   {
    "id": "dp01-pin",
-   "status": "draft",
+   "status": "sent",
    "channel": "pinterest",
    "format": "static",
    "dueAt": "2026-12-01T12:10:00-08:00",
@@ -147,7 +147,7 @@
   },
   {
    "id": "dp02-pin",
-   "status": "draft",
+   "status": "sent",
    "channel": "pinterest",
    "format": "static",
    "dueAt": "2026-12-02T12:10:00-08:00",
@@ -179,7 +179,7 @@
   },
   {
    "id": "d02-ig",
-   "status": "draft",
+   "status": "planned",
    "channel": "instagram",
    "format": "static",
    "dueAt": "2026-12-02T18:45:00-08:00",
@@ -206,7 +206,7 @@
   },
   {
    "id": "dp03-pin",
-   "status": "draft",
+   "status": "planned",
    "channel": "pinterest",
    "dueAt": "2026-12-03T12:10:00-08:00",
    "file": "assets/pinterest/nov30/dp03-pin-potatoes-bleed.png",
@@ -238,7 +238,7 @@
   },
   {
    "id": "dp04-pin",
-   "status": "draft",
+   "status": "planned",
    "channel": "pinterest",
    "format": "static",
    "dueAt": "2026-12-04T12:10:00-08:00",
@@ -271,7 +271,7 @@
   },
   {
    "id": "d04r-ig",
-   "status": "draft",
+   "status": "planned",
    "channel": "instagram",
    "format": "reel",
    "dueAt": "2026-12-04T17:15:00-08:00",
@@ -324,7 +324,7 @@
   },
   {
    "id": "dp05-pin",
-   "status": "draft",
+   "status": "planned",
    "channel": "pinterest",
    "dueAt": "2026-12-05T12:10:00-08:00",
    "file": "assets/pinterest/nov30/dp05-pin-beans-bleed.png",
@@ -355,7 +355,7 @@
   },
   {
    "id": "dp06-pin",
-   "status": "draft",
+   "status": "planned",
    "channel": "pinterest",
    "format": "static",
    "dueAt": "2026-12-06T12:10:00-08:00",
