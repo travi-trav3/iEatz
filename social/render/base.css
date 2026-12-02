@@ -470,6 +470,12 @@ html.footage,html.footage body,.ig-bleed.footage{background:transparent}
 
 /* ---------- 9:16 frames (1080x1920 story/reel): keep type out of the platform UI bands ---------- */
 @media (max-aspect-ratio: 10/16){
+  /* device as a reel end card (Dec 2 2026): type and phone sized for a phone screen, clear of Instagram's top and bottom UI */
+  .t-device{padding:250px 0 340px}
+  .t-device .dhead{padding:0 70px;gap:28px}
+  .t-device .head{font-size:128px}
+  .t-device .dcap{font-size:44px;line-height:1.34;max-width:900px}
+  .t-device .phone{width:600px}
   .badge.corner.tl,.badge.corner.tr,.pager{top:250px}
   .badge.corner.bl,.badge.corner.br{bottom:330px}
   .foot-dark.abs{bottom:330px}

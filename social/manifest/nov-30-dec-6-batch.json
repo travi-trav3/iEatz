@@ -1,388 +1,387 @@
 {
-  "organization": {
-    "name": "Applied Intelligence Co.",
-    "id": "6a138b7d82bb2ed009fed356"
+ "organization": {
+  "name": "Applied Intelligence Co.",
+  "id": "6a138b7d82bb2ed009fed356"
+ },
+ "channels": {
+  "pinterest": {
+   "id": "6a7a4b64b2d9d577435279f6"
   },
-  "channels": {
-    "pinterest": {
-      "id": "6a7a4b64b2d9d577435279f6"
-    },
-    "instagram": {
-      "id": "6a14b495c687a22dd4267bfc"
-    }
+  "instagram": {
+   "id": "6a14b495c687a22dd4267bfc"
+  }
+ },
+ "urlBase": "https://raw.githubusercontent.com/travi-trav3/iEatz/add-food-photography/",
+ "appStoreUrl": "https://apps.apple.com/us/app/id6475559706",
+ "igMetadata": {
+  "post": {
+   "type": "post",
+   "shouldShareToFeed": true
   },
-  "urlBase": "https://raw.githubusercontent.com/travi-trav3/iEatz/add-food-photography/",
-  "appStoreUrl": "https://apps.apple.com/us/app/id6475559706",
-  "igMetadata": {
-    "post": {
-      "type": "post",
-      "shouldShareToFeed": true
-    },
-    "reel": {
-      "type": "reel",
-      "shouldShareToFeed": true
-    }
+  "reel": {
+   "type": "reel",
+   "shouldShareToFeed": true
+  }
+ },
+ "batch": "nov-30-dec-6",
+ "createdAt": "2026-11-27",
+ "renderBatch": "social/render/batches/nov-30-dec-6.json",
+ "note": "Week of Mon Nov 30, from the plan Travis approved Nov 27 (claude.ai/artifact/EsUsLFryhfQcJpBkEVjhMn). Two footage reels, the fridge quiz as a series, seven pins (three re-slotted from Nov 16-29). st07 lives in send-this.json. ON HOLD: the Sunday reel 'Fridge quiz, live' (d06r) needs a 15 minute shoot and a real screen recording of iEatz answering; nothing comparable exists online and no app screen may be invented.",
+ "posts": [
+  {
+   "id": "dp30-pin",
+   "status": "draft",
+   "channel": "pinterest",
+   "dueAt": "2026-11-30T12:10:00-08:00",
+   "file": "assets/pinterest/nov16/p18-pin-pancakes-thread.png",
+   "renderBatchFile": "p18-pin-pancakes-thread",
+   "pillar": "Recipe/Food",
+   "topic": "Pancakes",
+   "cta": "app-value",
+   "format": "static",
+   "hook": "surprise",
+   "board": "School lunch and family dinner ideas",
+   "boardServiceId": "1011339728762228742",
+   "url": "https://ieatzhealthy.com/",
+   "title": "Pancakes without pancake mix: flour, eggs and milk for weekend breakfast",
+   "text": "no pancake mix in the house and nobody's going to the store at 9 AM. flour, eggs, milk. that's pancakes, you just haven't decided yet.\n\ntell iEatz the three and it writes the recipe in seconds, calories and protein estimated. syrup to Instacart if you're out. free on iOS and Android.",
+   "alt": "Pin in a text-thread layout on mint. Headline: You don't need pancake mix to make pancakes. Subheader: We told the iEatz app we had flour, eggs and milk. It wrote the recipe. Messages: we're out of pancake mix / we have flour, eggs and milk / iEatz says that's enough for pancakes / a photo of a stack of pancakes with maple syrup behind / ok I'm coming downstairs.",
+   "qa": {
+    "verdict": "pass",
+    "rounds": 5,
+    "read": "you can make pancakes without the mix; an app worked it out from what was in the kitchen",
+    "fixed": [
+     "the approved p05 v5, re-slotted: the Nov 5 draft never ran",
+     "removed the unverified 'about 12 g a stack' from the description"
+    ]
+   },
+   "why": "Everyone thinks pancakes need the box; the thread shows the moment iEatz says flour, eggs and milk are enough, and ends on the stack.",
+   "app": "Tell iEatz flour, eggs and milk and it writes the pancakes, calories and protein estimated.",
+   "note": "Rendered Nov 8 as p18-pin, superseded by the Thanksgiving campaign and never posted. Re-slotted for the week of Nov 30 (plan approved by Travis Nov 27). Link moved from the App Store to the landing page so Android works too.",
+   "bufferId": "6b0a028723fb5b7700f89d0d"
   },
-  "batch": "nov-30-dec-6",
-  "createdAt": "2026-11-27",
-  "renderBatch": "social/render/batches/nov-30-dec-6.json",
-  "note": "Week of Mon Nov 30, from the plan Travis approved Nov 27 (claude.ai/artifact/EsUsLFryhfQcJpBkEVjhMn). Two footage reels, the fridge quiz as a series, seven pins (three re-slotted from Nov 16-29). st07 lives in send-this.json. ON HOLD: the Sunday reel 'Fridge quiz, live' (d06r) needs a 15 minute shoot and a real screen recording of iEatz answering; nothing comparable exists online and no app screen may be invented.",
-  "posts": [
-    {
-      "id": "dp30-pin",
-      "status": "draft",
-      "channel": "pinterest",
-      "dueAt": "2026-11-30T12:10:00-08:00",
-      "file": "assets/pinterest/nov16/p18-pin-pancakes-thread.png",
-      "renderBatchFile": "p18-pin-pancakes-thread",
-      "pillar": "Recipe/Food",
-      "topic": "Pancakes",
-      "cta": "app-value",
-      "format": "static",
-      "hook": "surprise",
-      "board": "School lunch and family dinner ideas",
-      "boardServiceId": "1011339728762228742",
-      "url": "https://ieatzhealthy.com/",
-      "title": "Pancakes without pancake mix: flour, eggs and milk for weekend breakfast",
-      "text": "no pancake mix in the house and nobody's going to the store at 9 AM. flour, eggs, milk. that's pancakes, you just haven't decided yet.\n\ntell iEatz the three and it writes the recipe in seconds, calories and protein estimated. syrup to Instacart if you're out. free on iOS and Android.",
-      "alt": "Pin in a text-thread layout on mint. Headline: You don't need pancake mix to make pancakes. Subheader: We told the iEatz app we had flour, eggs and milk. It wrote the recipe. Messages: we're out of pancake mix / we have flour, eggs and milk / iEatz says that's enough for pancakes / a photo of a stack of pancakes with maple syrup behind / ok I'm coming downstairs.",
-      "qa": {
-        "verdict": "pass",
-        "rounds": 5,
-        "read": "you can make pancakes without the mix; an app worked it out from what was in the kitchen",
-        "fixed": [
-          "the approved p05 v5, re-slotted: the Nov 5 draft never ran",
-          "removed the unverified 'about 12 g a stack' from the description"
-        ]
-      },
-      "why": "Everyone thinks pancakes need the box; the thread shows the moment iEatz says flour, eggs and milk are enough, and ends on the stack.",
-      "app": "Tell iEatz flour, eggs and milk and it writes the pancakes, calories and protein estimated.",
-      "note": "Rendered Nov 8 as p18-pin, superseded by the Thanksgiving campaign and never posted. Re-slotted for the week of Nov 30 (plan approved by Travis Nov 27). Link moved from the App Store to the landing page so Android works too.",
-      "bufferId": "6b0a028723fb5b7700f89d0d"
-    },
-    {
-      "id": "d30r-ig",
-      "status": "draft",
-      "channel": "instagram",
-      "format": "reel",
-      "dueAt": "2026-11-30T17:15:00-08:00",
-      "file": "assets/social/nov30/d30r-ig-shelf-to-bin.mp4",
-      "cover": "assets/social/nov30/d30r-ig-shelf-to-bin-cover.png",
-      "renderBatchFile": "d30r-ig-shelf-to-bin",
-      "pillar": "Fridge to dinner",
-      "topic": "Food waste: from the shelf to the bin",
-      "cta": "app-value",
-      "hook": "problem",
-      "sound": {
-        "recommendation": "Run it on its own sound: the bin lid and the bottle landing are the point. Add a track only if you want one.",
-        "picks": [
-          {
-            "title": "Like A Star",
-            "artist": "Otis McDonald",
-            "source": "fit",
-            "why": "soft and warm under food going in the bin: the gentleness makes the waste read sadder and funnier than anything dramatic would"
-          },
-          {
-            "title": "Sunset Circuit",
-            "artist": "Fellow Travelers",
-            "source": "fit",
-            "why": "unbothered mid-tempo: the joke is how calmly $12.59 of beef goes in the bin"
-          }
-        ],
-        "search": [
-          "soft piano",
-          "lofi sad",
-          "calm acoustic"
-        ],
-        "cue": "keep the bed low enough that the lid and the thud of the tray still land at 1.5 s; no swell until the last line at 10.6 s"
-      },
-      "text": "about a week from the shelf to the bin.\n\n$12.59 of beef. a $7.39 chocolate milk. bananas i swore i'd eat. none of it had a plan.\n\niEatz is the plan. add what's in your fridge and it writes dinner from what you already have, while it's still food. free on iOS and Android. link in bio.\n\n#foodwaste #fridgecleanout #whatsfordinner #groceryhaul #ieatzhealthy",
-      "firstComment": "what's the last thing you threw out that you fully meant to cook?",
-      "qa": {
-        "verdict": "pass",
-        "rounds": 2,
-        "read": "someone drops a $12.59 tray of beef in the bin, then we see them buying it a week earlier, same with a $7.39 chocolate milk and some bananas; all of it was dinner a week ago and iEatz writes dinner from the fridge before food turns",
-        "fixed": [
-          "the bananas line was still up while the protein shake went in: ended it with the bananas clip",
-          "the store beef shot was a blur: moved the cut to where the $12.59 label is readable",
-          "the hold froze a hand mid-throw: let the last clip run until the bin is at rest"
-        ]
-      },
-      "why": "Everyone has carried food from the fridge to the bin that they paid for and meant to cook; the shelf price on screen makes the loss a number, and the store cut shows it was a plan-less purchase, which is the exact gap the app fills.",
-      "app": "Add what is in the fridge to iEatz by hand, or import the receipt, and it writes dinner from what you already have, calories and protein estimated, before the food turns.",
-      "note": "Plan asked Travis whether the bin story is true as told; no answer, so the copy claims only what the footage shows: the label price, the shelf tag, and 'about a week' (store clips uploaded Nov 1, bin clips Nov 9). No exact dates on screen. Sound picks are in the row per F-012; my recommendation is to let it run on its own sound.",
-      "bufferId": "6b0a02b4eada83daa6a2d148"
-    },
-    {
-      "id": "dp01-pin",
-      "status": "draft",
-      "channel": "pinterest",
-      "format": "static",
-      "dueAt": "2026-12-01T12:10:00-08:00",
-      "file": "assets/pinterest/nov30/dp01-pin-fridge-quiz-lineup.png",
-      "renderBatchFile": "dp01-pin-fridge-quiz-lineup",
-      "pillar": "Fridge to dinner",
-      "topic": "Fridge quiz",
-      "cta": "app-value",
-      "hook": "surprise",
-      "board": "Pantry meals and fridge clean out",
-      "boardServiceId": "1011339728762228744",
-      "url": "https://ieatzhealthy.com/",
-      "title": "Fridge clean out dinner ideas: what to make with eggs, rice, spinach and half an onion",
-      "text": "What do half an onion, two eggs, last night's rice and a bag of spinach have in common? I have no clue. iEatz does.\n\nAdd whatever is left in your fridge and the app writes recipes for any meal from what you already have, with calories and protein estimated. Anything missing goes to Instacart in a tap. Free on iOS and Android.",
-      "alt": "Pin on cream paper. Headline: What do these four have in common? Four labeled photos: red onion halves tagged half an onion, two brown eggs tagged two eggs, a bowl of cooked rice tagged last night's rice, a bowl of spinach tagged spinach on a deadline. A dark green band below reads: I have no clue. iEatz does. Add whatever is left in your fridge. iEatz writes recipes for any meal from what you already have.",
-      "qa": {
-        "verdict": "pass",
-        "rounds": 2,
-        "read": "a quiz: half an onion, two eggs, last night's rice and spinach, what do they have in common, the poster has no clue, iEatz does and writes recipes from what you have",
-        "fixed": [
-          "the eggs photo was mostly blank wall: cropped in to the two eggs"
-        ]
-      },
-      "why": "Every fridge on a weeknight holds four things that never asked to be in the same meal; the riddle is the stare into the fridge, admitting you have no clue is the laugh, and the answer is the product.",
-      "app": "Add what is in the fridge or pantry to iEatz by hand, or import the receipt, and it writes recipes from what you already have with calories and protein estimated; anything missing goes to Instacart.",
-      "photoClaim": "four fridge ingredients, each in its own photo: cut halves of a red onion on a board, two brown eggs, a bowl of cooked white rice, a bowl of fresh spinach",
-      "stockOk": "No own photos of these four ingredients exist; Pexels (free licence) so each tag names a real ingredient. Replace with phone photos from the weekly shoot when they exist.",
-      "bufferId": "6b0c838d3e3c740122dfcfe3"
-    },
-    {
-      "id": "dp02-pin",
-      "status": "draft",
-      "channel": "pinterest",
-      "format": "static",
-      "dueAt": "2026-12-02T12:10:00-08:00",
-      "file": "assets/pinterest/nov30/dp02-pin-receipt-photo.png",
-      "renderBatchFile": "dp02-pin-receipt-photo",
-      "pillar": "The receipt",
-      "topic": "Meal prep from the receipt",
-      "cta": "receipt-scan",
-      "hook": "promise",
-      "board": "Grocery list ideas and meal planning",
-      "boardServiceId": "1011339728762228750",
-      "url": "https://ieatzhealthy.com/",
-      "title": "Meal prep for beginners: plan the week from the groceries you already bought",
-      "text": "Most meal prep advice starts with a plan and a shopping list. Most of us have already shopped.\n\nScan your grocery receipt in iEatz and it adds every item, then writes dinners from what you bought, with calories and protein estimated. Whatever is missing goes to Instacart in a tap. Free on iOS and Android.",
-      "alt": "Pin: the iEatz receipt scan screen, a paper grocery receipt under a green scan line and a card reading Found 10 items with cilantro, romaine hearts, limes, avocados, tortillas, bananas, eggs, apples and sweet onion ticked. Below on cream paper, the headline: Meal prep starts with the receipt. Three chips: Scan the receipt, Pick a dinner iEatz writes, Missing items go to Instacart.",
-      "qa": {
-        "verdict": "pass",
-        "rounds": 3,
-        "read": "an app scanning a grocery receipt and finding ten items; meal prep starts with the receipt: scan it, pick a dinner, missing items to Instacart",
-        "fixed": [
-          "first cut on the steps layout: headline shrank to a caption and half the panel was empty",
-          "rebuilt on the photo layout so the real scan screen is the picture and the headline is large"
-        ]
-      },
-      "why": "Everyone who searches meal prep in January is told to plan first and shop second; most people have already shopped, so the plan should start from the receipt they are holding.",
-      "app": "Receipt import: scan the receipt and iEatz adds the items, then writes recipes from them with calories and protein estimated; missing items go to Instacart.",
-      "photoClaim": "the iEatz receipt scan: a paper grocery receipt under the scan line and the list of items it found, ready to add to inventory",
-      "bufferId": "6b0c839c29c771e720d1459d"
-    },
-    {
-      "id": "d02-ig",
-      "status": "draft",
-      "channel": "instagram",
-      "format": "static",
-      "dueAt": "2026-12-02T18:45:00-08:00",
-      "file": "assets/social/nov30/d02-ig-fridge-quiz-lineup.png",
-      "renderBatchFile": "d02-ig-fridge-quiz-lineup",
-      "pillar": "Fridge to dinner",
-      "topic": "Fridge quiz no. 2",
-      "cta": "engagement",
-      "hook": "surprise",
-      "text": "half an onion, two eggs, last night's rice and a bag of spinach with about a day left.\n\ni have no clue what that is. iEatz does.\n\nyour turn. comment four things in your fridge and we'll run them through the app and tell you what it makes.\n\n#fridgecleanout #whatsfordinner #easydinner #mealplanning #ieatzhealthy",
-      "firstComment": "we'll start: half a jar of salsa, tortillas, one sad zucchini, cheddar.",
-      "alt": "A quiz card on cream paper. Headline: What do these four have in common? Four labeled photos: red onion halves tagged half an onion, two brown eggs tagged two eggs, a bowl of cooked rice tagged last night's rice, a bowl of spinach tagged spinach on a deadline. A dark green band below reads: I have no clue. iEatz does. Add whatever is left in your fridge. iEatz writes recipes for any meal from what you already have.",
-      "qa": {
-        "verdict": "pass",
-        "rounds": 2,
-        "read": "fridge quiz no. 2: half an onion, two eggs, last night's rice and spinach, what do they have in common, no clue, iEatz does",
-        "fixed": [
-          "the eggs photo was mostly blank wall: cropped in to the two eggs"
-        ]
-      },
-      "why": "Every fridge on a weeknight holds four things that never asked to be in the same meal; the riddle is the stare into the fridge, admitting you have no clue is the laugh, and the answer is the product.",
-      "app": "Add what is in the fridge or pantry to iEatz by hand, or import the receipt, and it writes recipes from what you already have with calories and protein estimated; anything missing goes to Instacart.",
-      "photoClaim": "four fridge ingredients, each in its own photo: cut halves of a red onion on a board, two brown eggs, a bowl of cooked white rice, a bowl of fresh spinach",
-      "stockOk": "No own photos of these four ingredients exist; Pexels (free licence) so each tag names a real ingredient.",
-      "note": "Planned as a three-slide carousel ending on a real app screenshot of what iEatz wrote for these four. The screenshot has to come from Travis's phone and no app screen may be invented, so this ships as the single quiz frame. The caption's comment game needs Travis to run commenters' ingredients through the app and reply.",
-      "bufferId": "6b0c83a77409e3e862a8d2f3"
-    },
-    {
-      "id": "dp03-pin",
-      "status": "draft",
-      "channel": "pinterest",
-      "dueAt": "2026-12-03T12:10:00-08:00",
-      "file": "assets/pinterest/nov16/p17-pin-squash-bleed.png",
-      "renderBatchFile": "p17-pin-squash-bleed",
-      "pillar": "Recipe/Food",
-      "topic": "Sheet pan",
-      "cta": "app-value",
-      "format": "static",
-      "hook": "surprise",
-      "board": "Cheap healthy dinners on a budget",
-      "boardServiceId": "1011339728762228747",
-      "url": "https://ieatzhealthy.com/",
-      "title": "Roasted squash and sweet potato sheet pan dinner from what's left in the drawer",
-      "text": "the half squash has been in the drawer since tuesday and the sweet potatoes are rolling around under it. one tray, charred edges. that's dinner.\n\ntell iEatz the two and it writes the tray in seconds, calories and protein estimated, and sends the protein you're missing to Instacart. free on iOS and Android.",
-      "alt": "Pin: a sheet pan of roasted purple sweet potato chunks and slabs of squash, some charred, on a wooden table. Headline: The half squash in the drawer became dinner. Subheader: We told the iEatz app what was left. It wrote the sheet pan recipe.",
-      "qa": {
-        "verdict": "pass",
-        "rounds": 1,
-        "read": "the leftover squash became dinner because the iEatz app wrote a recipe from it",
-        "fixed": [
-          "rebuild of p07 (photo layout, failed review) as a bleed with the app named in a subheader"
-        ]
-      },
-      "why": "The half squash nobody had a plan for is the most common thing in a crisper drawer; the charred tray says it was dinner all along.",
-      "app": "Add what you have to iEatz and it writes the recipe with calories and protein estimated; the missing protein goes to Instacart.",
-      "note": "Rendered Nov 8 as p17-pin, superseded by the Thanksgiving campaign and never posted. Re-slotted for the week of Nov 30 (plan approved by Travis Nov 27). Link moved from the App Store to the landing page so Android works too.",
-      "bufferId": "6b0c83bcf3fb62025661068c"
-    },
-    {
-      "id": "dp04-pin",
-      "status": "draft",
-      "channel": "pinterest",
-      "format": "static",
-      "dueAt": "2026-12-04T12:10:00-08:00",
-      "file": "assets/pinterest/nov30/dp04-pin-pantry-photo.png",
-      "renderBatchFile": "dp04-pin-pantry-photo",
-      "pillar": "Fridge to dinner",
-      "topic": "Pantry staples",
-      "cta": "app-value",
-      "hook": "surprise",
-      "board": "Pantry meals and fridge clean out",
-      "boardServiceId": "1011339728762228744",
-      "url": "https://ieatzhealthy.com/",
-      "title": "Pantry staples meal ideas: dinner from the jars you already have",
-      "text": "Lentils, rice, oats, the grains you bought with good intentions. Dinner is already in those jars.\n\nAdd what is in your pantry to iEatz and it writes recipes from what you already have, with calories and protein estimated. Anything missing goes to Instacart in a tap. Free on iOS and Android.",
-      "alt": "Pin: seven glass storage jars of lentils, grains and rice stacked on a pale shelf. Below on cream paper, the headline: Dinner is already in these jars. Four chips: Add what is in your pantry, iEatz writes the recipe, Calories and protein estimated, Missing items go to Instacart.",
-      "qa": {
-        "verdict": "pass",
-        "rounds": 2,
-        "read": "jars of lentils and grains; dinner is already in these jars; add your pantry and iEatz writes the recipe",
-        "fixed": [
-          "first cut said 'Five dinners are already on these shelves' over a shelf of coffee pods, chocolate spread and wine, with chips naming rice, eggs and beans that were not in the photo (the F-022 failure): swapped to the jars photo and a headline that is true of it"
-        ]
-      },
-      "why": "Before a January shop the pantry is full of half-used staples nobody counts as dinner; the jars are the photo and the point: the next meal is already owned, and the app writes it.",
-      "app": "Add your pantry staples to iEatz by hand, or import the receipt, and it writes recipes from what you already have with calories and protein estimated; anything missing goes to Instacart.",
-      "photoClaim": "glass storage jars of lentils, grains and rice on a pale shelf",
-      "stockOk": "Library photo, last used Oct 18; no own pantry photo exists.",
-      "bufferId": "6b0c83d4f3fb6202566111d1"
-    },
-    {
-      "id": "d04r-ig",
-      "status": "draft",
-      "channel": "instagram",
-      "format": "reel",
-      "dueAt": "2026-12-04T17:15:00-08:00",
-      "file": "assets/social/nov30/d04r-ig-no-list-haul.mp4",
-      "cover": "assets/social/nov30/d04r-ig-no-list-haul-cover.png",
-      "renderBatchFile": "d04r-ig-no-list-haul",
-      "pillar": "The receipt",
-      "topic": "Grocery run with no list",
-      "cta": "receipt-scan",
-      "hook": "problem",
-      "sound": {
-        "recommendation": "Run it on its own sound: store hum, then the pan. Add a track only if you want one.",
-        "picks": [
-          {
-            "title": "Sunset Circuit",
-            "artist": "Fellow Travelers",
-            "source": "fit",
-            "why": "easy mid-tempo under 'went in with no list': calm music against a climbing total is the joke"
-          },
-          {
-            "title": "Like A Star",
-            "artist": "Otis McDonald",
-            "source": "fit",
-            "why": "warm for the eggs and the plate at the end if the first half runs on store sound"
-          }
-        ],
-        "search": [
-          "upbeat kitchen",
-          "funky groove",
-          "lofi morning"
-        ],
-        "cue": "a beat on each grab at 0, 2.2 and 4.2 s; drop out at the 9:30 still (6.2 s); back in on the cheese hitting the eggs at 8.3 s"
-      },
-      "text": "no list. $24.67 in and still no dinner at 9:30.\n\nthe eggs and the cheese made it to breakfast. the rest of the bag needed a plan.\n\nscan the receipt and iEatz writes the week from what you actually bought, calories and protein estimated, anything missing sent to Instacart. free on iOS and Android. link in bio.\n\n#groceryhaul #grocerybudget #whatsfordinner #mealplanning #ieatzhealthy",
-      "firstComment": "what's the most random thing in your last grocery bag?",
-      "qa": {
-        "verdict": "pass",
-        "rounds": 2,
-        "read": "someone shops with no list, the total climbs to $24.67, at 9:30 pm there is still no dinner, the next morning the eggs and cheese become one meal; scan the receipt and iEatz writes the rest of the week",
-        "fixed": [
-          "the plan said 'dinner anyway' over the eggs, but the stove clock in that clip reads 8:19 and it was breakfast: the line is now 'Next morning: eggs and that cheese.'",
-          "'9:30 pm. Nothing to eat.' sat over a counter full of food: changed to 'Still no dinner.'",
-          "the beef shot was a blur: moved the cut to the readable label"
-        ]
-      },
-      "why": "A grocery run with no list ends with a full bag and nothing to eat that night; the running total is the pain, the eggs the next morning are the one meal anyone can see in the bag, and the receipt is how the app finds the others.",
-      "app": "Receipt import: scan the receipt and iEatz writes the week from what you bought, calories and protein estimated; the missing items go to Instacart.",
-      "note": "Prices are the shelf tags and the label in frame: cheese $4.69, chocolate milk $7.39, beef $12.59. Sound picks are in the row per F-012; my recommendation is to let it run on its own sound.",
-      "bufferId": "6b0c83c97409e3e862a8de86"
-    },
-    {
-      "id": "dp05-pin",
-      "status": "draft",
-      "channel": "pinterest",
-      "dueAt": "2026-12-05T12:10:00-08:00",
-      "file": "assets/pinterest/nov16/p24-pin-burgerbowl-thread.png",
-      "renderBatchFile": "p24-pin-burgerbowl-thread",
-      "pillar": "Recipe/Food",
-      "topic": "Burger bowl",
-      "cta": "app-value",
-      "format": "static",
-      "hook": "surprise",
-      "board": "Easy weeknight dinner ideas",
-      "boardServiceId": "1011339728762228746",
-      "url": "https://ieatzhealthy.com/",
-      "title": "Burger bowl without the bun: easy ground beef dinner with avocado and lettuce",
-      "text": "made burgers. forgot buns. didn't go back to the store. made the iEatz burger bowl instead and honestly it was better.\n\nthis one came straight out of iEatz. tell it what you've got and it writes the recipe, calories and protein estimated, buns to Instacart if you must. free on iOS and Android.",
-      "alt": "Pin in a text-thread layout on mint. Headline: We forgot the buns and didn't go back. Subheader: We told the iEatz app what we had. It wrote a burger bowl. Messages: did you get buns / forgot. not going back / iEatz says burger bowl / a photo of a bunless burger bowl with lettuce, tomato, avocado and a pickle, fries and a burger behind / ok this is better.",
-      "qa": {
-        "verdict": "pass",
-        "rounds": 1,
-        "read": "they forgot buns, the iEatz app suggested a burger bowl, and it was better",
-        "fixed": [
-          "rebuild of p02 ('Forgot the buns. Didn't go back.': two fragments, F-021) as a thread with a complete headline"
-        ]
-      },
-      "why": "The forgotten-buns night is universal; the thread turns it into a product moment (iEatz says burger bowl) and ends on Travis's real bowl.",
-      "app": "Tell iEatz the beef, lettuce and avocado and it writes the burger bowl, calories and protein estimated; buns to Instacart if you must.",
-      "note": "Rendered Nov 8 as p24-pin, superseded by the Thanksgiving campaign and never posted. Re-slotted for the week of Nov 30 (plan approved by Travis Nov 27). Link moved from the App Store to the landing page so Android works too.",
-      "bufferId": "6b0c83d8f3fb62025661128f"
-    },
-    {
-      "id": "dp06-pin",
-      "status": "draft",
-      "channel": "pinterest",
-      "format": "static",
-      "dueAt": "2026-12-06T12:10:00-08:00",
-      "file": "assets/pinterest/nov30/dp06-pin-pantry-quiz-lineup.png",
-      "renderBatchFile": "dp06-pin-pantry-quiz-lineup",
-      "pillar": "Fridge to dinner",
-      "topic": "Pantry quiz",
-      "cta": "app-value",
-      "hook": "surprise",
-      "board": "Pantry meals and fridge clean out",
-      "boardServiceId": "1011339728762228744",
-      "url": "https://ieatzhealthy.com/",
-      "title": "Pantry clean out recipes: what to make with canned beans, rice, pasta and salsa",
-      "text": "What do a can of beans, the end of the rice, half a box of penne and a jar of salsa have in common? I have no clue. iEatz does.\n\nAdd what is sitting in your pantry and the app writes recipes for any meal from what you already have, with calories and protein estimated. Anything missing goes to Instacart in a tap. Free on iOS and Android.",
-      "alt": "Pin on cream paper. Headline: What do these four have in common? Four labeled photos: an open can of kidney beans tagged a can of beans, uncooked rice in a scoop tagged the end of the rice, dry penne tagged half a box of penne, jars of tomato salsa tagged salsa from the summer. A dark green band below reads: I have no clue. iEatz does. Add what is sitting in your pantry. iEatz writes recipes for any meal from what you already have.",
-      "qa": {
-        "verdict": "pass",
-        "rounds": 1,
-        "read": "a pantry quiz: a can of beans, rice, penne and salsa, what do they have in common, no clue, iEatz does",
-        "fixed": []
-      },
-      "why": "A pantry clean out always ends with four things that do not look like a meal; the riddle is that shelf, and the answer is the product.",
-      "app": "Add what is in the pantry to iEatz by hand, or import the receipt, and it writes recipes from what you already have with calories and protein estimated; anything missing goes to Instacart.",
-      "photoClaim": "four pantry ingredients, each in its own photo: an open can of red kidney beans, uncooked rice in a wooden scoop, dry penne pasta, jars of tomato salsa",
-      "stockOk": "No own photos of these four ingredients exist; Pexels (free licence) so each tag names a real ingredient.",
-      "bufferId": "6b0c83dc29c771e720d15c47"
-    }
-  ]
+  {
+   "id": "d30r-ig",
+   "status": "draft",
+   "channel": "instagram",
+   "format": "reel",
+   "dueAt": "2026-11-30T17:15:00-08:00",
+   "file": "assets/social/nov30/d30r-ig-shelf-to-bin.mp4",
+   "cover": "assets/social/nov30/d30r-ig-shelf-to-bin-cover.png",
+   "renderBatchFile": "d30r-ig-shelf-to-bin",
+   "pillar": "Fridge to dinner",
+   "topic": "Food waste: from the shelf to the bin",
+   "cta": "app-value",
+   "hook": "problem",
+   "sound": {
+    "recommendation": "Run it on its own sound: the bin lid and the bottle landing are the point. Add a track only if you want one.",
+    "picks": [
+     {
+      "title": "Like A Star",
+      "artist": "Otis McDonald",
+      "source": "fit",
+      "why": "soft and warm under food going in the bin: the gentleness makes the waste read sadder and funnier than anything dramatic would"
+     },
+     {
+      "title": "Sunset Circuit",
+      "artist": "Fellow Travelers",
+      "source": "fit",
+      "why": "unbothered mid-tempo: the joke is how calmly $12.59 of beef goes in the bin"
+     }
+    ],
+    "search": [
+     "soft piano",
+     "lofi sad",
+     "calm acoustic"
+    ],
+    "cue": "keep the bed low enough that the lid and the thud of the tray still land at 1.5 s; no swell until the last line at 10.6 s"
+   },
+   "text": "about a week from the shelf to the bin.\n\n$12.59 of beef. a $7.39 chocolate milk. bananas i swore i'd eat. none of it had a plan.\n\niEatz is the plan. add what's in your fridge and it writes dinner from what you already have, while it's still food. free on iOS and Android. link in bio.\n\n#foodwaste #fridgecleanout #whatsfordinner #groceryhaul #ieatzhealthy",
+   "firstComment": "what's the last thing you threw out that you fully meant to cook?",
+   "qa": {
+    "verdict": "pass",
+    "rounds": 2,
+    "read": "someone drops a $12.59 tray of beef in the bin, then we see them buying it a week earlier, same with a $7.39 chocolate milk and some bananas; all of it was dinner a week ago and iEatz writes dinner from the fridge before food turns",
+    "fixed": [
+     "the bananas line was still up while the protein shake went in: ended it with the bananas clip",
+     "the store beef shot was a blur: moved the cut to where the $12.59 label is readable",
+     "the hold froze a hand mid-throw: let the last clip run until the bin is at rest"
+    ]
+   },
+   "why": "Everyone has carried food from the fridge to the bin that they paid for and meant to cook; the shelf price on screen makes the loss a number, and the store cut shows it was a plan-less purchase, which is the exact gap the app fills.",
+   "app": "Add what is in the fridge to iEatz by hand, or import the receipt, and it writes dinner from what you already have, calories and protein estimated, before the food turns.",
+   "note": "Plan asked Travis whether the bin story is true as told; no answer, so the copy claims only what the footage shows: the label price, the shelf tag, and 'about a week' (store clips uploaded Nov 1, bin clips Nov 9). No exact dates on screen. Sound picks are in the row per F-012; my recommendation is to let it run on its own sound.",
+   "bufferId": "6b0a02b4eada83daa6a2d148"
+  },
+  {
+   "id": "dp01-pin",
+   "status": "draft",
+   "channel": "pinterest",
+   "format": "static",
+   "dueAt": "2026-12-01T12:10:00-08:00",
+   "file": "assets/pinterest/nov30/dp01-pin-fridge-quiz-lineup.png",
+   "renderBatchFile": "dp01-pin-fridge-quiz-lineup",
+   "pillar": "Fridge to dinner",
+   "topic": "Fridge quiz",
+   "cta": "app-value",
+   "hook": "surprise",
+   "board": "Pantry meals and fridge clean out",
+   "boardServiceId": "1011339728762228744",
+   "url": "https://ieatzhealthy.com/",
+   "title": "Fridge clean out dinner ideas: what to make with eggs, rice, spinach and half an onion",
+   "text": "What do half an onion, two eggs, last night's rice and a bag of spinach have in common? I have no clue. iEatz does.\n\nAdd whatever is left in your fridge and the app writes recipes for any meal from what you already have, with calories and protein estimated. Anything missing goes to Instacart in a tap. Free on iOS and Android.",
+   "alt": "Pin on cream paper. Headline: What do these four have in common? Four labeled photos: red onion halves tagged half an onion, two brown eggs tagged two eggs, a bowl of cooked rice tagged last night's rice, a bowl of spinach tagged spinach on a deadline. A dark green band below reads: I have no clue. iEatz does. Add whatever is left in your fridge. iEatz writes recipes for any meal from what you already have.",
+   "qa": {
+    "verdict": "pass",
+    "rounds": 2,
+    "read": "a quiz: half an onion, two eggs, last night's rice and spinach, what do they have in common, the poster has no clue, iEatz does and writes recipes from what you have",
+    "fixed": [
+     "the eggs photo was mostly blank wall: cropped in to the two eggs"
+    ]
+   },
+   "why": "Every fridge on a weeknight holds four things that never asked to be in the same meal; the riddle is the stare into the fridge, admitting you have no clue is the laugh, and the answer is the product.",
+   "app": "Add what is in the fridge or pantry to iEatz by hand, or import the receipt, and it writes recipes from what you already have with calories and protein estimated; anything missing goes to Instacart.",
+   "photoClaim": "four fridge ingredients, each in its own photo: cut halves of a red onion on a board, two brown eggs, a bowl of cooked white rice, a bowl of fresh spinach",
+   "stockOk": "No own photos of these four ingredients exist; Pexels (free licence) so each tag names a real ingredient. Replace with phone photos from the weekly shoot when they exist.",
+   "bufferId": "6b0c838d3e3c740122dfcfe3"
+  },
+  {
+   "id": "dp02-pin",
+   "status": "draft",
+   "channel": "pinterest",
+   "format": "static",
+   "dueAt": "2026-12-02T12:10:00-08:00",
+   "file": "assets/pinterest/nov30/dp02-pin-receipt-photo.png",
+   "renderBatchFile": "dp02-pin-receipt-photo",
+   "pillar": "The receipt",
+   "topic": "Meal prep from the receipt",
+   "cta": "receipt-scan",
+   "hook": "promise",
+   "board": "Grocery list ideas and meal planning",
+   "boardServiceId": "1011339728762228750",
+   "url": "https://ieatzhealthy.com/",
+   "title": "Meal prep for beginners: plan the week from the groceries you already bought",
+   "text": "Most meal prep advice starts with a plan and a shopping list. Most of us have already shopped.\n\nScan your grocery receipt in iEatz and it adds every item, then writes dinners from what you bought, with calories and protein estimated. Whatever is missing goes to Instacart in a tap. Free on iOS and Android.",
+   "alt": "Pin: the iEatz receipt scan screen, a paper grocery receipt under a green scan line and a card reading Found 10 items with cilantro, romaine hearts, limes, avocados, tortillas, bananas, eggs, apples and sweet onion ticked. Below on cream paper, the headline: Meal prep starts with the receipt. Three chips: Scan the receipt, Pick a dinner iEatz writes, Missing items go to Instacart.",
+   "qa": {
+    "verdict": "pass",
+    "rounds": 3,
+    "read": "an app scanning a grocery receipt and finding ten items; meal prep starts with the receipt: scan it, pick a dinner, missing items to Instacart",
+    "fixed": [
+     "first cut on the steps layout: headline shrank to a caption and half the panel was empty",
+     "rebuilt on the photo layout so the real scan screen is the picture and the headline is large"
+    ]
+   },
+   "why": "Everyone who searches meal prep in January is told to plan first and shop second; most people have already shopped, so the plan should start from the receipt they are holding.",
+   "app": "Receipt import: scan the receipt and iEatz adds the items, then writes recipes from them with calories and protein estimated; missing items go to Instacart.",
+   "photoClaim": "the iEatz receipt scan: a paper grocery receipt under the scan line and the list of items it found, ready to add to inventory",
+   "bufferId": "6b0c839c29c771e720d1459d"
+  },
+  {
+   "id": "d02-ig",
+   "status": "draft",
+   "channel": "instagram",
+   "format": "static",
+   "dueAt": "2026-12-02T18:45:00-08:00",
+   "file": "assets/social/nov30/d02-ig-no-opinions-device.png",
+   "renderBatchFile": "d02-ig-no-opinions-device",
+   "pillar": "Fridge to dinner",
+   "topic": "Weeknight fridge, no opinions",
+   "cta": "app-value",
+   "hook": "problem",
+   "text": "it's 6:40. there's chicken, a bunch of asparagus and a bag of spinach in there and you have zero opinions about any of it.\n\niEatz has one. add what's in your fridge and it writes the recipe: pan-seared chicken with asparagus and spinach, 30 minutes, 450 calories, 45 g of protein. missing something? it goes to Instacart in a tap.\n\nfree on iOS and Android. link in bio.\n\n#whatsfordinner #highprotein #easydinner #fridgecleanout #ieatzhealthy",
+   "firstComment": "what's in your fridge right now that you have no opinions about?",
+   "alt": "A mint card. Headline: You have chicken, asparagus, spinach and no opinions. Below: iEatz has one: pan-seared chicken with asparagus and spinach. 30 minutes, 450 calories, 45 g of protein. A phone shows the iEatz recipe screen with a photo of the dish, 30 mins, 450 calories, carbs 10 g, protein 45 g, fat 25 g and a Shop with Instacart button.",
+   "qa": {
+    "verdict": "pass",
+    "rounds": 1,
+    "read": "you have chicken, asparagus and spinach and no idea what to do; the phone shows iEatz already wrote the recipe with the calories and protein",
+    "fixed": []
+   },
+   "why": "At 6:40 on a weeknight the fridge has real food in it and the person has no opinion about any of it; the joke is the missing opinion, and the phone shows iEatz having one, with the numbers.",
+   "app": "Add what is in the fridge or pantry to iEatz by hand, or import the receipt, and it writes recipes from what you already have with calories and protein estimated; anything missing goes to Instacart.",
+   "photoClaim": "a real iEatz recipe screen: Pan-Seared Chicken with Asparagus and Spinach, 30 mins, 450 calories, carbs 10 g, protein 45 g, fat 25 g, with a Shop with Instacart button",
+   "note": "Dec 2: replaces fridge quiz no. 2. Travis's Buffer note (Nov 30): the quiz concept and the 'I have no clue' line get played out; once a month for the concept, every other week for the layout. New concept on the device layout with a real app screen.",
+   "bufferId": "6b0c83a77409e3e862a8d2f3"
+  },
+  {
+   "id": "dp03-pin",
+   "status": "draft",
+   "channel": "pinterest",
+   "dueAt": "2026-12-03T12:10:00-08:00",
+   "file": "assets/pinterest/nov30/dp03-pin-potatoes-bleed.png",
+   "renderBatchFile": "dp03-pin-potatoes-bleed",
+   "pillar": "Recipe/Food",
+   "topic": "Sheet pan",
+   "cta": "app-value",
+   "format": "static",
+   "hook": "surprise",
+   "board": "Cheap healthy dinners on a budget",
+   "boardServiceId": "1011339728762228747",
+   "url": "https://ieatzhealthy.com/",
+   "title": "Roasted potato sheet pan dinner from what's left in the drawer",
+   "text": "the potatoes have been rolling around the drawer since tuesday. one tray, charred edges. that's dinner.\n\ntell iEatz what's left and it writes the tray in seconds, calories and protein estimated, and sends the protein you're missing to Instacart. free on iOS and Android.",
+   "alt": "Pin: a sheet pan of roasted potato chunks, purple, orange and white, some charred, on a wooden table. Headline: The potatoes in the drawer became dinner. Subheader: We told the iEatz app what was left. It wrote the sheet pan recipe.",
+   "qa": {
+    "verdict": "pass",
+    "rounds": 1,
+    "read": "the leftover squash became dinner because the iEatz app wrote a recipe from it",
+    "fixed": [
+     "rebuild of p07 (photo layout, failed review) as a bleed with the app named in a subheader"
+    ]
+   },
+   "why": "Everyone has potatoes rolling around a drawer with no plan for them; one tray is the whole dinner, and it is one of Travis's own iEatz dinners.",
+   "app": "Add what you have to iEatz and it writes the recipe with calories and protein estimated; the missing protein goes to Instacart.",
+   "note": "Dec 2: Travis's Buffer note (Nov 30): 'not squash. these are potatoes'. Headline, title, caption and alt corrected; the photo index said squash and was wrong.",
+   "bufferId": "6b0c83bcf3fb62025661068c",
+   "photoClaim": "a sheet pan of roasted potato chunks, purple, orange and white, some charred, on a wooden table"
+  },
+  {
+   "id": "dp04-pin",
+   "status": "draft",
+   "channel": "pinterest",
+   "format": "static",
+   "dueAt": "2026-12-04T12:10:00-08:00",
+   "file": "assets/pinterest/nov30/dp04-pin-lentils-photo.png",
+   "renderBatchFile": "dp04-pin-lentils-photo",
+   "pillar": "Fridge to dinner",
+   "topic": "Pantry staples",
+   "cta": "app-value",
+   "hook": "surprise",
+   "board": "Pantry meals and fridge clean out",
+   "boardServiceId": "1011339728762228744",
+   "url": "https://ieatzhealthy.com/",
+   "title": "Pantry staples meal ideas: dinner from the jars you already have",
+   "text": "you bought the lentils in january. for your health. it is now december.\n\nthey're still good. so is the rice, and whatever that third jar is. add your pantry to iEatz and it writes dinner from it tonight, calories and protein estimated, anything missing sent to Instacart. free on iOS and Android.",
+   "alt": "Pin: seven glass storage jars of lentils, grains and rice stacked on a pale shelf. Below on cream paper, the headline: You bought these lentils in January. Three chips: They are still good, Add your pantry to iEatz, It writes dinner tonight.",
+   "qa": {
+    "verdict": "pass",
+    "rounds": 2,
+    "read": "jars of lentils and grains; dinner is already in these jars; add your pantry and iEatz writes the recipe",
+    "fixed": [
+     "first cut said 'Five dinners are already on these shelves' over a shelf of coffee pods, chocolate spread and wine, with chips naming rice, eggs and beans that were not in the photo (the F-022 failure): swapped to the jars photo and a headline that is true of it"
+    ]
+   },
+   "why": "Every pantry has a jar bought in a burst of good intentions and never opened; naming the month is the laugh, and the app is what finally uses it.",
+   "app": "Add your pantry staples to iEatz by hand, or import the receipt, and it writes recipes from what you already have with calories and protein estimated; anything missing goes to Instacart.",
+   "photoClaim": "glass storage jars of lentils, grains and rice on a pale shelf",
+   "stockOk": "Library photo, last used Oct 18; no own pantry photo exists.",
+   "bufferId": "6b0c83d4f3fb6202566111d1",
+   "note": "Dec 2: Travis's Buffer note (Nov 30): 'weak content copy is not strong enough'. Headline and caption rewritten around a true, specific joke (the January lentils)."
+  },
+  {
+   "id": "d04r-ig",
+   "status": "draft",
+   "channel": "instagram",
+   "format": "reel",
+   "dueAt": "2026-12-04T17:15:00-08:00",
+   "file": "assets/social/nov30/d04r-ig-no-list-haul-r2.mp4",
+   "cover": "assets/social/nov30/d04r-ig-no-list-haul-r2-cover.png",
+   "renderBatchFile": "d04r-ig-no-list-haul",
+   "pillar": "The receipt",
+   "topic": "Grocery run with no list",
+   "cta": "receipt-scan",
+   "hook": "problem",
+   "sound": {
+    "recommendation": "Run it on its own sound: store hum, then the pan. Add a track only if you want one.",
+    "picks": [
+     {
+      "title": "Sunset Circuit",
+      "artist": "Fellow Travelers",
+      "source": "fit",
+      "why": "easy mid-tempo under 'went in with no list': calm music against a climbing total is the joke"
+     },
+     {
+      "title": "Like A Star",
+      "artist": "Otis McDonald",
+      "source": "fit",
+      "why": "warm for the eggs and the plate at the end if the first half runs on store sound"
+     }
+    ],
+    "search": [
+     "upbeat kitchen",
+     "funky groove",
+     "lofi morning"
+    ],
+    "cue": "a beat on each grab at 0, 2.2 and 4.2 s; drop out at the 9:30 still (6.2 s); back in on the cheese hitting the eggs at 8.3 s"
+   },
+   "text": "🎵 PICK ONE IN MUSIC, THEN DELETE THIS BLOCK\n(or run it on its own sound: store hum, then quiet)\n1) Sunset Circuit · Fellow Travelers (calm music against a climbing total)\n2) Like A Star · Otis McDonald (warm under the app screen at the end)\nnot there? search: upbeat kitchen / funky groove / lofi morning\n\nno list. $24.67 in three grabs, and at 9:30 there's a full bag on the stove and no dinner.\n\nthe dinners are in the bag. scan the receipt and iEatz reads what you bought and writes the week from it: real recipes, calories and protein estimated, anything missing sent to Instacart.\n\nfree on iOS and Android. link in bio.\n\n#groceryhaul #grocerybudget #whatsfordinner #mealplanning #ieatzhealthy",
+   "firstComment": "what's the most random thing in your last grocery bag?",
+   "qa": {
+    "verdict": "pass",
+    "rounds": 4,
+    "read": "someone shops with no list, the total climbs to $24.67, at 9:30 pm there is a full bag and no dinner; the dinners are in the bag: scan the receipt and iEatz writes the week",
+    "fixed": [
+     "Travis: the value prop never landed and the eggs-and-cheese beat was a two-ingredient non-recipe: cut the eggs, ended on a real receipt-scan screen",
+     "the app screen ending was too small to read at reel size: larger type and phone",
+     "the ending named beef, potatoes and broccoli over a scan screen that lists other items: the line now says 'what is in the bag'"
+    ]
+   },
+   "why": "A grocery run with no list ends with a full bag and nothing to eat that night; the running total is the pain, the bag on the stove at 9:30 is the proof, and the last four seconds show the fix on a real app screen: scan the receipt and iEatz writes the dinners that were in the bag.",
+   "app": "Receipt import: scan the receipt and iEatz writes the week from what you bought, calories and protein estimated; the missing items go to Instacart.",
+   "note": "Dec 2 recut after Travis's Buffer note (Nov 30): good build-up of the problem but the value prop never landed; 'eggs and that cheese' sounds non-human and nobody needs an app to combine eggs and cheese. The eggs are gone. The reel now ends on a real receipt-scan screen for 4.4 s: 'Scan the receipt. iEatz reads what you bought and writes the week.' Prices are the shelf tags and the label in frame.",
+   "bufferId": "6b0c83c97409e3e862a8de86"
+  },
+  {
+   "id": "dp05-pin",
+   "status": "draft",
+   "channel": "pinterest",
+   "dueAt": "2026-12-05T12:10:00-08:00",
+   "file": "assets/pinterest/nov30/dp05-pin-beans-bleed.png",
+   "renderBatchFile": "dp05-pin-beans-bleed",
+   "pillar": "Fridge to dinner",
+   "topic": "Pantry clean out",
+   "cta": "app-value",
+   "format": "static",
+   "hook": "problem",
+   "board": "Pantry meals and fridge clean out",
+   "boardServiceId": "1011339728762228744",
+   "url": "https://ieatzhealthy.com/",
+   "title": "Pantry clean out recipes: what to make with a can of beans and what is left on the shelf",
+   "text": "one open can of beans and no idea what goes with it. that's most pantry clean outs.\n\nadd it to iEatz with whatever else is on the shelf and it writes a real dinner around it, calories and protein estimated. anything missing goes to Instacart in a tap. free on iOS and Android.",
+   "alt": "Pin: a person holding an open can of red kidney beans, seen from above, in dim light. Headline: A can of beans is not a plan. Below: Add it to iEatz with whatever else is on the shelf. It writes a real dinner around it.",
+   "qa": {
+    "verdict": "pass",
+    "rounds": 1,
+    "read": "someone holding an open can of beans; a can of beans is not a plan; add it to iEatz and it writes a dinner around it",
+    "fixed": []
+   },
+   "why": "Everyone has stood in the kitchen holding one open can and no idea what goes with it; the line says so, and the app is what turns the can into a recipe.",
+   "app": "Add what is in the fridge or pantry to iEatz by hand, or import the receipt, and it writes recipes from what you already have with calories and protein estimated; anything missing goes to Instacart.",
+   "note": "Dec 2: replaces the burger bowl pin. Travis's Buffer note (Nov 30): 'forgot the buns' is not a reason to use iEatz, the intention was already a burger bowl; drop the concept. The burger bowl frame (p24) stays unposted.",
+   "bufferId": "6b0c83d8f3fb62025661128f",
+   "photoClaim": "a person holding an open can of red kidney beans, seen from above",
+   "stockOk": "No own photo of a can of beans exists; Pexels (free licence)."
+  },
+  {
+   "id": "dp06-pin",
+   "status": "draft",
+   "channel": "pinterest",
+   "format": "static",
+   "dueAt": "2026-12-06T12:10:00-08:00",
+   "file": "assets/pinterest/nov30/dp06-pin-chicken-device.png",
+   "renderBatchFile": "dp06-pin-chicken-device",
+   "pillar": "Fridge to dinner",
+   "topic": "High protein dinner",
+   "cta": "app-value",
+   "hook": "promise",
+   "board": "Easy weeknight dinner ideas",
+   "boardServiceId": "1011339728762228746",
+   "url": "https://ieatzhealthy.com/",
+   "title": "High protein chicken dinner: pan-seared chicken with asparagus and spinach, 450 calories",
+   "text": "pan-seared chicken with asparagus and spinach: 30 minutes, 450 calories, 45 g of protein. a real recipe from the iEatz app.\n\nadd what's in your fridge and it writes yours, with calories and protein estimated, and sends anything missing to Instacart. free on iOS and Android.",
+   "alt": "Pin on mint. Headline: Dinner from what you have, macros included. Below: A real iEatz recipe: pan-seared chicken with asparagus and spinach. 30 minutes, 450 calories, 45 g of protein. A phone shows the iEatz recipe screen with the dish, 30 mins, 450 calories, carbs 10 g, protein 45 g, fat 25 g and a Shop with Instacart button.",
+   "qa": {
+    "verdict": "pass",
+    "rounds": 1,
+    "read": "a phone showing a chicken recipe with calories and protein; dinner from what you have, macros included",
+    "fixed": []
+   },
+   "why": "People searching high protein dinners want the recipe and the numbers in one look; the phone shows both, from a real iEatz screen.",
+   "app": "Add what is in the fridge or pantry to iEatz by hand, or import the receipt, and it writes recipes from what you already have with calories and protein estimated; anything missing goes to Instacart.",
+   "photoClaim": "a real iEatz recipe screen: Pan-Seared Chicken with Asparagus and Spinach, 30 mins, 450 calories, carbs 10 g, protein 45 g, fat 25 g, with a Shop with Instacart button",
+   "bufferId": "6b0c83dc29c771e720d15c47",
+   "note": "Dec 2: replaces the pantry quiz pin. Travis's Buffer note (Nov 30): change the copy, the 'I have no clue' concept is played out, don't use it. The quiz layout already ran Tuesday, so this is a different layout too."
+  }
+ ]
 }

@@ -230,14 +230,11 @@
     "IMG_2097:2.2:4.4",
     "IMG_2095:2.6:4.6",
     "IMG_2101:4.0:6.0",
-    "own/2026-11-01-team-img2110.jpg:still:2.0",
-    "IMG_2119:2.2:4.6",
-    "IMG_2122:1.8:3.6"
+    "own/2026-11-01-team-img2110.jpg:still:3.4"
    ],
-   "hold": 2.8,
    "audioLevel": -20,
    "cover": 0.8,
-   "footageClaim": "the team's phone clips from the Nov 1 Harris Teeter run: a bag of shredded cheese off the peg (tag $4.69), a bottle of chocolate milk off the shelf (tag $7.39), a tray of cubed beef (label $12.59); the still of that haul on the stove with the oven clock at 9:30; then the next morning, cheese going onto eggs in a pan and the eggs onto a paper plate",
+   "footageClaim": "the team's phone clips from the Nov 1 Harris Teeter run: a bag of shredded cheese off the peg (tag $4.69), a bottle of chocolate milk off the shelf (tag $7.39), a tray of cubed beef (label $12.59); then the still of that haul on the stove with the oven clock at 9:30: chips, frozen broccoli, yogurt, chocolate milk, gold potatoes, the beef, cheese, bananas and eggs",
    "overlays": [
     {
      "head": "Went in<br>with no list.",
@@ -258,27 +255,28 @@
      "at": "top"
     },
     {
-     "head": "9:30 pm.<br>Still no dinner.",
+     "head": "9:30 pm. A full bag<br>and no dinner.",
      "from": 6.3,
-     "to": 8.1,
+     "to": 7.9,
      "at": "top"
     },
     {
-     "head": "Next morning:<br>eggs and that cheese.",
-     "from": 8.3,
-     "to": 12.2,
-     "at": "top"
-    },
-    {
-     "head": "That was<br><span class=\"accent\">one meal.</span>",
-     "sub": "Scan the receipt. iEatz writes the rest of the week from what you bought.",
-     "from": 12.4,
+     "head": "The dinners are<br><span class=\"accent\">in the bag.</span>",
+     "from": 8.0,
      "at": "top"
     }
    ],
    "hookType": "problem",
-   "why": "A grocery run with no list ends with a full bag and nothing to eat that night; the running total is the pain, the eggs the next morning are the one meal anyone can see in the bag, and the receipt is how the app finds the others.",
-   "app": "Receipt import: scan the receipt and iEatz writes the week from what you bought, calories and protein estimated; the missing items go to Instacart."
+   "why": "A grocery run with no list ends with a full bag and nothing to eat that night; the running total is the pain, the bag on the stove at 9:30 is the proof, and the last four seconds show the fix on a real app screen: scan the receipt and iEatz writes the dinners that were in the bag.",
+   "app": "Receipt import: scan the receipt and iEatz writes the week from what you bought, calories and protein estimated; the missing items go to Instacart.",
+   "endCard": {
+    "template": "device",
+    "footer": "badge-bl",
+    "photo": "app-receipt-scan.jpg",
+    "head": "Scan the receipt.",
+    "cap": "iEatz reads what you bought and writes the week: real dinners from what is in the bag.",
+    "duration": 4.4
+   }
   },
   {
    "file": "p18-pin-pancakes-thread",
@@ -377,6 +375,90 @@
    "hookType": "surprise",
    "why": "The forgotten-buns night is universal; the thread turns it into a product moment (iEatz says burger bowl) and ends on Travis's real bowl.",
    "app": "Tell iEatz the beef, lettuce and avocado and it writes the burger bowl, calories and protein estimated; buns to Instacart if you must."
+  },
+  {
+   "file": "d02-ig-no-opinions-device",
+   "w": 1080,
+   "h": 1350,
+   "template": "device",
+   "footer": "badge-bl",
+   "grade": false,
+   "photo": "app-recipe-macros.jpg",
+   "head": "You have chicken, asparagus, spinach and <span class=\"accent\">no opinions.</span>",
+   "cap": "iEatz has one: pan-seared chicken with asparagus and spinach. 30 minutes, 450 calories, 45 g of protein.",
+   "photoClaim": "a real iEatz recipe screen: Pan-Seared Chicken with Asparagus and Spinach, 30 mins, 450 calories, carbs 10 g, protein 45 g, fat 25 g, with a Shop with Instacart button",
+   "hookType": "problem",
+   "why": "At 6:40 on a weeknight the fridge has real food in it and the person has no opinion about any of it; the joke is the missing opinion, and the phone shows iEatz having one, with the numbers.",
+   "app": "Add what is in the fridge or pantry to iEatz by hand, or import the receipt, and it writes recipes from what you already have with calories and protein estimated; anything missing goes to Instacart."
+  },
+  {
+   "file": "dp03-pin-potatoes-bleed",
+   "w": 1000,
+   "h": 1500,
+   "template": "bleed",
+   "footer": "badge-br",
+   "photo": "own/2026-10-29-travis-img6358.jpg",
+   "objPos": "50% 50%",
+   "grade": false,
+   "head": "The potatoes in the drawer became dinner.",
+   "sub": "We told the iEatz app what was left. It wrote the sheet pan recipe.",
+   "photoClaim": "a sheet pan of roasted potato chunks, purple, orange and white, some charred, on a wooden table",
+   "hookType": "surprise",
+   "why": "Everyone has potatoes rolling around a drawer with no plan for them; one tray is the whole dinner, and it is one of Travis's own iEatz dinners.",
+   "app": "Add what you have to iEatz and it writes the recipe with calories and protein estimated; the missing protein goes to Instacart."
+  },
+  {
+   "file": "dp04-pin-lentils-photo",
+   "w": 1000,
+   "h": 1500,
+   "template": "photo",
+   "footer": "badge-bl",
+   "grade": false,
+   "photo": "pantry/pantry-jars.jpg",
+   "eyebrow": "Pantry staples meal ideas",
+   "head": "You bought these lentils<br>in January.",
+   "chips": [
+    "They are still good",
+    "Add your pantry to iEatz",
+    "It writes dinner tonight"
+   ],
+   "photoClaim": "glass storage jars of lentils, grains and rice on a pale shelf",
+   "hookType": "surprise",
+   "why": "Every pantry has a jar bought in a burst of good intentions and never opened; naming the month is the laugh, and the app is what finally uses it.",
+   "app": "Add your pantry staples to iEatz by hand, or import the receipt, and it writes recipes from what you already have with calories and protein estimated; anything missing goes to Instacart."
+  },
+  {
+   "file": "dp05-pin-beans-bleed",
+   "w": 1000,
+   "h": 1500,
+   "template": "bleed",
+   "footer": "badge-br",
+   "grade": false,
+   "photo": "food/ing-open-can-beans.jpg",
+   "objPos": "50% 55%",
+   "eyebrow": "Pantry clean out recipes",
+   "head": "A can of beans is not a plan.",
+   "sub": "Add it to iEatz with whatever else is on the shelf. It writes a real dinner around it.",
+   "photoClaim": "a person holding an open can of red kidney beans, seen from above",
+   "hookType": "problem",
+   "why": "Everyone has stood in the kitchen holding one open can and no idea what goes with it; the line says so, and the app is what turns the can into a recipe.",
+   "app": "Add what is in the fridge or pantry to iEatz by hand, or import the receipt, and it writes recipes from what you already have with calories and protein estimated; anything missing goes to Instacart."
+  },
+  {
+   "file": "dp06-pin-chicken-device",
+   "w": 1000,
+   "h": 1500,
+   "template": "device",
+   "footer": "badge-bl",
+   "grade": false,
+   "photo": "app-recipe-macros.jpg",
+   "eyebrow": "High protein dinner ideas",
+   "head": "Dinner from what you have, <span class=\"accent\">macros included.</span>",
+   "cap": "A real iEatz recipe: pan-seared chicken with asparagus and spinach. 30 minutes, 450 calories, 45 g of protein.",
+   "photoClaim": "a real iEatz recipe screen: Pan-Seared Chicken with Asparagus and Spinach, 30 mins, 450 calories, carbs 10 g, protein 45 g, fat 25 g, with a Shop with Instacart button",
+   "hookType": "promise",
+   "why": "People searching high protein dinners want the recipe and the numbers in one look; the phone shows both, from a real iEatz screen.",
+   "app": "Add what is in the fridge or pantry to iEatz by hand, or import the receipt, and it writes recipes from what you already have with calories and protein estimated; anything missing goes to Instacart."
   }
  ]
 }

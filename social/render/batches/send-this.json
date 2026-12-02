@@ -79,7 +79,7 @@
    "h": 1350,
    "template": "sendthis",
    "variant": "cream",
-   "hook": "send this to whoever said we have food at home and then ordered delivery",
+   "hook": "send this to whoever said we have food at home and then ordered delivery anyway",
    "payoff": "there was food at home. iEatz knew what to make.",
    "hookType": "surprise",
    "why": "Everybody has said we have food at home and then opened a delivery app twenty minutes later; the tag is the joke, and the payoff is that the food at home was a dinner the whole time.",
