@@ -262,7 +262,7 @@
     },
     {
      "head": "The dinners are<br><span class=\"accent\">in the bag.</span>",
-     "from": 8.0,
+     "from": 8,
      "at": "top"
     }
    ],
@@ -459,6 +459,46 @@
    "hookType": "promise",
    "why": "People searching high protein dinners want the recipe and the numbers in one look; the phone shows both, from a real iEatz screen.",
    "app": "Add what is in the fridge or pantry to iEatz by hand, or import the receipt, and it writes recipes from what you already have with calories and protein estimated; anything missing goes to Instacart."
+  },
+  {
+   "file": "d02r-ig-tired-bundles",
+   "w": 1080,
+   "h": 1920,
+   "template": "footage",
+   "footer": "none",
+   "style": "band",
+   "video": "assets/video/raw/dec/app-meal-bundles.mp4",
+   "custom": "social/render/custom/d02r-tired-bundles/build.sh (band over cropped app footage; not rendered by render-footage.js)",
+   "cover": 3,
+   "footageClaim": "a real iEatz screen recording from Nov 2: the home screen Meal bundles row scrolling past five bundles, among them Fitness optimizer, Keto seeker, New parent on a budget and Time starved professional; then the New parent on a budget bundle with All, Breakfast, Lunch, Dinner and Snack filters and recipe cards (Garden Omelette with Feta and Tomato, 15 mins, 320 calories; Lemon Herb Grilled Chicken with Quinoa and Spinach Salad, 30 mins, 480 calories; Cheesy Vegetable Frittata, 30 mins, 320 calories)",
+   "overlays": [
+    {
+     "head": "iEatz asked what kind<br>of <span class=\"accent\">tired</span> I am.",
+     "from": 0,
+     "to": 3.2,
+     "at": "top"
+    },
+    {
+     "head": "New parent on a budget.<br>Rude. <span class=\"accent\">Accurate.</span>",
+     "from": 3.2,
+     "to": 6.9,
+     "at": "top"
+    },
+    {
+     "head": "Seven recipes. Calories<br>counted. <span class=\"accent\">No judgment.</span>",
+     "from": 6.9,
+     "to": 10.4,
+     "at": "top"
+    },
+    {
+     "head": "Pick yours.<br><span class=\"accent\">Free on iOS and Android.</span>",
+     "from": 10.4,
+     "at": "top"
+    }
+   ],
+   "hookType": "surprise",
+   "why": "The app has a row of meal bundles named for the life you are living: new parent on a budget, time starved professional. Being read that accurately by a food app is the joke; the proof is the real screen, opened to seven recipes with the minutes and calories on each.",
+   "app": "Meal bundles: sets of recipes picked for a kind of life (new parent on a budget, time starved professional, keto seeker and more), each recipe with minutes and calories, filtered by breakfast, lunch, dinner or snack."
   }
  ]
 }

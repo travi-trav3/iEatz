@@ -181,27 +181,54 @@
    "id": "d02-ig",
    "status": "planned",
    "channel": "instagram",
-   "format": "static",
+   "format": "reel",
    "dueAt": "2026-12-02T18:45:00-08:00",
-   "file": "assets/social/nov30/d02-ig-no-opinions-device.png",
-   "renderBatchFile": "d02-ig-no-opinions-device",
-   "pillar": "Fridge to dinner",
-   "topic": "Weeknight fridge, no opinions",
+   "file": "assets/social/nov30/d02r-ig-tired-bundles.mp4",
+   "cover": "assets/social/nov30/d02r-ig-tired-bundles-cover.png",
+   "renderBatchFile": "d02r-ig-tired-bundles",
+   "pillar": "Product/Feature",
+   "topic": "Meal bundles named for your life",
    "cta": "app-value",
-   "hook": "problem",
-   "text": "it's 6:40. there's chicken, a bunch of asparagus and a bag of spinach in there and you have zero opinions about any of it.\n\niEatz has one. add what's in your fridge and it writes the recipe: pan-seared chicken with asparagus and spinach, 30 minutes, 450 calories, 45 g of protein. missing something? it goes to Instacart in a tap.\n\nfree on iOS and Android. link in bio.\n\n#whatsfordinner #highprotein #easydinner #fridgecleanout #ieatzhealthy",
-   "firstComment": "what's in your fridge right now that you have no opinions about?",
-   "alt": "A mint card. Headline: You have chicken, asparagus, spinach and no opinions. Below: iEatz has one: pan-seared chicken with asparagus and spinach. 30 minutes, 450 calories, 45 g of protein. A phone shows the iEatz recipe screen with a photo of the dish, 30 mins, 450 calories, carbs 10 g, protein 45 g, fat 25 g and a Shop with Instacart button.",
+   "hook": "surprise",
+   "sound": {
+    "recommendation": "Needs a track: the screen recording is silent.",
+    "picks": [
+     {
+      "title": "Sunset Circuit",
+      "artist": "Fellow Travelers",
+      "source": "fit",
+      "why": "easy and dry under a deadpan joke; nothing that tries to be funny for the copy"
+     },
+     {
+      "title": "Like A Star",
+      "artist": "Otis McDonald",
+      "source": "fit",
+      "why": "warmer option if the dry one reads cold"
+     }
+    ],
+    "search": [
+     "funky groove",
+     "upbeat kitchen",
+     "lofi morning"
+    ],
+    "cue": "let the first bar land with the headline; a hit at 3.2 s when the bundle opens on \"Rude. Accurate.\""
+   },
+   "text": "🎵 PICK ONE IN MUSIC, THEN DELETE THIS BLOCK\n(this one is silent: it needs a track)\n1) Sunset Circuit · Fellow Travelers (easy and dry under a deadpan joke)\n2) Like A Star · Otis McDonald (warmer, if you want it friendlier)\nnot there? search: funky groove / upbeat kitchen / lofi morning\n\niEatz asked what kind of tired i am.\n\nthe options included \"new parent on a budget\" and \"time starved professional.\" rude. accurate.\n\nthey are meal bundles: recipes picked for the life you actually have. the new parent one is seven recipes, the first takes 15 minutes, and the calories are already counted. pick yours.\n\nfree on iOS and Android. link in bio.\n\n#whatsfordinner #mealplanning #newparents #easydinner #ieatzhealthy",
+   "firstComment": "which one are you? be honest.",
    "qa": {
     "verdict": "pass",
-    "rounds": 1,
-    "read": "you have chicken, asparagus and spinach and no idea what to do; the phone shows iEatz already wrote the recipe with the calories and protein",
-    "fixed": []
+    "rounds": 3,
+    "read": "a food app has a meal bundle named New parent on a budget; that is uncomfortably accurate; inside are seven real recipes with minutes and calories",
+    "fixed": [
+     "first beat showed half of the tab bar button and a cut-off Shop ingredients link: reframed on the bundle row alone",
+     "the bundle title was cropped out of the second beat, so nothing on screen proved the headline: reframed to keep the app title in frame",
+     "caption said every bundle has seven recipes; Fitness optimizer shows 2 in the recording: the claim is now about the new parent bundle only"
+    ]
    },
-   "why": "At 6:40 on a weeknight the fridge has real food in it and the person has no opinion about any of it; the joke is the missing opinion, and the phone shows iEatz having one, with the numbers.",
-   "app": "Add what is in the fridge or pantry to iEatz by hand, or import the receipt, and it writes recipes from what you already have with calories and protein estimated; anything missing goes to Instacart.",
-   "photoClaim": "a real iEatz recipe screen: Pan-Seared Chicken with Asparagus and Spinach, 30 mins, 450 calories, carbs 10 g, protein 45 g, fat 25 g, with a Shop with Instacart button",
-   "note": "Dec 2: replaces fridge quiz no. 2. Travis's Buffer note (Nov 30): the quiz concept and the 'I have no clue' line get played out; once a month for the concept, every other week for the layout. New concept on the device layout with a real app screen.",
+   "why": "The app has a row of meal bundles named for the life you are living: new parent on a budget, time starved professional. Being read that accurately by a food app is the joke; the proof is the real screen, opened to seven recipes with the minutes and calories on each.",
+   "app": "Meal bundles: sets of recipes picked for a kind of life (new parent on a budget, time starved professional, keto seeker and more), each recipe with minutes and calories, filtered by breakfast, lunch, dinner or snack.",
+   "footageClaim": "a real iEatz screen recording from Nov 2: the home screen Meal bundles row scrolling past five bundles, among them Fitness optimizer, Keto seeker, New parent on a budget and Time starved professional; then the New parent on a budget bundle with All, Breakfast, Lunch, Dinner and Snack filters and recipe cards (Garden Omelette with Feta and Tomato, 15 mins, 320 calories; Lemon Herb Grilled Chicken with Quinoa and Spinach Salad, 30 mins, 480 calories; Cheesy Vegetable Frittata, 30 mins, 320 calories)",
+   "note": "Dec 2: third version of this slot. Travis on the \"no opinions\" device post (Dec 2, in session): \"this is not good enough or interesting enough for IG. boring. and the recipe literally just takes the shit it mentions in the fridge and then cooks those things. not good.\" Replaced with a reel cut from a real app recording of the meal bundles; the value shown is the bundle picked for a kind of life, not a recipe that restates its ingredients. Superseded files stay hosted: d02-ig-fridge-quiz-lineup.png, d02-ig-no-opinions-device.png.",
    "bufferId": "6b0c83a77409e3e862a8d2f3"
   },
   {
