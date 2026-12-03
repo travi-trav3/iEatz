@@ -186,3 +186,4 @@ One entry per note or idea, newest last. Format:
 - dp06-pin (Dec 6) used the same chicken recipe screen and the same logic, so it was replaced without waiting for a note: "New baby, tight budget? Start with these seven.", on a new real app still (`app-bundle-new-parent.jpg`), board Cheap healthy dinners.
 - Noted, not changed: the app's own label "Holistic wellness explorer" is on screen for about two seconds of the reel. The banned word is banned in our copy; this is the app's interface. Flagged to Travis.
 - Still missing: a real example of iEatz making a non-obvious dish from an odd set of ingredients. Asked Travis for screenshots or a recording from his phone.
+- 17:27 PT: Travis published the reel himself (https://www.instagram.com/reel/Dgd8lzxDcGI/) and asked by name for a go-live ping in #social; sent.

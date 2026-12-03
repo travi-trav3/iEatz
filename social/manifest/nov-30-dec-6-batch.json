@@ -179,7 +179,7 @@
     },
     {
       "id": "d02-ig",
-      "status": "planned",
+      "status": "sent",
       "channel": "instagram",
       "format": "reel",
       "dueAt": "2026-12-02T18:45:00-08:00",
@@ -213,7 +213,7 @@
         ],
         "cue": "let the first bar land with the headline; a hit at 3.2 s when the bundle opens on \"Rude. Accurate.\""
       },
-      "text": "🎵 PICK ONE IN MUSIC, THEN DELETE THIS BLOCK\n(this one is silent: it needs a track)\n1) Sunset Circuit · Fellow Travelers (easy and dry under a deadpan joke)\n2) Like A Star · Otis McDonald (warmer, if you want it friendlier)\nnot there? search: funky groove / upbeat kitchen / lofi morning\n\niEatz asked what kind of tired i am.\n\nthe options included \"new parent on a budget\" and \"time starved professional.\" rude. accurate.\n\nthey are meal bundles: recipes picked for the life you actually have. the new parent one is seven recipes, the first takes 15 minutes, and the calories are already counted. pick yours.\n\nfree on iOS and Android. link in bio.\n\n#whatsfordinner #mealplanning #newparents #easydinner #ieatzhealthy",
+      "text": "iEatz asked what kind of tired i am.\n\nthe options included \"new parent on a budget\" and \"time starved professional.\" rude. accurate.\n\nthey are meal bundles: recipes picked for the life you actually have. the new parent one is seven recipes, the first takes 15 minutes, and the calories are already counted. pick yours.\n\nfree on iOS and Android. link in bio.\n\n#whatsfordinner #mealplanning #newparents #easydinner #ieatzhealthy",
       "firstComment": "which one are you? be honest.",
       "qa": {
         "verdict": "pass",
@@ -228,8 +228,10 @@
       "why": "The app has a row of meal bundles named for the life you are living: new parent on a budget, time starved professional. Being read that accurately by a food app is the joke; the proof is the real screen, opened to seven recipes with the minutes and calories on each.",
       "app": "Meal bundles: sets of recipes picked for a kind of life (new parent on a budget, time starved professional, keto seeker and more), each recipe with minutes and calories, filtered by breakfast, lunch, dinner or snack.",
       "footageClaim": "a real iEatz screen recording from Nov 2: the home screen Meal bundles row scrolling past five bundles, among them Fitness optimizer, Keto seeker, New parent on a budget and Time starved professional; then the New parent on a budget bundle with All, Breakfast, Lunch, Dinner and Snack filters and recipe cards (Garden Omelette with Feta and Tomato, 15 mins, 320 calories; Lemon Herb Grilled Chicken with Quinoa and Spinach Salad, 30 mins, 480 calories; Cheesy Vegetable Frittata, 30 mins, 320 calories)",
-      "note": "Dec 2: third version of this slot. Travis on the \"no opinions\" device post (Dec 2, in session): \"this is not good enough or interesting enough for IG. boring. and the recipe literally just takes the shit it mentions in the fridge and then cooks those things. not good.\" Replaced with a reel cut from a real app recording of the meal bundles; the value shown is the bundle picked for a kind of life, not a recipe that restates its ingredients. Superseded files stay hosted: d02-ig-fridge-quiz-lineup.png, d02-ig-no-opinions-device.png.",
-      "bufferId": "6b0c83a77409e3e862a8d2f3"
+      "note": "Dec 2: third version of this slot. Travis on the \"no opinions\" device post (Dec 2, in session): \"this is not good enough or interesting enough for IG. boring. and the recipe literally just takes the shit it mentions in the fridge and then cooks those things. not good.\" Replaced with a reel cut from a real app recording of the meal bundles; the value shown is the bundle picked for a kind of life, not a recipe that restates its ingredients. Superseded files stay hosted: d02-ig-fridge-quiz-lineup.png, d02-ig-no-opinions-device.png. Published by Travis at 17:27 PT on Dec 2, ahead of the 18:45 slot, with the music block removed.",
+      "bufferId": "6b0c83a77409e3e862a8d2f3",
+      "sentAt": "2026-12-02T17:27:24-08:00",
+      "postUrl": "https://www.instagram.com/reel/Dgd8lzxDcGI/"
     },
     {
       "id": "dp03-pin",
