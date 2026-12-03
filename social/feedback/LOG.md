@@ -187,3 +187,6 @@ One entry per note or idea, newest last. Format:
 - Noted, not changed: the app's own label "Holistic wellness explorer" is on screen for about two seconds of the reel. The banned word is banned in our copy; this is the app's interface. Flagged to Travis.
 - Still missing: a real example of iEatz making a non-obvious dish from an odd set of ingredients. Asked Travis for screenshots or a recording from his phone.
 - 17:27 PT: Travis published the reel himself (https://www.instagram.com/reel/Dgd8lzxDcGI/) and asked by name for a go-live ping in #social; sent.
+
+## 2026-12-03 · Two posts published by Travis
+- 14:18 PT: Travis published the potato pin (dp03, https://www.pinterest.com/pin/1011339660113530405) and the "food at home" Send this post (st07, https://www.instagram.com/p/DggL4EkDaJD/) from Buffer himself and asked for a go-live ping in #social; sent as one message.

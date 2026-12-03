@@ -132,7 +132,7 @@
   },
   {
    "id": "st07",
-   "status": "planned",
+   "status": "sent",
    "channel": "instagram",
    "dueAt": "2026-12-03T11:00:00-08:00",
    "file": "assets/social/send-this/st07-food-at-home-r2.png",
@@ -151,7 +151,9 @@
     ]
    },
    "bufferId": "6b0c83b13e3c740122dfdc36",
-   "note": "Dec 2: Travis's Buffer note (Nov 30): revise to '...then ordered delivery anyway'."
+   "note": "Dec 2: Travis's Buffer note (Nov 30): revise to '...then ordered delivery anyway'.",
+   "sentAt": "2026-12-03T14:18:56-08:00",
+   "postUrl": "https://www.instagram.com/p/DggL4EkDaJD/"
   }
  ]
 }
