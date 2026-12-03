@@ -10,14 +10,14 @@
   "own",
   "pantry"
  ],
- "count": 120,
+ "count": 121,
  "countByCategory": {
   "food": 47,
   "fridge": 9,
   "grocery": 6,
   "lifestyle": 20,
   "pantry": 4,
-  "app": 3,
+  "app": 4,
   "own": 10,
   "thanksgiving": 21
  },
@@ -34,7 +34,7 @@
   "process": 23,
   "people": 16,
   "kitchen": 18,
-  "product": 3,
+  "product": 4,
   "receipt": 1
  },
  "styleNote": "style is what the frame documents, tagged by opening every photo (Sep 2026): kitchen = fridge/pantry/counter/stock as a place; process = hands or tools mid-task; people = a person is the subject; plated = finished food styled for camera (every styled overhead bowl or flat lay); product = a phone showing the real iEatz app; receipt = a grocery receipt in frame. app-*.jpg screenshots are not indexed here and count as product.",
@@ -1019,6 +1019,14 @@
    "source": "stock",
    "description": "three mason jars of chunky red tomato salsa on a dark tray against a blue wall",
    "note": "Pexels (free licence, no attribution required), https://www.pexels.com/photo/salsa-on-glass-bottles-9396137/, pulled Nov 27 2026 for the fridge quiz series"
+  },
+  {
+   "file": "app-bundle-new-parent.jpg",
+   "category": "app",
+   "url": "https://raw.githubusercontent.com/travi-trav3/iEatz/add-food-photography/assets/photos/app-bundle-new-parent.jpg",
+   "style": "product",
+   "note": "Real iEatz screen: the New parent on a budget meal bundle (All filter; Garden Omelette with Feta and Tomato, 15 mins, 320 calories). A frame at 5.0 s of the Nov 2 2026 app screen recording from the social inbox, cropped to remove the status bar; content untouched.",
+   "source": "stock"
   }
  ],
  "sources": {

@@ -179,3 +179,10 @@ One entry per note or idea, newest last. Format:
   - p28a-pin, Nov 5 (never seen at the time): "what does this even mean??" on a pin sent Oct 28. Logged; my reading is that the headline was unclear without the caption. Not confirmed with him.
 - Travis, Dec 2: "you have the api token - so just authorize ALL read & write to buffer. stop asking me for permission for each write". Buffer writes now go through `buffer-api.js edit` (F-027).
 - Sent with no note from him: dp30 pancake pin, d30r bin reel, dp01 quiz pin, dp02 receipt pin. Ledger statuses set from Buffer; the Sunday routine had left every row as `draft`, which made both gates check zero posts.
+
+## 2026-12-02 · Wednesday Instagram rejected a second time; replaced with app footage
+- Travis, in session, on the "no opinions" device post: "this is not good enough or interesting enough for IG. boring. and the recipe literally just takes the shit it mentions in the fridge and then cooks those things. not good." → F-028.
+- d02-ig (Dec 2, 18:45 PT) is now a 12.8 s reel, "iEatz asked what kind of tired I am.", cut from a real app screen recording of Nov 2: the Meal bundles row, then the New parent on a budget bundle. Built by `social/render/custom/d02r-tired-bundles/` (band over cropped app footage). Silent: 🎵 block and Needs Music tag on the draft. Buffer draft edited in place through `buffer-api.js edit`.
+- dp06-pin (Dec 6) used the same chicken recipe screen and the same logic, so it was replaced without waiting for a note: "New baby, tight budget? Start with these seven.", on a new real app still (`app-bundle-new-parent.jpg`), board Cheap healthy dinners.
+- Noted, not changed: the app's own label "Holistic wellness explorer" is on screen for about two seconds of the reel. The banned word is banned in our copy; this is the app's interface. Flagged to Travis.
+- Still missing: a real example of iEatz making a non-obvious dish from an odd set of ingredients. Asked Travis for screenshots or a recording from his phone.

@@ -386,29 +386,31 @@
    "channel": "pinterest",
    "format": "static",
    "dueAt": "2026-12-06T12:10:00-08:00",
-   "file": "assets/pinterest/nov30/dp06-pin-chicken-device.png",
-   "renderBatchFile": "dp06-pin-chicken-device",
-   "pillar": "Fridge to dinner",
-   "topic": "High protein dinner",
+   "file": "assets/pinterest/nov30/dp06-pin-new-parent-device.png",
+   "renderBatchFile": "dp06-pin-new-parent-device",
+   "pillar": "Product/Feature",
+   "topic": "Meal bundle for new parents on a budget",
    "cta": "app-value",
    "hook": "promise",
-   "board": "Easy weeknight dinner ideas",
-   "boardServiceId": "1011339728762228746",
+   "board": "Cheap healthy dinners",
+   "boardServiceId": "1011339728762228747",
    "url": "https://ieatzhealthy.com/",
-   "title": "High protein chicken dinner: pan-seared chicken with asparagus and spinach, 450 calories",
-   "text": "pan-seared chicken with asparagus and spinach: 30 minutes, 450 calories, 45 g of protein. a real recipe from the iEatz app.\n\nadd what's in your fridge and it writes yours, with calories and protein estimated, and sends anything missing to Instacart. free on iOS and Android.",
-   "alt": "Pin on mint. Headline: Dinner from what you have, macros included. Below: A real iEatz recipe: pan-seared chicken with asparagus and spinach. 30 minutes, 450 calories, 45 g of protein. A phone shows the iEatz recipe screen with the dish, 30 mins, 450 calories, carbs 10 g, protein 45 g, fat 25 g and a Shop with Instacart button.",
+   "title": "Budget meals for new parents: 7 easy recipes with the calories counted",
+   "text": "new baby, tight budget, no time to plan. iEatz has a meal bundle for exactly that: seven recipes across breakfast, lunch and dinner, with the minutes and calories on each. the garden omelette with feta and tomato takes 15 minutes and comes to 320 calories.\n\nthere are bundles for other lives too, like time starved professional and keto seeker. free on iOS and Android.",
+   "alt": "Pin on mint. Headline: New baby, tight budget? Start with these seven. Below: iEatz has a meal bundle called New parent on a budget: seven recipes with the minutes and calories on each. A phone shows the iEatz bundle screen titled New parent on a budget, with All, Breakfast, Lunch, Dinner and Snack filters and a recipe card: Garden Omelette with Feta and Tomato, 15 mins, 320 calories.",
    "qa": {
     "verdict": "pass",
-    "rounds": 1,
-    "read": "a phone showing a chicken recipe with calories and protein; dinner from what you have, macros included",
-    "fixed": []
+    "rounds": 2,
+    "read": "a new parent on a tight budget can start with seven recipes; the phone shows a bundle in the app with that exact name and a 15 minute omelette",
+    "fixed": [
+     "the headline broke in the middle of the green phrase: forced the break before it"
+    ]
    },
-   "why": "People searching high protein dinners want the recipe and the numbers in one look; the phone shows both, from a real iEatz screen.",
-   "app": "Add what is in the fridge or pantry to iEatz by hand, or import the receipt, and it writes recipes from what you already have with calories and protein estimated; anything missing goes to Instacart.",
-   "photoClaim": "a real iEatz recipe screen: Pan-Seared Chicken with Asparagus and Spinach, 30 mins, 450 calories, carbs 10 g, protein 45 g, fat 25 g, with a Shop with Instacart button",
+   "why": "A new parent on a tight budget searches for cheap, fast meals and gets lists of 50. The app already picked seven for exactly that life, and the screen shows the bundle by name with the minutes and calories on the first recipe.",
+   "app": "Meal bundles: sets of recipes picked for a kind of life (new parent on a budget, time starved professional, keto seeker and more), each recipe with minutes and calories, filtered by breakfast, lunch, dinner or snack.",
+   "photoClaim": "a real iEatz screen: the New parent on a budget meal bundle with All, Breakfast, Lunch, Dinner and Snack filters and the first recipe card, Garden Omelette with Feta and Tomato, 15 mins, 320 calories",
    "bufferId": "6b0c83dc29c771e720d15c47",
-   "note": "Dec 2: replaces the pantry quiz pin. Travis's Buffer note (Nov 30): change the copy, the 'I have no clue' concept is played out, don't use it. The quiz layout already ran Tuesday, so this is a different layout too."
+   "note": "Dec 2: third version of this slot. The chicken recipe pin used the same screen and the same logic Travis rejected on Instagram that day (\"the recipe literally just takes the shit it mentions in the fridge and then cooks those things\"), so it was replaced without waiting for a note. New real app screen: the New parent on a budget meal bundle. Superseded file stays hosted: dp06-pin-chicken-device.png."
   }
  ]
 }

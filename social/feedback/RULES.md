@@ -626,3 +626,23 @@ have it. Travis's notes of Nov 5, Nov 21 and Nov 30 were never seen until he sen
 3. Travis, Dec 2: full permission for every Buffer read and write. Writes go through
    `buffer-api.js edit`, which does not prompt. New creative still lands as a draft for him to
    schedule; that is his review step, not a permission question.
+
+### F-028 · 2026-12-02 · The app's answer has to be more than the question, and a phone on a card is not an Instagram post
+
+**Source.** Travis, Dec 2 in session, on the Wednesday Instagram post "You have chicken, asparagus,
+spinach and no opinions" (a phone on mint showing "Pan-Seared Chicken with Asparagus and Spinach"):
+"this is not good enough or interesting enough for IG. boring. and the recipe literally just takes
+the shit it mentions in the fridge and then cooks those things. not good."
+
+**The rule.**
+1. When a post shows iEatz answering, the answer adds something the person did not already have: a
+   dish they would not have named, a plan for the week, a bundle picked for their life, the numbers,
+   the cart. A recipe whose title is the ingredient list with a cooking verb in front is the F-025
+   failure again and does not ship, on any channel.
+2. Instagram does not get a static phone on a card. App proof on Instagram is footage: a real screen
+   recording, cut as a reel. (Statics there reach 3 to 15 people; reels reach 30 to 179. He said
+   "boring" about one post; extending it to the whole layout on Instagram is Claude's reading.)
+3. There is still no real example of iEatz turning an odd set of ingredients into a dish nobody
+   would have guessed. Until Travis captures some on his phone, the "what do I make with this" story
+   is told with other proof (bundles, receipt scan, the cart), not with a recipe screen.
+   (That reading of what counts as proof is Claude's, not Travis's words.)

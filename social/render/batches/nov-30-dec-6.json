@@ -499,6 +499,22 @@
    "hookType": "surprise",
    "why": "The app has a row of meal bundles named for the life you are living: new parent on a budget, time starved professional. Being read that accurately by a food app is the joke; the proof is the real screen, opened to seven recipes with the minutes and calories on each.",
    "app": "Meal bundles: sets of recipes picked for a kind of life (new parent on a budget, time starved professional, keto seeker and more), each recipe with minutes and calories, filtered by breakfast, lunch, dinner or snack."
+  },
+  {
+   "file": "dp06-pin-new-parent-device",
+   "w": 1000,
+   "h": 1500,
+   "template": "device",
+   "footer": "badge-bl",
+   "grade": false,
+   "photo": "app-bundle-new-parent.jpg",
+   "eyebrow": "Budget meals for new parents",
+   "head": "New baby, tight budget? <br><span class=\"accent\">Start with these seven.</span>",
+   "cap": "iEatz has a meal bundle called New parent on a budget: seven recipes with the minutes and calories on each.",
+   "photoClaim": "a real iEatz screen: the New parent on a budget meal bundle with All, Breakfast, Lunch, Dinner and Snack filters and the first recipe card, Garden Omelette with Feta and Tomato, 15 mins, 320 calories",
+   "hookType": "promise",
+   "why": "A new parent on a tight budget searches for cheap, fast meals and gets lists of 50. The app already picked seven for exactly that life, and the screen shows the bundle by name with the minutes and calories on the first recipe.",
+   "app": "Meal bundles: sets of recipes picked for a kind of life (new parent on a budget, time starved professional, keto seeker and more), each recipe with minutes and calories, filtered by breakfast, lunch, dinner or snack."
   }
  ]
 }
