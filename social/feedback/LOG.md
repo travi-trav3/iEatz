@@ -190,3 +190,9 @@ One entry per note or idea, newest last. Format:
 
 ## 2026-12-03 · Two posts published by Travis
 - 14:18 PT: Travis published the potato pin (dp03, https://www.pinterest.com/pin/1011339660113530405) and the "food at home" Send this post (st07, https://www.instagram.com/p/DggL4EkDaJD/) from Buffer himself and asked for a go-live ping in #social; sent as one message.
+
+## 2026-12-06 · Sunday routine
+- Notes read through `buffer-api.js dump` (F-027): 6 posts carry notes, all from Nov 30 and all already applied on Dec 2. Nothing new.
+- Buffer queue: one post (dp06 new-parent pin, today 12:10 PT, still a draft). Dec 7 to 27 is empty on both channels.
+- Drive: no new photos, clips or screen recordings since Nov 27.
+- Drafted nothing. Every reel and every app-proof post now needs real footage or real app screens (F-017, F-025, F-028), none has arrived, and the last unattended weeks were rejected for padding and repeated concepts (F-024, F-025). Asked Travis for the inputs and a planning session instead of shipping three weeks of filler.
