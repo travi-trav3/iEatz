@@ -1,0 +1,28 @@
+{
+  "name": "dec-7-13",
+  "createdAt": "2026-12-08",
+  "note": "Week of Dec 7 from social/reference/plans/week-2026-12-07.md. Built: Wed pin and Thu send-this (st08, in send-this.json). Not built: Tue reel (needs Rec_Scan.mp4 under 10 MB), Sat pin (every app still shows the chicken recipe rejected in F-028), Sat reel (needs Travis's shoot).",
+  "posts": [
+    {
+      "file": "dw09-pin-bin-beef-photo",
+      "w": 1000,
+      "h": 1500,
+      "template": "photo",
+      "footer": "badge-bl",
+      "photo": "own/2026-11-09-team-bin-beef.jpg",
+      "objPos": "50% 50%",
+      "grade": false,
+      "photoClaim": "a hand holding a sealed tray of diced beef with a $12.59 label over an open kitchen bin with bananas inside",
+      "eyebrow": "A week from the shelf to the bin",
+      "head": "This $12.59 of beef<br>never got cooked.",
+      "chips": [
+        "scan the receipt the day you shop",
+        "iEatz plans dinners from it",
+        "before anything turns"
+      ],
+      "hookType": "problem",
+      "why": "The beef in the bin is the frame from our best reel (1,155 reach): a real price on food someone paid for and never cooked. What they could not do without iEatz: turn the bag into a plan on the day they shopped.",
+      "app": "Receipt import: scan the receipt and iEatz adds what you bought and writes dinners from it, calories and protein estimated."
+    }
+  ]
+}

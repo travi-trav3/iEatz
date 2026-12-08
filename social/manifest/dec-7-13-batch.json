@@ -1,0 +1,61 @@
+{
+  "organization": {
+    "name": "Applied Intelligence Co.",
+    "id": "6a138b7d82bb2ed009fed356"
+  },
+  "channels": {
+    "pinterest": {
+      "id": "6a7a4b64b2d9d577435279f6"
+    },
+    "instagram": {
+      "id": "6a14b495c687a22dd4267bfc"
+    }
+  },
+  "urlBase": "https://raw.githubusercontent.com/travi-trav3/iEatz/add-food-photography/",
+  "appStoreUrl": "https://apps.apple.com/us/app/id6475559706",
+  "igMetadata": {
+    "post": {
+      "type": "post",
+      "shouldShareToFeed": true
+    },
+    "reel": {
+      "type": "reel",
+      "shouldShareToFeed": true
+    }
+  },
+  "batch": "dec-7-13",
+  "createdAt": "2026-12-08",
+  "renderBatch": "social/render/batches/dec-7-13.json",
+  "note": "Week of Dec 7, plan in reference/plans/week-2026-12-07.md, approved by Travis Dec 8 ('write them to buffer'). Tue reel waits on Rec_Scan.mp4 under 10 MB; Sat pin dropped (every app still shows the F-028 chicken recipe); Sat reel waits on the shoot.",
+  "posts": [
+    {
+      "id": "dw09-pin",
+      "status": "planned",
+      "channel": "pinterest",
+      "dueAt": "2026-12-09T12:10:00-08:00",
+      "file": "assets/pinterest/dec7/dw09-pin-bin-beef-photo.png",
+      "renderBatchFile": "dw09-pin-bin-beef-photo",
+      "pillar": "Money/Waste",
+      "topic": "Food waste",
+      "cta": "app-value",
+      "format": "static",
+      "hook": "problem",
+      "board": "Cheap healthy dinners on a budget",
+      "boardServiceId": "1011339728762228747",
+      "url": "https://ieatzhealthy.com/",
+      "title": "How to stop wasting groceries: plan dinner from the receipt the day you shop",
+      "text": "$12.59 of beef, bought with good intentions, carried straight from the fridge to the bin a week later. It happens because nobody decided what it was for.\n\nScan your grocery receipt in iEatz the day you shop and it adds everything you bought, then writes dinners from it, with calories and protein estimated. Free on iOS and Android.",
+      "alt": "Pin: a hand holds a sealed tray of diced Angus beef with a $12.59 Harris Teeter label above an open kitchen bin, above a paper panel. Eyebrow: A week from the shelf to the bin. Headline: This $12.59 of beef never got cooked. Chips: scan the receipt the day you shop; iEatz plans dinners from it; before anything turns.",
+      "qa": {
+        "verdict": "pass",
+        "rounds": 1,
+        "read": "someone paid $12.59 for beef that went in the bin; scanning the receipt in iEatz on shopping day plans dinners from it",
+        "fixed": [
+          "the first crop cut the price label and caught the reel's own badge: re-cropped above the badge with the label whole"
+        ]
+      },
+      "why": "The beef in the bin is the frame from our best reel (1,155 reach): a real price on food someone paid for and never cooked. What they could not do without iEatz: turn the bag into a plan on the day they shopped.",
+      "app": "Receipt import: scan the receipt and iEatz adds what you bought and writes dinners from it, calories and protein estimated."
+    }
+  ]
+}

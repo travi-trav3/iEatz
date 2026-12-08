@@ -1,89 +1,101 @@
 {
- "name": "send-this",
- "createdAt": "2026-10-16",
- "series": "send-this",
- "note": "The 'send this to' pillar, posts 01 to 04, copy final per the Oct 2026 brief (rendered exactly as written; 01 and 04 run 16 words). Instagram only, one a week, backgrounds alternate cream and green. 03 is the only post with the hairline rule. Reference export: social/reference/design-system/ig-send-this/.",
- "posts": [
-  {
-   "file": "st01-full-fridge",
-   "w": 1080,
-   "h": 1350,
-   "template": "sendthis",
-   "variant": "cream",
-   "hook": "send this to the person who has a full fridge and still orders DoorDash every night",
-   "payoff": "the food is right there. we built an app for this.",
-   "why": "Everyone knows the full-fridge DoorDash person; naming them is the share.",
-   "app": "iEatz writes dinner from what is already in the fridge."
-  },
-  {
-   "file": "st02-sunday-to-tuesday",
-   "w": 1080,
-   "h": 1350,
-   "template": "sendthis",
-   "variant": "green",
-   "hook": "send this to whoever grocery shops on Sunday and orders takeout by Tuesday",
-   "payoff": "the groceries are still in the fridge. iEatz turns them into dinner.",
-   "why": "The groceries had a plan and Tuesday did not: the gap the app closes.",
-   "app": "Add the groceries to iEatz and it writes the week."
-  },
-  {
-   "file": "st03-trader-joes",
-   "w": 1080,
-   "h": 1350,
-   "template": "sendthis",
-   "variant": "cream",
-   "showRule": true,
-   "hook": "send this to whoever spent $60 at Trader Joe's and ate cereal for dinner",
-   "payoff": "the Persian cucumbers deserved better.",
-   "why": "The Trader Joe's haul that ended in cereal: a shareable confession.",
-   "app": "Add the haul to iEatz and it writes dinner before the cucumbers go."
-  },
-  {
-   "file": "st04-fridge-stare",
-   "w": 1080,
-   "h": 1350,
-   "template": "sendthis",
-   "variant": "green",
-   "hook": "send this to whoever opens the fridge, stares for a full minute, and closes it again",
-   "payoff": "it's not empty. you just can't see dinner yet. iEatz can.",
-   "why": "The fridge stare is universal; the app is the thing that sees dinner in it.",
-   "app": "Tell iEatz what is in there and it writes the recipe."
-  },
-  {
-   "file": "st05-hosting-list",
-   "w": 1080,
-   "h": 1350,
-   "template": "sendthis",
-   "variant": "cream",
-   "hook": "send this to whoever's hosting thanksgiving and hasn't made a list yet",
-   "payoff": "it's next thursday. we're a little worried.",
-   "hookType": "problem",
-   "why": "A week out from Thanksgiving, everyone knows the host with no list; sending it is the nudge, and the app is the list.",
-   "app": "Add what's in the pantry to iEatz and it writes the recipes; the missing items go to Instacart."
-  },
-  {
-   "file": "st06-turkey-sunday",
-   "w": 1080,
-   "h": 1350,
-   "template": "sendthis",
-   "variant": "green",
-   "hook": "send this to whoever is still eating turkey on sunday",
-   "payoff": "four days in. it's okay to let go.",
-   "hookType": "surprise",
-   "why": "The Sunday after Thanksgiving, someone is on day four of the same sandwich; the joke is the intervention, the app is what's next.",
-   "app": "Tell iEatz what's left in the fridge and it writes something that isn't turkey, calories and protein estimated."
-  },
-  {
-   "file": "st07-food-at-home",
-   "w": 1080,
-   "h": 1350,
-   "template": "sendthis",
-   "variant": "cream",
-   "hook": "send this to whoever said we have food at home and then ordered delivery anyway",
-   "payoff": "there was food at home. iEatz knew what to make.",
-   "hookType": "surprise",
-   "why": "Everybody has said we have food at home and then opened a delivery app twenty minutes later; the tag is the joke, and the payoff is that the food at home was a dinner the whole time.",
-   "app": "Add what is in the fridge to iEatz and it writes dinner from what you already have, calories and protein estimated."
-  }
- ]
+  "name": "send-this",
+  "createdAt": "2026-10-16",
+  "series": "send-this",
+  "note": "The 'send this to' pillar, posts 01 to 04, copy final per the Oct 2026 brief (rendered exactly as written; 01 and 04 run 16 words). Instagram only, one a week, backgrounds alternate cream and green. 03 is the only post with the hairline rule. Reference export: social/reference/design-system/ig-send-this/.",
+  "posts": [
+    {
+      "file": "st01-full-fridge",
+      "w": 1080,
+      "h": 1350,
+      "template": "sendthis",
+      "variant": "cream",
+      "hook": "send this to the person who has a full fridge and still orders DoorDash every night",
+      "payoff": "the food is right there. we built an app for this.",
+      "why": "Everyone knows the full-fridge DoorDash person; naming them is the share.",
+      "app": "iEatz writes dinner from what is already in the fridge."
+    },
+    {
+      "file": "st02-sunday-to-tuesday",
+      "w": 1080,
+      "h": 1350,
+      "template": "sendthis",
+      "variant": "green",
+      "hook": "send this to whoever grocery shops on Sunday and orders takeout by Tuesday",
+      "payoff": "the groceries are still in the fridge. iEatz turns them into dinner.",
+      "why": "The groceries had a plan and Tuesday did not: the gap the app closes.",
+      "app": "Add the groceries to iEatz and it writes the week."
+    },
+    {
+      "file": "st03-trader-joes",
+      "w": 1080,
+      "h": 1350,
+      "template": "sendthis",
+      "variant": "cream",
+      "showRule": true,
+      "hook": "send this to whoever spent $60 at Trader Joe's and ate cereal for dinner",
+      "payoff": "the Persian cucumbers deserved better.",
+      "why": "The Trader Joe's haul that ended in cereal: a shareable confession.",
+      "app": "Add the haul to iEatz and it writes dinner before the cucumbers go."
+    },
+    {
+      "file": "st04-fridge-stare",
+      "w": 1080,
+      "h": 1350,
+      "template": "sendthis",
+      "variant": "green",
+      "hook": "send this to whoever opens the fridge, stares for a full minute, and closes it again",
+      "payoff": "it's not empty. you just can't see dinner yet. iEatz can.",
+      "why": "The fridge stare is universal; the app is the thing that sees dinner in it.",
+      "app": "Tell iEatz what is in there and it writes the recipe."
+    },
+    {
+      "file": "st05-hosting-list",
+      "w": 1080,
+      "h": 1350,
+      "template": "sendthis",
+      "variant": "cream",
+      "hook": "send this to whoever's hosting thanksgiving and hasn't made a list yet",
+      "payoff": "it's next thursday. we're a little worried.",
+      "hookType": "problem",
+      "why": "A week out from Thanksgiving, everyone knows the host with no list; sending it is the nudge, and the app is the list.",
+      "app": "Add what's in the pantry to iEatz and it writes the recipes; the missing items go to Instacart."
+    },
+    {
+      "file": "st06-turkey-sunday",
+      "w": 1080,
+      "h": 1350,
+      "template": "sendthis",
+      "variant": "green",
+      "hook": "send this to whoever is still eating turkey on sunday",
+      "payoff": "four days in. it's okay to let go.",
+      "hookType": "surprise",
+      "why": "The Sunday after Thanksgiving, someone is on day four of the same sandwich; the joke is the intervention, the app is what's next.",
+      "app": "Tell iEatz what's left in the fridge and it writes something that isn't turkey, calories and protein estimated."
+    },
+    {
+      "file": "st07-food-at-home",
+      "w": 1080,
+      "h": 1350,
+      "template": "sendthis",
+      "variant": "cream",
+      "hook": "send this to whoever said we have food at home and then ordered delivery anyway",
+      "payoff": "there was food at home. iEatz knew what to make.",
+      "hookType": "surprise",
+      "why": "Everybody has said we have food at home and then opened a delivery app twenty minutes later; the tag is the joke, and the payoff is that the food at home was a dinner the whole time.",
+      "app": "Add what is in the fridge to iEatz and it writes dinner from what you already have, calories and protein estimated."
+    },
+    {
+      "file": "st08-spinach",
+      "w": 1080,
+      "h": 1350,
+      "template": "sendthis",
+      "variant": "green",
+      "hook": "send this to whoever buys spinach every week with full confidence",
+      "payoff": "it's in the bin by friday. iEatz has a plan for it.",
+      "hookType": "problem",
+      "why": "Everyone has a vegetable they buy on optimism and throw out on Friday; the bag of spinach is the most common one. What they could not do without iEatz: get a dinner that uses it before it turns.",
+      "app": "Add what you bought to iEatz, or scan the receipt, and it writes dinners from it, calories and protein estimated."
+    }
+  ]
 }
