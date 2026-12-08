@@ -196,3 +196,8 @@ One entry per note or idea, newest last. Format:
 - Buffer queue: one post (dp06 new-parent pin, today 12:10 PT, still a draft). Dec 7 to 27 is empty on both channels.
 - Drive: no new photos, clips or screen recordings since Nov 27.
 - Drafted nothing. Every reel and every app-proof post now needs real footage or real app screens (F-017, F-025, F-028), none has arrived, and the last unattended weeks were rejected for padding and repeated concepts (F-024, F-025). Asked Travis for the inputs and a planning session instead of shipping three weeks of filler.
+
+## 2026-12-08 · Week of Dec 7 written to Buffer
+- Travis: "plan this week's content" then "write them to buffer". Plan in `reference/plans/week-2026-12-07.md`, built from the Nov 19 to Dec 7 metrics (bin reel 1,155 reach; statics 6 to 9; 20 pins at 0 to 2 impressions each).
+- Drafted: dw09-pin (Wed Dec 9 12:10, the $12.59 beef frame from the bin reel) and st08 (Thu Dec 10 11:00, spinach send-this). Ids in the ledgers.
+- Not drafted: Tue reel (Rec_Scan.mp4 is 16.5 MB, over the Drive connector's 10 MB); Sat pin (every app still in the repo shows the Pan-Seared Chicken recipe rejected under F-028, and a second bundles pin in a week repeats Dec 6); Sat reel (needs Travis's shoot).

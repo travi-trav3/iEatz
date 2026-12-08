@@ -30,7 +30,7 @@
   "posts": [
     {
       "id": "dw09-pin",
-      "status": "planned",
+      "status": "draft",
       "channel": "pinterest",
       "dueAt": "2026-12-09T12:10:00-08:00",
       "file": "assets/pinterest/dec7/dw09-pin-bin-beef-photo.png",
@@ -55,7 +55,8 @@
         ]
       },
       "why": "The beef in the bin is the frame from our best reel (1,155 reach): a real price on food someone paid for and never cooked. What they could not do without iEatz: turn the bag into a plan on the day they shopped.",
-      "app": "Receipt import: scan the receipt and iEatz adds what you bought and writes dinners from it, calories and protein estimated."
+      "app": "Receipt import: scan the receipt and iEatz adds what you bought and writes dinners from it, calories and protein estimated.",
+      "bufferId": "6b1795b87206e7ff620761b9"
     }
   ]
 }

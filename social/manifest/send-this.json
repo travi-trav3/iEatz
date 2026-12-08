@@ -157,7 +157,7 @@
     },
     {
       "id": "st08",
-      "status": "planned",
+      "status": "draft",
       "channel": "instagram",
       "dueAt": "2026-12-10T11:00:00-08:00",
       "file": "assets/social/send-this/st08-spinach.png",
@@ -177,7 +177,8 @@
         "fixed": []
       },
       "why": "Everyone has a vegetable they buy on optimism and throw out on Friday. What they could not do without iEatz: get a dinner that uses it before it turns.",
-      "app": "Add what you bought to iEatz, or scan the receipt, and it writes dinners from it, calories and protein estimated."
+      "app": "Add what you bought to iEatz, or scan the receipt, and it writes dinners from it, calories and protein estimated.",
+      "bufferId": "6b1795bda28b87b0a418973c"
     }
   ]
 }
