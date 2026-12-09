@@ -10,6 +10,8 @@
 //   node buffer-api.js edit <file.json>                  editPost with the input in the file
 //                                                        ({ id, text?, assets?, metadata?, tagIds? };
 //                                                        never send mode or dueAt unless rescheduling)
+//   node buffer-api.js create <file.json>                createPost: { channelId, text, assets, metadata?, dueAt?, tagIds? };
+//                                                        saved as a draft at dueAt unless the file sets saveToDraft false
 //   node buffer-api.js reply <postId> <text>             add a note to a post's thread
 //   node buffer-api.js dump <sinceISO> <outDir>          window-1.json, queue-1.json and ideas.json in the
 //                                                        shape feedback.js reads (`fb new --json <outDir>/*.json`)
@@ -42,6 +44,10 @@ const EDIT = `mutation E($input: EditPostInput!) { editPost(input: $input) { __t
   ... on PostActionSuccess { post { id status text dueAt } }
   ... on InvalidInputError { message } ... on NotFoundError { message } ... on UnauthorizedError { message }
   ... on UnexpectedError { message } ... on RestProxyError { message } ... on LimitReachedError { message } } }`;
+const CREATE = `mutation N($input: CreatePostInput!) { createPost(input: $input) { __typename
+  ... on PostActionSuccess { post { id status text dueAt } }
+  ... on InvalidInputError { message } ... on NotFoundError { message } ... on UnauthorizedError { message }
+  ... on UnexpectedError { message } ... on RestProxyError { message } ... on LimitReachedError { message } } }`;
 const NOTE = `mutation C($input: CreateCollaborationNoteInput!) { createCollaborationNote(input: $input) { __typename } }`;
 
 const [cmd, ...args] = process.argv.slice(2);
@@ -55,6 +61,13 @@ if (cmd === 'notes') {
   const input = JSON.parse(fs.readFileSync(args[0], 'utf8'));
   if (!input.id) throw new Error('edit: the input needs the post id');
   const r = gql(EDIT, { input }).editPost;
+  console.log(JSON.stringify(r));
+  if (r.__typename !== 'PostActionSuccess') process.exit(2);
+} else if (cmd === 'create') {
+  // A new post, as a draft unless the file says otherwise (F-010: new creative lands as a draft).
+  const input = { mode: 'customScheduled', schedulingType: 'automatic', needsApproval: false, saveToDraft: true, ...JSON.parse(fs.readFileSync(args[0], 'utf8')) };
+  if (!input.channelId || !input.assets) throw new Error('create: the input needs channelId and assets');
+  const r = gql(CREATE, { input }).createPost;
   console.log(JSON.stringify(r));
   if (r.__typename !== 'PostActionSuccess') process.exit(2);
 } else if (cmd === 'reply') {
@@ -84,4 +97,4 @@ if (cmd === 'notes') {
   console.log(`${win.length} posts in the window, ${withNotes} with notes; dumps in ${outDir}`);
 } else if (cmd === 'raw') {
   const b = JSON.parse(fs.readFileSync(args[0], 'utf8')); console.log(JSON.stringify(gql(b.query, b.variables)));
-} else { console.error('usage: node buffer-api.js notes|edit|reply|dump|raw ...'); process.exit(1); }
+} else { console.error('usage: node buffer-api.js notes|edit|create|reply|dump|raw ...'); process.exit(1); }

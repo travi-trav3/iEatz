@@ -116,6 +116,9 @@ html.footage,html.footage body,.ig-bleed.footage{background:transparent}
 /* at-top: the same centered type in the upper third, for a beat whose subject fills the lower frame */
 .ig-bleed.footage.center.at-top .scrim{background:linear-gradient(180deg,rgba(10,15,12,0.55) 0%,rgba(10,15,12,0.50) 36%,rgba(10,15,12,0) 56%,rgba(10,15,12,0) 82%,rgba(10,15,12,0.55) 100%)}
 .ig-bleed.footage.center.at-top .bwrap{top:300px;transform:none}
+/* scrim strong: bright, busy footage (a store shelf, a full cart) under top type */
+.ig-bleed.footage.center.at-top.strong .scrim{background:linear-gradient(180deg,rgba(10,15,12,0.78) 0%,rgba(10,15,12,0.72) 34%,rgba(10,15,12,0.30) 48%,rgba(10,15,12,0) 60%,rgba(10,15,12,0) 82%,rgba(10,15,12,0.55) 100%)}
+.ig-bleed.footage.center.at-top.strong .bhead{text-shadow:0 2px 6px rgba(10,15,12,0.55),0 4px 34px rgba(10,15,12,0.65)}
 .ig-bleed .bhead{font-family:var(--serif);font-weight:400;font-size:92px;line-height:0.99;letter-spacing:-0.01em;color:var(--paper)}
 .ig-bleed .bhead .accent{color:var(--mark-mint);font-style:italic}
 .ig-bleed .bsub{font-family:var(--sans);font-size:29px;line-height:1.45;color:rgba(245,242,234,0.85);margin-top:26px;max-width:800px}

@@ -2,7 +2,8 @@
 // A post: { "file", "w": 1080, "h": 1920, "template": "footage", "video": "assets/video/raw/x.mp4",
 //   "trim": [start, end]?, "hold": seconds (freeze the last frame)?, "speed": 1?, "footer"?,
 //   "segments": [{ "trim": [a, b], "speed": s }, ...]? (a cut: each piece at its own speed, in
-//   order, instead of one trim and one speed), "style": "center"? (type in the middle third),
+//   order, instead of one trim and one speed), "style": "center"? (type in the middle third), "scrim": "strong"? (a darker band and a harder
+//   shadow behind top type, for bright busy footage such as a store shelf),
 //   "stabilize": true? (two-pass vid.stab on the whole clip before the cuts, for handheld walking),
 //   "endCard": { "template": "device" | any static shell, ...its fields, "duration": 3 }? (a still
 //   rendered from that shell at the reel size, cross-faded in after the footage; the proof or the
@@ -68,7 +69,7 @@ const probe = (f) => {
     let issues = [];
     for (let i = 0; i < p.overlays.length; i++) {
       const o = p.overlays[i];
-      const q = { file: `${p.file}--ov${i + 1}`, w: p.w, h: p.h, template: 'footage', footer: p.footer, style: p.style, at: o.at, head: o.head, sub: o.sub, eyebrow: o.eyebrow, createdAt: batch.createdAt };
+      const q = { file: `${p.file}--ov${i + 1}`, w: p.w, h: p.h, template: 'footage', footer: p.footer, style: p.style, scrim: p.scrim, at: o.at, head: o.head, sub: o.sub, eyebrow: o.eyebrow, createdAt: batch.createdAt };
       let html;
       try { html = htmlDoc(q, PHOTOS); } catch (e) { console.error(`!! ${e.message}`); bad++; issues.push(e.message); break; }
       html = html.replace('<html', '<html class="footage"');
