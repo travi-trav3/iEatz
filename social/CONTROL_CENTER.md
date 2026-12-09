@@ -329,6 +329,11 @@ with zero duplicates:
 
 ## 9. Other connections
 - **Google Drive** MCP — how the user hands you logo assets / design zips (egress-safe).
+  **Large files (Dec 8 2026):** the connector stops at 10 MB per file, but files in the social
+  inbox are link-shared, so `curl -sL "https://drive.google.com/uc?export=download&id=<file id>"`
+  fetches any of them now that the environment's network is open. Raw clips go in
+  `assets/video/raw/lib/` (not in git). Join clips and app recordings with
+  `render/custom/reel-stringout.js`, then `render-footage.js` adds the type.
 - **Slack** — team channel **#social `C0BATGA438T`**. **Mandatory, immediately after every Buffer
   schedule/reschedule:** schedule the post's engagement alert with `slack_schedule_message`
   (`post_at` = the post's `dueAt`; format: platform · first line · profile link · "Like, comment,
