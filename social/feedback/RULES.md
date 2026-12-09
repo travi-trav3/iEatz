@@ -646,3 +646,17 @@ the shit it mentions in the fridge and then cooks those things. not good."
    would have guessed. Until Travis captures some on his phone, the "what do I make with this" story
    is told with other proof (bundles, receipt scan, the cart), not with a recipe screen.
    (That reading of what counts as proof is Claude's, not Travis's words.)
+
+### F-029 · 2026-12-09 · Every recipe on an app screen has its photo
+
+**Source.** Travis's Buffer note of Dec 9 on dc4-pin: "the top recipe in tthe app screen is missing a
+photo". The app has no image for Creamy Spinach and Tomato Dip, so its card shows a grey box (in the
+Ready now list) or a plain green card (under Recipes, Snack). The pin and two of that week's reels
+showed it.
+
+**The rule.** Before an app still or a screen recording is used, every recipe card in frame is
+checked for a real photo. A grey or blank thumbnail, a loading spinner or a placeholder card reads
+as a broken app: crop or cut so it is not in frame (cropping only, never painting a photo in), or use
+another screen. The gap is reported to Travis as an app bug, with the recipe's name.
+Enforced by: Creative QA (F-019) on every post that shows the app; the note on `app-ready-now.jpg`
+in `assets/photos/photos.json`.

@@ -247,6 +247,191 @@
    "hookType": "promise",
    "why": "In December people start pinning January: eat better, lose weight, build muscle. Every plan they find starts with a new shopping list. This one starts with a goal and the food already in the kitchen.",
    "app": "Pick a goal (eat healthier, lose weight, gain muscle or maintain) and iEatz adjusts the meals it suggests, with calories and protein estimated on each recipe."
+  },
+  {
+   "file": "dc4-pin-ready-now-device-r2",
+   "w": 1000,
+   "h": 1500,
+   "template": "device",
+   "footer": "badge-bl",
+   "grade": false,
+   "photo": "app-ready-now-r2.jpg",
+   "eyebrow": "Cook with what you have",
+   "head": "What can you cook <br><span class=\"accent\">right now?</span>",
+   "cap": "Add five foods you already have. iEatz lists what's ready to make, from 10 minutes.",
+   "photoClaim": "a real iEatz screen, the Ready now list after adding foods: Spicy Herb Cheese Balls, 15 mins; Banana Energy Bites, 15 mins; Avocado and Tomato Salsa, 10 mins; each with a photo and a Start cooking button",
+   "hookType": "problem",
+   "why": "At six the fridge is full and none of it is a meal yet. The question people type into Pinterest is what they can cook with what they have, and the screen is the app answering it for a real kitchen.",
+   "app": "Add the foods you already have (by hand, or import the receipt) and iEatz lists recipes that are ready to cook now, with the minutes on each.",
+   "phoneW": 560
+  },
+  {
+   "file": "dc1r-ig-bin-receipt-r2",
+   "w": 1080,
+   "h": 1920,
+   "template": "footage",
+   "footer": "none",
+   "style": "center",
+   "scrim": "strong",
+   "video": "assets/video/raw/dec/bin-receipt-r2.mp4",
+   "stringout": "social/render/custom/stringouts/bin-receipt-r2.json",
+   "audioLevel": -20,
+   "cover": 0.9,
+   "footageClaim": "the team's phone clips (uploaded Nov 9): a hand dropping a sealed tray of diced beef with a $12.59 label, a bottle of Promised Land chocolate milk and a bunch of spotted bananas into a kitchen bin; then a real iEatz screen recording from Nov 2: the receipt scanner framing a Harris Teeter receipt in green (the address and card lines blurred by us), the Adding food to your kitchen screen that says this usually takes about 10 seconds, and the Ready now list after adding foods, held as a still: Spicy Herb Cheese Balls, Banana Energy Bites and Avocado and Tomato Salsa, each with its photo, minutes and a Start cooking button",
+   "overlays": [
+    {
+     "head": "$12.59 of beef. <br><span class=\"accent\">Never cooked.</span>",
+     "from": 0,
+     "to": 2.3,
+     "at": "top"
+    },
+    {
+     "head": "One week. <br>No plan.",
+     "from": 2.5,
+     "to": 5.2,
+     "at": "top"
+    },
+    {
+     "head": "Next time, <br><span class=\"accent\">scan the receipt.</span>",
+     "from": 5.4,
+     "to": 7.6,
+     "at": "top"
+    },
+    {
+     "head": "About <span class=\"accent\">ten seconds.</span>",
+     "from": 7.8,
+     "to": 9.1,
+     "at": "top"
+    },
+    {
+     "head": "iEatz shows what's <br><span class=\"accent\">ready to cook now.</span>",
+     "from": 9.3,
+     "to": 11.6,
+     "at": "top"
+    },
+    {
+     "head": "Before it's <span class=\"accent\">bin day.</span>",
+     "sub": "Free on iOS and Android.",
+     "from": 11.8,
+     "at": "top"
+    }
+   ],
+   "hookType": "problem",
+   "why": "Our best reel showed food going from the shelf to the bin and ended on a tagline, so its 1,155 viewers never saw what iEatz does about it. This one opens on the same beef and spends its second half on the fix, on real app screens: scan the receipt the day you shop and the food has a plan before it turns.",
+   "app": "Receipt import: scan the grocery receipt (the app says about 10 seconds), iEatz adds the food to your kitchen and shows recipes that are ready to cook now."
+  },
+  {
+   "file": "dc2r-ig-hungry-haul-r2",
+   "w": 1080,
+   "h": 1920,
+   "template": "footage",
+   "footer": "none",
+   "style": "center",
+   "video": "assets/video/raw/dec/hungry-haul-r2.mp4",
+   "stringout": "social/render/custom/stringouts/hungry-haul-r2.json",
+   "audioLevel": -20,
+   "cover": 0.8,
+   "footageClaim": "the team's phone clips from the Nov 1 Harris Teeter run: the full cart from the handle, a hand taking a bag of sweet potato chips, a bunch of bananas and a bag of frozen broccoli, the bagged cart in the car park; then a real iEatz screen recording of that evening: the Add 5 foods you already have list (greek yogurt, shredded mexican cheese blend, egg whites, chocolate milk, banana, jasmine rice, potato chips, broccoli, under Added from search) and the Ready now list after adding foods, held as a still: Spicy Herb Cheese Balls, Banana Energy Bites and Avocado and Tomato Salsa, each with its photo, minutes and a Start cooking button",
+   "overlays": [
+    {
+     "head": "Shopped hungry. <br>No list.",
+     "from": 0,
+     "to": 1.5,
+     "at": "top"
+    },
+    {
+     "head": "Chips. Bananas. <br><span class=\"accent\">Guilt broccoli.</span>",
+     "from": 1.7,
+     "to": 4.8,
+     "at": "top"
+    },
+    {
+     "head": "13 items, <span class=\"accent\">$86.63.</span>",
+     "from": 5,
+     "to": 6.2,
+     "at": "top"
+    },
+    {
+     "head": "Told iEatz what <br>was in the bag.",
+     "from": 6.4,
+     "to": 9,
+     "at": "top"
+    },
+    {
+     "eyebrow": "iEatz said",
+     "head": "Cheese balls. <br><span class=\"accent\">Banana bites.</span>",
+     "from": 9.2,
+     "to": 11.3,
+     "at": "top"
+    },
+    {
+     "head": "Honestly? <span class=\"accent\">Fair.</span>",
+     "from": 11.5,
+     "to": 12.6,
+     "at": "top"
+    },
+    {
+     "head": "iEatz finds the meals <br><span class=\"accent\">in your groceries.</span>",
+     "sub": "Free on iOS and Android.",
+     "from": 12.8,
+     "at": "top"
+    }
+   ],
+   "hookType": "surprise",
+   "why": "Everyone has shopped hungry with no list and come home with snacks and one vegetable. The joke is handing that bag to an app and getting a straight answer; the answer is real, on screen, and not something you would have named yourself.",
+   "app": "Add the foods you bought (by hand, or import the receipt) and iEatz lists recipes that are ready to cook now from them, with the minutes on each.",
+   "scrim": "strong"
+  },
+  {
+   "file": "dc3r-ig-sad-plate-r2",
+   "w": 1080,
+   "h": 1920,
+   "template": "footage",
+   "footer": "none",
+   "style": "center",
+   "scrim": "strong",
+   "video": "assets/video/raw/dec/sad-plate-r2.mp4",
+   "stringout": "social/render/custom/stringouts/sad-plate-r2.json",
+   "hold": 1.4,
+   "audioLevel": -20,
+   "cover": 1.6,
+   "footageClaim": "the team's phone clips from Nov 1: a paper plate of scrambled eggs on a black stove top, a hand adding a banana and then a strawberry yogurt cup; eggs being scrambled in a pan; the full Harris Teeter cart from the handle (the receipt for that trip totals $86.63); then a real iEatz screen recording from Nov 2 of the Recipes screen, sped up 1.7 times, moving through the Breakfast, Lunch and Dinner filters with minutes and calories on each recipe card; ends on the plate of eggs",
+   "overlays": [
+    {
+     "head": "Groceries: <span class=\"accent\">$86.63.</span>",
+     "from": 0,
+     "to": 2.3,
+     "at": "top"
+    },
+    {
+     "head": "This was <span class=\"accent\">dinner.</span>",
+     "from": 2.5,
+     "to": 4.5,
+     "at": "top"
+    },
+    {
+     "head": "Plenty of food. <br><span class=\"accent\">No plan.</span>",
+     "from": 4.7,
+     "to": 7.2,
+     "at": "top"
+    },
+    {
+     "head": "iEatz had <span class=\"accent\">the plan.</span>",
+     "sub": "Breakfast, lunch and dinner, with the minutes and calories on each.",
+     "from": 7.4,
+     "to": 11.9,
+     "at": "top"
+    },
+    {
+     "head": "Add your groceries. <br><span class=\"accent\">Get the plan.</span>",
+     "sub": "Free on iOS and Android.",
+     "from": 12.1,
+     "at": "top"
+    }
+   ],
+   "hookType": "problem",
+   "why": "Spending $86 on groceries and still eating eggs, a banana and a yogurt off a paper plate is the most honest picture of having food and no plan. The plate is the hook, the receipt total is the sting, and the app screen shows what the plan would have looked like.",
+   "app": "Add what you bought and iEatz plans meals from it: recipes for breakfast, lunch, dinner and snacks, each with minutes and calories."
   }
  ]
 }

@@ -1,322 +1,327 @@
 {
-  "organization": {
-    "name": "Applied Intelligence Co.",
-    "id": "6a138b7d82bb2ed009fed356"
+ "organization": {
+  "name": "Applied Intelligence Co.",
+  "id": "6a138b7d82bb2ed009fed356"
+ },
+ "channels": {
+  "pinterest": {
+   "id": "6a7a4b64b2d9d577435279f6"
   },
-  "channels": {
-    "pinterest": {
-      "id": "6a7a4b64b2d9d577435279f6"
-    },
-    "instagram": {
-      "id": "6a14b495c687a22dd4267bfc"
-    }
+  "instagram": {
+   "id": "6a14b495c687a22dd4267bfc"
+  }
+ },
+ "urlBase": "https://raw.githubusercontent.com/travi-trav3/iEatz/add-food-photography/",
+ "appStoreUrl": "https://apps.apple.com/us/app/id6475559706",
+ "igMetadata": {
+  "post": {
+   "type": "post",
+   "shouldShareToFeed": true
   },
-  "urlBase": "https://raw.githubusercontent.com/travi-trav3/iEatz/add-food-photography/",
-  "appStoreUrl": "https://apps.apple.com/us/app/id6475559706",
-  "igMetadata": {
-    "post": {
-      "type": "post",
-      "shouldShareToFeed": true
-    },
-    "reel": {
-      "type": "reel",
-      "shouldShareToFeed": true
-    }
+  "reel": {
+   "type": "reel",
+   "shouldShareToFeed": true
+  }
+ },
+ "batch": "dec-7-13",
+ "createdAt": "2026-12-08",
+ "renderBatch": "social/render/batches/dec-7-13.json",
+ "note": "Week of Dec 7, plan in reference/plans/week-2026-12-07.md, approved by Travis Dec 8 ('write them to buffer'). Tue reel waits on Rec_Scan.mp4 under 10 MB; Sat pin dropped (every app still shows the F-028 chicken recipe); Sat reel waits on the shoot.",
+ "posts": [
+  {
+   "id": "dw09-pin",
+   "status": "scheduled",
+   "channel": "pinterest",
+   "dueAt": "2026-12-12T12:10:00-08:00",
+   "file": "assets/pinterest/dec7/dw09-pin-bin-beef-photo.png",
+   "renderBatchFile": "dw09-pin-bin-beef-photo",
+   "pillar": "Money/Waste",
+   "topic": "Food waste",
+   "cta": "app-value",
+   "format": "static",
+   "hook": "problem",
+   "board": "Cheap healthy dinners on a budget",
+   "boardServiceId": "1011339728762228747",
+   "url": "https://ieatzhealthy.com/",
+   "title": "How to stop wasting groceries: plan dinner from the receipt the day you shop",
+   "text": "$12.59 of beef, bought with good intentions, carried straight from the fridge to the bin a week later. It happens because nobody decided what it was for.\n\nScan your grocery receipt in iEatz the day you shop and it adds everything you bought, then writes dinners from it, with calories and protein estimated. Free on iOS and Android.",
+   "alt": "Pin: a hand holds a sealed tray of diced Angus beef with a $12.59 Harris Teeter label above an open kitchen bin, above a paper panel. Eyebrow: A week from the shelf to the bin. Headline: This $12.59 of beef never got cooked. Chips: scan the receipt the day you shop; iEatz plans dinners from it; before anything turns.",
+   "qa": {
+    "verdict": "pass",
+    "rounds": 1,
+    "read": "someone paid $12.59 for beef that went in the bin; scanning the receipt in iEatz on shopping day plans dinners from it",
+    "fixed": [
+     "the first crop cut the price label and caught the reel's own badge: re-cropped above the badge with the label whole"
+    ]
+   },
+   "why": "The beef in the bin is the frame from our best reel (1,155 reach): a real price on food someone paid for and never cooked. What they could not do without iEatz: turn the bag into a plan on the day they shopped.",
+   "app": "Receipt import: scan the receipt and iEatz adds what you bought and writes dinners from it, calories and protein estimated.",
+   "bufferId": "6b1795b87206e7ff620761b9"
   },
-  "batch": "dec-7-13",
-  "createdAt": "2026-12-08",
-  "renderBatch": "social/render/batches/dec-7-13.json",
-  "note": "Week of Dec 7, plan in reference/plans/week-2026-12-07.md, approved by Travis Dec 8 ('write them to buffer'). Tue reel waits on Rec_Scan.mp4 under 10 MB; Sat pin dropped (every app still shows the F-028 chicken recipe); Sat reel waits on the shoot.",
-  "posts": [
-    {
-      "id": "dw09-pin",
-      "status": "draft",
-      "channel": "pinterest",
-      "dueAt": "2026-12-09T12:10:00-08:00",
-      "file": "assets/pinterest/dec7/dw09-pin-bin-beef-photo.png",
-      "renderBatchFile": "dw09-pin-bin-beef-photo",
-      "pillar": "Money/Waste",
-      "topic": "Food waste",
-      "cta": "app-value",
-      "format": "static",
-      "hook": "problem",
-      "board": "Cheap healthy dinners on a budget",
-      "boardServiceId": "1011339728762228747",
-      "url": "https://ieatzhealthy.com/",
-      "title": "How to stop wasting groceries: plan dinner from the receipt the day you shop",
-      "text": "$12.59 of beef, bought with good intentions, carried straight from the fridge to the bin a week later. It happens because nobody decided what it was for.\n\nScan your grocery receipt in iEatz the day you shop and it adds everything you bought, then writes dinners from it, with calories and protein estimated. Free on iOS and Android.",
-      "alt": "Pin: a hand holds a sealed tray of diced Angus beef with a $12.59 Harris Teeter label above an open kitchen bin, above a paper panel. Eyebrow: A week from the shelf to the bin. Headline: This $12.59 of beef never got cooked. Chips: scan the receipt the day you shop; iEatz plans dinners from it; before anything turns.",
-      "qa": {
-        "verdict": "pass",
-        "rounds": 1,
-        "read": "someone paid $12.59 for beef that went in the bin; scanning the receipt in iEatz on shopping day plans dinners from it",
-        "fixed": [
-          "the first crop cut the price label and caught the reel's own badge: re-cropped above the badge with the label whole"
-        ]
-      },
-      "why": "The beef in the bin is the frame from our best reel (1,155 reach): a real price on food someone paid for and never cooked. What they could not do without iEatz: turn the bag into a plan on the day they shopped.",
-      "app": "Receipt import: scan the receipt and iEatz adds what you bought and writes dinners from it, calories and protein estimated.",
-      "bufferId": "6b1795b87206e7ff620761b9"
-    },
-    {
-      "id": "dc1r-ig",
-      "status": "planned",
-      "channel": "instagram",
-      "format": "reel",
-      "dueAt": "2026-12-11T17:15:00-08:00",
-      "file": "assets/social/dec7/dc1r-ig-bin-receipt.mp4",
-      "cover": "assets/social/dec7/dc1r-ig-bin-receipt-cover.png",
-      "renderBatchFile": "dc1r-ig-bin-receipt",
-      "candidate": true,
-      "pillar": "Money/Waste",
-      "topic": "Bin reel, with the fix",
-      "cta": "receipt-scan",
-      "hook": "problem",
-      "sound": {
-        "recommendation": "Keep the bin's own thuds under a dry, easy track; let it open up when the app comes in.",
-        "picks": [
-          {
-            "title": "Sunset Circuit",
-            "artist": "Fellow Travelers",
-            "source": "fit",
-            "why": "deadpan under food hitting a bin; the calm is the joke"
-          },
-          {
-            "title": "Like A Star",
-            "artist": "Otis McDonald",
-            "source": "fit",
-            "why": "warmer lift for the second half, when the receipt gets scanned"
-          }
-        ],
-        "search": [
-          "funky groove",
-          "lofi morning",
-          "upbeat kitchen"
-        ],
-        "cue": "a hit on the beef landing at 2.0 s; the turn at 5.4 s where the scan starts"
-      },
-      "text": "🎵 PICK ONE IN MUSIC, THEN DELETE THIS BLOCK\n(Keep the bin's own thuds under a dry, easy track; let it open up when the app comes in.)\n1) Sunset Circuit · Fellow Travelers (deadpan under food hitting a bin; the calm is the joke)\n2) Like A Star · Otis McDonald (warmer lift for the second half, when the receipt gets scanned)\nnot there? search: funky groove / lofi morning / upbeat kitchen\n\n$12.59 of beef, one week in the fridge, straight to the bin. nobody ever decided what it was for.\n\nnext shop, scan the receipt when you unpack. it takes about ten seconds: iEatz adds what you bought and shows what's ready to cook now, so the food gets a plan before it gets a smell.\n\nfree on iOS and Android. link in bio.\n\n#foodwaste #groceryhaul #whatsfordinner #mealplanning #ieatzhealthy",
-      "firstComment": "be honest: what's in your fridge right now that's on its last day?",
-      "qa": {
-        "verdict": "pass",
-        "rounds": 2,
-        "read": "beef, chocolate milk and bananas go in the bin after a week with no plan; next time scan the receipt, ten seconds, and iEatz shows what is ready to cook before it turns",
-        "fixed": [
-          "the filmed receipt showed a card's last four digits, the store address and a manager's name: both blocks blurred",
-          "'what is' and 'it is' read stiff: contractions"
-        ]
-      },
-      "note": "Dec 8: one of six candidates Travis asked for (3 Instagram, 3 Pinterest): he schedules the winners and sends notes on the rest. The due time is a suggested slot, not a decision.",
-      "why": "Our best reel showed food going from the shelf to the bin and ended on a tagline, so its 1,155 viewers never saw what iEatz does about it. This one opens on the same beef and spends its second half on the fix, on real app screens: scan the receipt the day you shop and the food has a plan before it turns.",
-      "app": "Receipt import: scan the grocery receipt (the app says about 10 seconds), iEatz adds the food to your kitchen and shows recipes that are ready to cook now.",
-      "footageClaim": "the team's phone clips (uploaded Nov 9): a hand dropping a sealed tray of diced beef with a $12.59 label, a bottle of Promised Land chocolate milk and a bunch of spotted bananas into a kitchen bin; then a real iEatz screen recording from Nov 2: the receipt scanner framing a Harris Teeter receipt in green (the address and card lines blurred by us), the Adding food to your kitchen screen that says this usually takes about 10 seconds, and the Cook with what's already in your fridge screen with recipes under Ready now",
-      "bufferId": "6b18ac65e1411cd087612a97"
-    },
-    {
-      "id": "dc2r-ig",
-      "status": "planned",
-      "channel": "instagram",
-      "format": "reel",
-      "dueAt": "2026-12-12T17:15:00-08:00",
-      "file": "assets/social/dec7/dc2r-ig-hungry-haul.mp4",
-      "cover": "assets/social/dec7/dc2r-ig-hungry-haul-cover.png",
-      "renderBatchFile": "dc2r-ig-hungry-haul",
-      "candidate": true,
-      "pillar": "Grocery/Instacart",
-      "topic": "Shopped hungry, asked the app",
-      "cta": "app-value",
-      "hook": "surprise",
-      "sound": {
-        "recommendation": "Keep the store sound low under something with a bounce; it is the funny one.",
-        "picks": [
-          {
-            "title": "Sunset Circuit",
-            "artist": "Fellow Travelers",
-            "source": "fit",
-            "why": "dry and mid-tempo under a cart full of chips"
-          },
-          {
-            "title": "Like A Star",
-            "artist": "Otis McDonald",
-            "source": "fit",
-            "why": "bouncier option; land the beat on 'Cheese balls.'"
-          }
-        ],
-        "search": [
-          "funky groove",
-          "upbeat kitchen",
-          "quirky"
-        ],
-        "cue": "cuts land on the three grabs at 1.6, 2.7 and 3.8 s; a stop on 'Honestly? Fair.' at 11.5 s"
-      },
-      "text": "🎵 PICK ONE IN MUSIC, THEN DELETE THIS BLOCK\n(Keep the store sound low under something with a bounce; it is the funny one.)\n1) Sunset Circuit · Fellow Travelers (dry and mid-tempo under a cart full of chips)\n2) Like A Star · Otis McDonald (bouncier option; land the beat on 'Cheese balls.')\nnot there? search: funky groove / upbeat kitchen / quirky\n\nshopped hungry with no list and came home with chips, bananas, chocolate milk and frozen broccoli for moral support. 13 items, $86.63.\n\nwe told iEatz what was in the bag to see what it would do with that. its answer: spicy herb cheese balls and banana energy bites, 15 minutes each. honestly fair.\n\nadd what you bought and iEatz finds the meals in it. free on iOS and Android. link in bio.\n\n#groceryhaul #whatsfordinner #easyrecipes #mealplanning #ieatzhealthy",
-      "firstComment": "what would iEatz have to work with if it saw your last grocery bag?",
-      "qa": {
-        "verdict": "pass",
-        "rounds": 4,
-        "read": "someone shops hungry with no list, buys chips, bananas and guilt broccoli for $86.63, tells iEatz what is in the bag, and it answers with cheese balls and banana bites; iEatz finds the meals in your groceries",
-        "fixed": [
-          "type in the middle third sat on top of the app card and was hard to read over the shelves: moved to the top third with a darker band",
-          "the badge covered the first letters of the headline: badge off, the brand is in the lines",
-          "the value line was a small subline: now its own headline at the end",
-          "two headlines broke with one word alone on a line"
-        ]
-      },
-      "note": "Dec 8: one of six candidates Travis asked for (3 Instagram, 3 Pinterest): he schedules the winners and sends notes on the rest. The due time is a suggested slot, not a decision.",
-      "why": "Everyone has shopped hungry with no list and come home with snacks and one vegetable. The joke is handing that bag to an app and getting a straight answer; the answer is real, on screen, and not something you would have named yourself.",
-      "app": "Add the foods you bought (by hand, or import the receipt) and iEatz lists recipes that are ready to cook now from them, with the minutes on each.",
-      "footageClaim": "the team's phone clips from the Nov 1 Harris Teeter run: the full cart from the handle, a hand taking a bag of sweet potato chips, a bunch of bananas and a bag of frozen broccoli, the bagged cart in the car park; then a real iEatz screen recording of that evening: the Add 5 foods you already have list (greek yogurt, shredded mexican cheese blend, egg whites, chocolate milk, banana, jasmine rice, potato chips, broccoli, under Added from search) and the Cook with what's already in your fridge screen listing Creamy Spinach and Tomato Dip, Spicy Herb Cheese Balls, Banana Energy Bites and Avocado and Tomato Salsa under Ready now",
-      "bufferId": "6b18ac68ee4647a4ea434a9e"
-    },
-    {
-      "id": "dc3r-ig",
-      "status": "planned",
-      "channel": "instagram",
-      "format": "reel",
-      "dueAt": "2026-12-13T17:15:00-08:00",
-      "file": "assets/social/dec7/dc3r-ig-sad-plate.mp4",
-      "cover": "assets/social/dec7/dc3r-ig-sad-plate-cover.png",
-      "renderBatchFile": "dc3r-ig-sad-plate",
-      "candidate": true,
-      "pillar": "Lifestyle",
-      "topic": "$86 of groceries, paper plate dinner",
-      "cta": "app-value",
-      "hook": "problem",
-      "sound": {
-        "recommendation": "Something a little sad and sweet under the plate, then brighter when the recipes scroll.",
-        "picks": [
-          {
-            "title": "Sunset Circuit",
-            "artist": "Fellow Travelers",
-            "source": "fit",
-            "why": "easy and a bit resigned under the paper plate"
-          },
-          {
-            "title": "Like A Star",
-            "artist": "Otis McDonald",
-            "source": "fit",
-            "why": "warm for the recipe scroll and the loop back to the plate"
-          }
-        ],
-        "search": [
-          "lofi morning",
-          "sad piano",
-          "upbeat kitchen"
-        ],
-        "cue": "the yogurt lands at 3.4 s; lift at 7.3 s when the recipes start"
-      },
-      "text": "🎵 PICK ONE IN MUSIC, THEN DELETE THIS BLOCK\n(Something a little sad and sweet under the plate, then brighter when the recipes scroll.)\n1) Sunset Circuit · Fellow Travelers (easy and a bit resigned under the paper plate)\n2) Like A Star · Otis McDonald (warm for the recipe scroll and the loop back to the plate)\nnot there? search: lofi morning / sad piano / upbeat kitchen\n\n$86.63 at the store and dinner was scrambled eggs, a banana and a yogurt on a paper plate.\n\nthe food was all there. what was missing was anyone deciding what to do with it. add what you bought to iEatz and it plans the meals: breakfast, lunch and dinner, with the minutes and calories on each.\n\nfree on iOS and Android. link in bio.\n\n#whatsfordinner #groceryhaul #mealplanning #easydinner #ieatzhealthy",
-      "firstComment": "what's your version of the paper plate dinner?",
-      "qa": {
-        "verdict": "pass",
-        "rounds": 2,
-        "read": "$86.63 of groceries and dinner is eggs, a banana and a yogurt on a paper plate; plenty of food, no plan; iEatz had the plan, by meal, with minutes and calories; add your groceries, get the plan",
-        "fixed": [
-          "a price ended a line and two lines left one word alone: reworded"
-        ]
-      },
-      "note": "Dec 8: one of six candidates Travis asked for (3 Instagram, 3 Pinterest): he schedules the winners and sends notes on the rest. The due time is a suggested slot, not a decision.",
-      "why": "Spending $86 on groceries and still eating eggs, a banana and a yogurt off a paper plate is the most honest picture of having food and no plan. The plate is the hook, the receipt total is the sting, and the app screen shows what the plan would have looked like.",
-      "app": "Add what you bought and iEatz plans meals from it: recipes for breakfast, lunch, dinner and snacks, each with minutes and calories.",
-      "footageClaim": "the team's phone clips from Nov 1: a paper plate of scrambled eggs on a black stove top, a hand adding a banana and then a strawberry yogurt cup; eggs being scrambled in a pan; the full Harris Teeter cart from the handle (the receipt for that trip totals $86.63); then a real iEatz screen recording from Nov 2 of the Recipes screen, sped up 2.2 times, moving through the Breakfast, Lunch, Dinner and Snack filters with minutes and calories on each recipe card; ends on the plate of eggs",
-      "bufferId": "6b18ac6aee4647a4ea434baa"
-    },
-    {
-      "id": "dc4-pin",
-      "status": "planned",
-      "channel": "pinterest",
-      "format": "static",
-      "dueAt": "2026-12-10T12:10:00-08:00",
-      "file": "assets/pinterest/dec7/dc4-pin-ready-now-device.png",
-      "renderBatchFile": "dc4-pin-ready-now-device",
-      "candidate": true,
-      "url": "https://ieatzhealthy.com/",
-      "pillar": "Pantry/Fridge",
-      "topic": "What can you cook right now",
-      "cta": "app-value",
-      "hook": "problem",
-      "board": "Pantry meals",
-      "boardServiceId": "1011339728762228744",
-      "title": "What to cook with what you already have: easy recipes from your own fridge",
-      "text": "it's 6pm and the fridge is full of things that aren't a meal yet.\n\nadd five foods you already have to iEatz and it lists what's ready to cook now, with the minutes on each. ours came back with spicy herb cheese balls and banana energy bites, 15 minutes apiece.\n\nfree on iOS and Android.",
-      "alt": "Pin on mint. Headline: What can you cook right now? Below: Add five foods you already have. iEatz lists what's ready to make, from 10 minutes. A phone shows the iEatz screen Cook with what's already in your fridge, with Creamy Spinach and Tomato Dip, Spicy Herb Cheese Balls and Banana Energy Bites under Ready now, each with a Start cooking button.",
-      "qa": {
-        "verdict": "pass",
-        "rounds": 2,
-        "read": "what can you cook right now: add five foods and the app lists what is ready, shown on a real screen with three recipes",
-        "fixed": [
-          "the phone was small in the frame: enlarged"
-        ]
-      },
-      "note": "Dec 8: one of six candidates Travis asked for (3 Instagram, 3 Pinterest): he schedules the winners and sends notes on the rest. The due time is a suggested slot, not a decision.",
-      "why": "At six the fridge is full and none of it is a meal yet. The question people type into Pinterest is what they can cook with what they have, and the screen is the app answering it for a real kitchen.",
-      "app": "Add the foods you already have (by hand, or import the receipt) and iEatz lists recipes that are ready to cook now, with the minutes on each.",
-      "photoClaim": "a real iEatz screen: Cook with what is already in your fridge, with three recipes under Ready now: Creamy Spinach and Tomato Dip, 10 mins; Spicy Herb Cheese Balls, 15 mins; Banana Energy Bites, 15 mins; each with a Start cooking button",
-      "bufferId": "6b18ac5bee4647a4ea4345cb"
-    },
-    {
-      "id": "dc5-pin",
-      "status": "planned",
-      "channel": "pinterest",
-      "format": "static",
-      "dueAt": "2026-12-11T12:10:00-08:00",
-      "file": "assets/pinterest/dec7/dc5-pin-cart-bleed.png",
-      "renderBatchFile": "dc5-pin-cart-bleed",
-      "candidate": true,
-      "url": "https://ieatzhealthy.com/",
-      "pillar": "The receipt",
-      "topic": "Full cart, no dinner plan",
-      "cta": "receipt-scan",
-      "hook": "problem",
-      "board": "Grocery list ideas",
-      "boardServiceId": "1011339728762228750",
-      "title": "Grocery haul to meal plan: turn your receipt into dinners for the week",
-      "text": "no list, 13 items, $86.63, and the usual question waiting at home: what's for dinner.\n\nscan the receipt in iEatz when you unpack. it adds what you bought and shows what you can cook from it, with calories and protein estimated. anything missing goes to Instacart.\n\nfree on iOS and Android.",
-      "alt": "A full grocery cart seen from the handle: chips, cheese, frozen vegetables, chocolate milk, yogurt, potatoes, beef and eggs. Headline: $86.63 in the cart. No plan for dinner. Below: Scan the receipt in iEatz. It turns the haul into meals.",
-      "qa": {
-        "verdict": "pass",
-        "rounds": 1,
-        "read": "a full cart that cost $86.63 and still no plan for dinner; scan the receipt and iEatz turns the haul into meals",
-        "fixed": []
-      },
-      "note": "Dec 8: one of six candidates Travis asked for (3 Instagram, 3 Pinterest): he schedules the winners and sends notes on the rest. The due time is a suggested slot, not a decision.",
-      "why": "A full cart feels like dinner is handled and it is not: nobody decided what any of it was for. The total is the real receipt from this trip, and the fix is the one thing iEatz does that a list app does not, which is start from the receipt.",
-      "app": "Receipt import: scan the receipt and iEatz adds what you bought, then shows what you can cook from it with calories and protein estimated; missing items go to Instacart.",
-      "photoClaim": "the team's full Harris Teeter cart from the handle on Nov 1: chips, cheese, frozen vegetables, chocolate milk, yogurt, potatoes, beef and eggs; the receipt for that trip totals $86.63 for 13 items",
-      "bufferId": "6b18ac6003621d5071533db3"
-    },
-    {
-      "id": "dc6-pin",
-      "status": "planned",
-      "channel": "pinterest",
-      "format": "static",
-      "dueAt": "2026-12-12T12:10:00-08:00",
-      "file": "assets/pinterest/dec7/dc6-pin-goal-photo.png",
-      "renderBatchFile": "dc6-pin-goal-photo",
-      "candidate": true,
-      "url": "https://ieatzhealthy.com/",
-      "pillar": "Health/Diet",
-      "topic": "Pick a goal, the meals change",
-      "cta": "app-value",
-      "hook": "promise",
-      "board": "Cheap healthy dinners",
-      "boardServiceId": "1011339728762228747",
-      "title": "Meal plan for your goal: eat healthier, lose weight or gain muscle with the food you already have",
-      "text": "january is coming and so is the plan to eat better. start with the food you already bought.\n\ntell iEatz your goal (eat healthier, lose weight, gain muscle or maintain) and it adjusts the meals it suggests, with calories and protein estimated on each recipe.\n\nfree on iOS and Android.",
-      "alt": "The iEatz screen What's your main goal right now? We'll adjust meals automatically, with the options Eat healthier, Lose weight and Gain muscle. Below, on paper: Pick a goal. The meals change. Three tags: Eat healthier, Lose weight, Gain muscle.",
-      "qa": {
-        "verdict": "pass",
-        "rounds": 3,
-        "read": "the app asks your main goal and adjusts the meals; pick a goal, the meals change",
-        "fixed": [
-          "the screenshot was cropped so its title ran off the top and only two goals showed while three were tagged: reframed so the title and all three tagged goals are in the photo"
-        ]
-      },
-      "note": "Dec 8: one of six candidates Travis asked for (3 Instagram, 3 Pinterest): he schedules the winners and sends notes on the rest. The due time is a suggested slot, not a decision.",
-      "why": "In December people start pinning January: eat better, lose weight, build muscle. Every plan they find starts with a new shopping list. This one starts with a goal and the food already in the kitchen.",
-      "app": "Pick a goal (eat healthier, lose weight, gain muscle or maintain) and iEatz adjusts the meals it suggests, with calories and protein estimated on each recipe.",
-      "photoClaim": "a real iEatz screen: What is your main goal right now? We will adjust meals automatically; four options: Eat healthier, Lose weight, Gain muscle, Maintain",
-      "bufferId": "6b18ac63afaac1d090c3054a"
-    }
-  ]
+  {
+   "id": "dc1r-ig",
+   "status": "planned",
+   "channel": "instagram",
+   "format": "reel",
+   "dueAt": "2026-12-11T17:15:00-08:00",
+   "file": "assets/social/dec7/dc1r-ig-bin-receipt-r2.mp4",
+   "cover": "assets/social/dec7/dc1r-ig-bin-receipt-r2-cover.png",
+   "renderBatchFile": "dc1r-ig-bin-receipt-r2",
+   "candidate": true,
+   "pillar": "Money/Waste",
+   "topic": "Bin reel, with the fix",
+   "cta": "receipt-scan",
+   "hook": "problem",
+   "sound": {
+    "recommendation": "Keep the bin's own thuds under a dry, easy track; let it open up when the app comes in.",
+    "picks": [
+     {
+      "title": "Sunset Circuit",
+      "artist": "Fellow Travelers",
+      "source": "fit",
+      "why": "deadpan under food hitting a bin; the calm is the joke"
+     },
+     {
+      "title": "Like A Star",
+      "artist": "Otis McDonald",
+      "source": "fit",
+      "why": "warmer lift for the second half, when the receipt gets scanned"
+     }
+    ],
+    "search": [
+     "funky groove",
+     "lofi morning",
+     "upbeat kitchen"
+    ],
+    "cue": "a hit on the beef landing at 2.0 s; the turn at 5.4 s where the scan starts"
+   },
+   "text": "🎵 PICK ONE IN MUSIC, THEN DELETE THIS BLOCK\n(Keep the bin's own thuds under a dry, easy track; let it open up when the app comes in.)\n1) Sunset Circuit · Fellow Travelers (deadpan under food hitting a bin; the calm is the joke)\n2) Like A Star · Otis McDonald (warmer lift for the second half, when the receipt gets scanned)\nnot there? search: funky groove / lofi morning / upbeat kitchen\n\n$12.59 of beef, one week in the fridge, straight to the bin. nobody ever decided what it was for.\n\nnext shop, scan the receipt when you unpack. it takes about ten seconds: iEatz adds what you bought and shows what's ready to cook now, so the food gets a plan before it gets a smell.\n\nfree on iOS and Android. link in bio.\n\n#foodwaste #groceryhaul #whatsfordinner #mealplanning #ieatzhealthy",
+   "firstComment": "be honest: what's in your fridge right now that's on its last day?",
+   "qa": {
+    "verdict": "pass",
+    "rounds": 3,
+    "read": "beef, chocolate milk and bananas go in the bin after a week with no plan; next time scan the receipt, ten seconds, and iEatz shows what is ready to cook before it turns",
+    "fixed": [
+     "the filmed receipt showed a card's last four digits, the store address and a manager's name: both blocks blurred",
+     "'what is' and 'it is' read stiff: contractions",
+     "Travis (Buffer note, Dec 9, on dc4): the top recipe in the app screen is missing a photo. The app has no image for Creamy Spinach and Tomato Dip, so the screen is now framed on the three recipes that have photos (same screen as dc4)"
+    ]
+   },
+   "note": "Dec 8: one of six candidates Travis asked for (3 Instagram, 3 Pinterest): he schedules the winners and sends notes on the rest. The due time is a suggested slot, not a decision.",
+   "why": "Our best reel showed food going from the shelf to the bin and ended on a tagline, so its 1,155 viewers never saw what iEatz does about it. This one opens on the same beef and spends its second half on the fix, on real app screens: scan the receipt the day you shop and the food has a plan before it turns.",
+   "app": "Receipt import: scan the grocery receipt (the app says about 10 seconds), iEatz adds the food to your kitchen and shows recipes that are ready to cook now.",
+   "footageClaim": "the team's phone clips (uploaded Nov 9): a hand dropping a sealed tray of diced beef with a $12.59 label, a bottle of Promised Land chocolate milk and a bunch of spotted bananas into a kitchen bin; then a real iEatz screen recording from Nov 2: the receipt scanner framing a Harris Teeter receipt in green (the address and card lines blurred by us), the Adding food to your kitchen screen that says this usually takes about 10 seconds, and the Ready now list after adding foods, held as a still: Spicy Herb Cheese Balls, Banana Energy Bites and Avocado and Tomato Salsa, each with its photo, minutes and a Start cooking button",
+   "bufferId": "6b18ac65e1411cd087612a97"
+  },
+  {
+   "id": "dc2r-ig",
+   "status": "planned",
+   "channel": "instagram",
+   "format": "reel",
+   "dueAt": "2026-12-12T17:15:00-08:00",
+   "file": "assets/social/dec7/dc2r-ig-hungry-haul-r2.mp4",
+   "cover": "assets/social/dec7/dc2r-ig-hungry-haul-r2-cover.png",
+   "renderBatchFile": "dc2r-ig-hungry-haul-r2",
+   "candidate": true,
+   "pillar": "Grocery/Instacart",
+   "topic": "Shopped hungry, asked the app",
+   "cta": "app-value",
+   "hook": "surprise",
+   "sound": {
+    "recommendation": "Keep the store sound low under something with a bounce; it is the funny one.",
+    "picks": [
+     {
+      "title": "Sunset Circuit",
+      "artist": "Fellow Travelers",
+      "source": "fit",
+      "why": "dry and mid-tempo under a cart full of chips"
+     },
+     {
+      "title": "Like A Star",
+      "artist": "Otis McDonald",
+      "source": "fit",
+      "why": "bouncier option; land the beat on 'Cheese balls.'"
+     }
+    ],
+    "search": [
+     "funky groove",
+     "upbeat kitchen",
+     "quirky"
+    ],
+    "cue": "cuts land on the three grabs at 1.6, 2.7 and 3.8 s; a stop on 'Honestly? Fair.' at 11.5 s"
+   },
+   "text": "🎵 PICK ONE IN MUSIC, THEN DELETE THIS BLOCK\n(Keep the store sound low under something with a bounce; it is the funny one.)\n1) Sunset Circuit · Fellow Travelers (dry and mid-tempo under a cart full of chips)\n2) Like A Star · Otis McDonald (bouncier option; land the beat on 'Cheese balls.')\nnot there? search: funky groove / upbeat kitchen / quirky\n\nshopped hungry with no list and came home with chips, bananas, chocolate milk and frozen broccoli for moral support. 13 items, $86.63.\n\nwe told iEatz what was in the bag to see what it would do with that. its answer: spicy herb cheese balls and banana energy bites, 15 minutes each. honestly fair.\n\nadd what you bought and iEatz finds the meals in it. free on iOS and Android. link in bio.\n\n#groceryhaul #whatsfordinner #easyrecipes #mealplanning #ieatzhealthy",
+   "firstComment": "what would iEatz have to work with if it saw your last grocery bag?",
+   "qa": {
+    "verdict": "pass",
+    "rounds": 5,
+    "read": "someone shops hungry with no list, buys chips, bananas and guilt broccoli for $86.63, tells iEatz what is in the bag, and it answers with cheese balls and banana bites; iEatz finds the meals in your groceries",
+    "fixed": [
+     "type in the middle third sat on top of the app card and was hard to read over the shelves: moved to the top third with a darker band",
+     "the badge covered the first letters of the headline: badge off, the brand is in the lines",
+     "the value line was a small subline: now its own headline at the end",
+     "two headlines broke with one word alone on a line",
+     "Travis (Buffer note, Dec 9, on dc4): the top recipe in the app screen is missing a photo. The app has no image for Creamy Spinach and Tomato Dip, so the screen is now framed on the three recipes that have photos (same screen as dc4)"
+    ]
+   },
+   "note": "Dec 8: one of six candidates Travis asked for (3 Instagram, 3 Pinterest): he schedules the winners and sends notes on the rest. The due time is a suggested slot, not a decision.",
+   "why": "Everyone has shopped hungry with no list and come home with snacks and one vegetable. The joke is handing that bag to an app and getting a straight answer; the answer is real, on screen, and not something you would have named yourself.",
+   "app": "Add the foods you bought (by hand, or import the receipt) and iEatz lists recipes that are ready to cook now from them, with the minutes on each.",
+   "footageClaim": "the team's phone clips from the Nov 1 Harris Teeter run: the full cart from the handle, a hand taking a bag of sweet potato chips, a bunch of bananas and a bag of frozen broccoli, the bagged cart in the car park; then a real iEatz screen recording of that evening: the Add 5 foods you already have list (greek yogurt, shredded mexican cheese blend, egg whites, chocolate milk, banana, jasmine rice, potato chips, broccoli, under Added from search) and the Ready now list after adding foods, held as a still: Spicy Herb Cheese Balls, Banana Energy Bites and Avocado and Tomato Salsa, each with its photo, minutes and a Start cooking button",
+   "bufferId": "6b18ac68ee4647a4ea434a9e"
+  },
+  {
+   "id": "dc3r-ig",
+   "status": "planned",
+   "channel": "instagram",
+   "format": "reel",
+   "dueAt": "2026-12-13T17:15:00-08:00",
+   "file": "assets/social/dec7/dc3r-ig-sad-plate-r2.mp4",
+   "cover": "assets/social/dec7/dc3r-ig-sad-plate-r2-cover.png",
+   "renderBatchFile": "dc3r-ig-sad-plate-r2",
+   "candidate": true,
+   "pillar": "Lifestyle",
+   "topic": "$86 of groceries, paper plate dinner",
+   "cta": "app-value",
+   "hook": "problem",
+   "sound": {
+    "recommendation": "Something a little sad and sweet under the plate, then brighter when the recipes scroll.",
+    "picks": [
+     {
+      "title": "Sunset Circuit",
+      "artist": "Fellow Travelers",
+      "source": "fit",
+      "why": "easy and a bit resigned under the paper plate"
+     },
+     {
+      "title": "Like A Star",
+      "artist": "Otis McDonald",
+      "source": "fit",
+      "why": "warm for the recipe scroll and the loop back to the plate"
+     }
+    ],
+    "search": [
+     "lofi morning",
+     "sad piano",
+     "upbeat kitchen"
+    ],
+    "cue": "the yogurt lands at 3.4 s; lift at 7.3 s when the recipes start"
+   },
+   "text": "🎵 PICK ONE IN MUSIC, THEN DELETE THIS BLOCK\n(Something a little sad and sweet under the plate, then brighter when the recipes scroll.)\n1) Sunset Circuit · Fellow Travelers (easy and a bit resigned under the paper plate)\n2) Like A Star · Otis McDonald (warm for the recipe scroll and the loop back to the plate)\nnot there? search: lofi morning / sad piano / upbeat kitchen\n\n$86.63 at the store and dinner was scrambled eggs, a banana and a yogurt on a paper plate.\n\nthe food was all there. what was missing was anyone deciding what to do with it. add what you bought to iEatz and it plans the meals: breakfast, lunch and dinner, with the minutes and calories on each.\n\nfree on iOS and Android. link in bio.\n\n#whatsfordinner #groceryhaul #mealplanning #easydinner #ieatzhealthy",
+   "firstComment": "what's your version of the paper plate dinner?",
+   "qa": {
+    "verdict": "pass",
+    "rounds": 3,
+    "read": "$86.63 of groceries and dinner is eggs, a banana and a yogurt on a paper plate; plenty of food, no plan; iEatz had the plan, by meal, with minutes and calories; add your groceries, get the plan",
+    "fixed": [
+     "a price ended a line and two lines left one word alone: reworded",
+     "same note as dc4: the Recipes scroll reached a Snack card with no photo; the cut now stops on Dinner"
+    ]
+   },
+   "note": "Dec 8: one of six candidates Travis asked for (3 Instagram, 3 Pinterest): he schedules the winners and sends notes on the rest. The due time is a suggested slot, not a decision.",
+   "why": "Spending $86 on groceries and still eating eggs, a banana and a yogurt off a paper plate is the most honest picture of having food and no plan. The plate is the hook, the receipt total is the sting, and the app screen shows what the plan would have looked like.",
+   "app": "Add what you bought and iEatz plans meals from it: recipes for breakfast, lunch, dinner and snacks, each with minutes and calories.",
+   "footageClaim": "the team's phone clips from Nov 1: a paper plate of scrambled eggs on a black stove top, a hand adding a banana and then a strawberry yogurt cup; eggs being scrambled in a pan; the full Harris Teeter cart from the handle (the receipt for that trip totals $86.63); then a real iEatz screen recording from Nov 2 of the Recipes screen, sped up 1.7 times, moving through the Breakfast, Lunch and Dinner filters with minutes and calories on each recipe card; ends on the plate of eggs",
+   "bufferId": "6b18ac6aee4647a4ea434baa"
+  },
+  {
+   "id": "dc4-pin",
+   "status": "planned",
+   "channel": "pinterest",
+   "format": "static",
+   "dueAt": "2026-12-10T12:10:00-08:00",
+   "file": "assets/pinterest/dec7/dc4-pin-ready-now-device-r2.png",
+   "renderBatchFile": "dc4-pin-ready-now-device-r2",
+   "candidate": true,
+   "url": "https://ieatzhealthy.com/",
+   "pillar": "Pantry/Fridge",
+   "topic": "What can you cook right now",
+   "cta": "app-value",
+   "hook": "problem",
+   "board": "Pantry meals",
+   "boardServiceId": "1011339728762228744",
+   "title": "What to cook with what you already have: easy recipes from your own fridge",
+   "text": "it's 6pm and the fridge is full of things that aren't a meal yet.\n\nadd five foods you already have to iEatz and it lists what's ready to cook now, with the minutes on each. ours came back with spicy herb cheese balls and banana energy bites, 15 minutes apiece.\n\nfree on iOS and Android.",
+   "alt": "Pin on mint. Headline: What can you cook right now? Below: Add five foods you already have. iEatz lists what's ready to make, from 10 minutes. A phone shows three recipes from the iEatz Ready now list, each with a photo and a Start cooking button: Spicy Herb Cheese Balls, 15 mins; Banana Energy Bites, 15 mins; Avocado and Tomato Salsa, 10 mins.",
+   "qa": {
+    "verdict": "pass",
+    "rounds": 3,
+    "read": "what can you cook right now: add five foods and the app lists what is ready, shown on a real screen with three recipes",
+    "fixed": [
+     "the phone was small in the frame: enlarged",
+     "Travis (Buffer note, Dec 9, on dc4): the top recipe in the app screen is missing a photo. The app has no image for Creamy Spinach and Tomato Dip, so the screen is now framed on the three recipes that have photos"
+    ]
+   },
+   "note": "Dec 8: one of six candidates Travis asked for (3 Instagram, 3 Pinterest): he schedules the winners and sends notes on the rest. The due time is a suggested slot, not a decision.",
+   "why": "At six the fridge is full and none of it is a meal yet. The question people type into Pinterest is what they can cook with what they have, and the screen is the app answering it for a real kitchen.",
+   "app": "Add the foods you already have (by hand, or import the receipt) and iEatz lists recipes that are ready to cook now, with the minutes on each.",
+   "photoClaim": "a real iEatz screen, the Ready now list after adding foods: Spicy Herb Cheese Balls, 15 mins; Banana Energy Bites, 15 mins; Avocado and Tomato Salsa, 10 mins; each with a photo and a Start cooking button",
+   "bufferId": "6b18ac5bee4647a4ea4345cb"
+  },
+  {
+   "id": "dc5-pin",
+   "status": "planned",
+   "channel": "pinterest",
+   "format": "static",
+   "dueAt": "2026-12-11T12:10:00-08:00",
+   "file": "assets/pinterest/dec7/dc5-pin-cart-bleed.png",
+   "renderBatchFile": "dc5-pin-cart-bleed",
+   "candidate": true,
+   "url": "https://ieatzhealthy.com/",
+   "pillar": "The receipt",
+   "topic": "Full cart, no dinner plan",
+   "cta": "receipt-scan",
+   "hook": "problem",
+   "board": "Grocery list ideas",
+   "boardServiceId": "1011339728762228750",
+   "title": "Grocery haul to meal plan: turn your receipt into dinners for the week",
+   "text": "no list, 13 items, $86.63, and the usual question waiting at home: what's for dinner.\n\nscan the receipt in iEatz when you unpack. it adds what you bought and shows what you can cook from it, with calories and protein estimated. anything missing goes to Instacart.\n\nfree on iOS and Android.",
+   "alt": "A full grocery cart seen from the handle: chips, cheese, frozen vegetables, chocolate milk, yogurt, potatoes, beef and eggs. Headline: $86.63 in the cart. No plan for dinner. Below: Scan the receipt in iEatz. It turns the haul into meals.",
+   "qa": {
+    "verdict": "pass",
+    "rounds": 1,
+    "read": "a full cart that cost $86.63 and still no plan for dinner; scan the receipt and iEatz turns the haul into meals",
+    "fixed": []
+   },
+   "note": "Dec 8: one of six candidates Travis asked for (3 Instagram, 3 Pinterest): he schedules the winners and sends notes on the rest. The due time is a suggested slot, not a decision.",
+   "why": "A full cart feels like dinner is handled and it is not: nobody decided what any of it was for. The total is the real receipt from this trip, and the fix is the one thing iEatz does that a list app does not, which is start from the receipt.",
+   "app": "Receipt import: scan the receipt and iEatz adds what you bought, then shows what you can cook from it with calories and protein estimated; missing items go to Instacart.",
+   "photoClaim": "the team's full Harris Teeter cart from the handle on Nov 1: chips, cheese, frozen vegetables, chocolate milk, yogurt, potatoes, beef and eggs; the receipt for that trip totals $86.63 for 13 items",
+   "bufferId": "6b18ac6003621d5071533db3"
+  },
+  {
+   "id": "dc6-pin",
+   "status": "scheduled",
+   "channel": "pinterest",
+   "format": "static",
+   "dueAt": "2026-12-09T12:30:30-08:00",
+   "file": "assets/pinterest/dec7/dc6-pin-goal-photo.png",
+   "renderBatchFile": "dc6-pin-goal-photo",
+   "candidate": true,
+   "url": "https://ieatzhealthy.com/",
+   "pillar": "Health/Diet",
+   "topic": "Pick a goal, the meals change",
+   "cta": "app-value",
+   "hook": "promise",
+   "board": "Cheap healthy dinners",
+   "boardServiceId": "1011339728762228747",
+   "title": "Meal plan for your goal: eat healthier, lose weight or gain muscle with the food you already have",
+   "text": "january is coming and so is the plan to eat better. start with the food you already bought.\n\ntell iEatz your goal (eat healthier, lose weight, gain muscle or maintain) and it adjusts the meals it suggests, with calories and protein estimated on each recipe.\n\nfree on iOS and Android.",
+   "alt": "The iEatz screen What's your main goal right now? We'll adjust meals automatically, with the options Eat healthier, Lose weight and Gain muscle. Below, on paper: Pick a goal. The meals change. Three tags: Eat healthier, Lose weight, Gain muscle.",
+   "qa": {
+    "verdict": "pass",
+    "rounds": 3,
+    "read": "the app asks your main goal and adjusts the meals; pick a goal, the meals change",
+    "fixed": [
+     "the screenshot was cropped so its title ran off the top and only two goals showed while three were tagged: reframed so the title and all three tagged goals are in the photo"
+    ]
+   },
+   "note": "Dec 8: one of six candidates Travis asked for (3 Instagram, 3 Pinterest): he schedules the winners and sends notes on the rest. The due time is a suggested slot, not a decision.",
+   "why": "In December people start pinning January: eat better, lose weight, build muscle. Every plan they find starts with a new shopping list. This one starts with a goal and the food already in the kitchen.",
+   "app": "Pick a goal (eat healthier, lose weight, gain muscle or maintain) and iEatz adjusts the meals it suggests, with calories and protein estimated on each recipe.",
+   "photoClaim": "a real iEatz screen: What is your main goal right now? We will adjust meals automatically; four options: Eat healthier, Lose weight, Gain muscle, Maintain",
+   "bufferId": "6b18ac63afaac1d090c3054a",
+   "slackAlert": "Dr0CRVGJHX9N"
+  }
+ ]
 }

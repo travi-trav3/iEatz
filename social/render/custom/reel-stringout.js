@@ -7,10 +7,12 @@
 // Spec: { "out": "assets/video/raw/dec/<name>.mp4", "bg": "0E4A2A"?, "segments": [ ... ] }
 // A segment is one of:
 //   { "clip": "<file>", "in": s, "out": s, "speed": 1? }            phone footage, filled to 1080x1920, own sound kept
-//   { "app":  "<file>", "in": s, "out": s, "speed": 1?, "y": 300?,  an app screen recording shown as a card on the
-//     "blur": [[x, y, w, h], ...]? }                               brand green, top at 690 px so the type sits above it.
+//   { "app":  "<file>", "in": s, "out": s, "speed": 1?, "y": 300?,  an app screen recording shown as a card on the brand
+//     "blur": [[x, y, w, h], ...]?, "hold": s? }                 green, top at 690 px so the type sits above it.
 //                                                                   y = first source row shown (crops the status bar);
-//                                                                   blur = boxes in source pixels (card numbers, addresses)
+//                                                                   blur = boxes in source pixels (card numbers, addresses);
+//                                                                   hold = freeze the last frame for s more seconds (a
+//                                                                   very short in/out plus hold shows one still screen)
 //   { "still": "<image>", "dur": s }                                a photo, slow push-in
 // Paths are relative to the repo root; raw footage lives in assets/video/raw (not in git).
 // The app card only crops and scales the recording. Nothing on the app screen is drawn or changed,
@@ -37,9 +39,9 @@ spec.segments.forEach((s, i) => {
       '-filter_complex', `[0:v]setpts=PTS/${sp},scale=${W}:${H}:force_original_aspect_ratio=increase,crop=${W}:${H},setsar=1,fps=30[v];[0:a]${at.join(',')},aresample=48000[a0];[a0][1:a]amix=inputs=2:duration=longest:normalize=0[a]`,
       '-map', '[v]', '-map', '[a]', '-t', String(dur), ...ENC, out]);
   } else if (s.app) {
-    const dur = (s.out - s.in) / sp, y = s.y == null ? 300 : s.y;
+    const hold = s.hold || 0, dur = (s.out - s.in) / sp + hold, y = s.y == null ? 300 : s.y;
     const blur = (s.blur || []).map(([bx, by, bw, bh], k) => `[b${k}in]split[b${k}a][b${k}b];[b${k}b]crop=${bw}:${bh}:${bx}:${by},boxblur=18:3[b${k}c];[b${k}a][b${k}c]overlay=${bx}:${by}[b${k}out]`);
-    let chain = `[0:v]setpts=PTS/${sp},fps=30[b0in]`;
+    let chain = `[0:v]setpts=PTS/${sp},fps=30${hold ? `,tpad=stop_mode=clone:stop_duration=${hold}` : ''},pad=1206:3200:0:0:white[b0in]`;
     if (blur.length) { chain += ';' + blur.map((b, k) => b.replace(`[b${k}out]`, k === blur.length - 1 ? '[src]' : `[b${k + 1}in]`)).join(';'); } else chain = chain.replace('[b0in]', '[src]');
     ff(['-ss', String(s.in), '-t', String(s.out - s.in), '-i', path.join(REPO, s.app), '-loop', '1', '-i', mask, '-f', 'lavfi', '-t', String(dur), '-i', 'anullsrc=r=48000:cl=stereo',
       '-filter_complex', `${chain};[src]crop=1206:2031:0:${y},scale=${CW}:${CH}:flags=lanczos,format=rgba[card];[1:v]format=gray[m];[card][m]alphamerge[rc];color=c=0x${BG}:s=${W}x${H}:r=30[bg];[bg][rc]overlay=${CX}:${CY}:shortest=1,setsar=1[v]`,
@@ -57,5 +59,5 @@ const dest = path.join(REPO, spec.out);
 fs.mkdirSync(path.dirname(dest), { recursive: true });
 ff(['-f', 'concat', '-safe', '0', '-i', list, '-c', 'copy', '-movflags', '+faststart', dest]);
 let t = 0;
-spec.segments.forEach((s, i) => { const d = s.still ? s.dur : (s.out - s.in) / (s.speed || 1); console.log(`${t.toFixed(2).padStart(6)} to ${(t + d).toFixed(2).padStart(6)}  ${s.clip || s.app || s.still}`); t += d; });
+spec.segments.forEach((s, i) => { const d = s.still ? s.dur : (s.out - s.in) / (s.speed || 1) + (s.hold || 0); console.log(`${t.toFixed(2).padStart(6)} to ${(t + d).toFixed(2).padStart(6)}  ${s.clip || s.app || s.still}`); t += d; });
 console.log(`wrote ${spec.out} (${t.toFixed(2)} s)`);

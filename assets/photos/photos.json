@@ -10,14 +10,14 @@
   "own",
   "pantry"
  ],
- "count": 125,
+ "count": 126,
  "countByCategory": {
   "food": 47,
   "fridge": 9,
   "grocery": 6,
   "lifestyle": 20,
   "pantry": 4,
-  "app": 6,
+  "app": 7,
   "own": 11,
   "thanksgiving": 21
  },
@@ -34,7 +34,7 @@
   "process": 23,
   "people": 16,
   "kitchen": 19,
-  "product": 6,
+  "product": 7,
   "receipt": 1
  },
  "styleNote": "style is what the frame documents, tagged by opening every photo (Sep 2026): kitchen = fridge/pantry/counter/stock as a place; process = hands or tools mid-task; people = a person is the subject; plated = finished food styled for camera (every styled overhead bowl or flat lay); product = a phone showing the real iEatz app; receipt = a grocery receipt in frame. app-*.jpg screenshots are not indexed here and count as product.",
@@ -1042,7 +1042,7 @@
    "category": "app",
    "url": "https://raw.githubusercontent.com/travi-trav3/iEatz/add-food-photography/assets/photos/app-ready-now.jpg",
    "style": "product",
-   "note": "Real iEatz screen: Cook with what is already in your fridge, Ready now: Creamy Spinach and Tomato Dip (10 mins), Spicy Herb Cheese Balls (15 mins), Banana Energy Bites (15 mins). A frame at 9.5 s of the Nov 2 2026 onboarding screen recording (ScreenRecording_11-02-2026 07-08-19) from the social inbox, cropped below the status bar and the onboarding tabs; content untouched. The first recipe has no image in the app itself.",
+   "note": "Real iEatz screen: Cook with what is already in your fridge, Ready now: Creamy Spinach and Tomato Dip (10 mins), Spicy Herb Cheese Balls (15 mins), Banana Energy Bites (15 mins). A frame at 9.5 s of the Nov 2 2026 onboarding screen recording (ScreenRecording_11-02-2026 07-08-19) from the social inbox, cropped below the status bar and the onboarding tabs; content untouched. The first recipe has no image in the app itself. Superseded by app-ready-now-r2.jpg: the first recipe here has no photo (Travis, Dec 9).",
    "source": "stock"
   },
   {
@@ -1061,6 +1061,14 @@
    "source": "own",
    "description": "the Nov 1 Harris Teeter cart seen from the handle: Jackson's sweet potato chips, Kraft Mexican cheese, Birds Eye frozen vegetables, a Promised Land chocolate milk, a too good yogurt four-pack, gold potatoes, a tray of cubed beef and a carton of eggs; a thumb on the handle at the left edge; a frame at 0.5 s of the team's clip IMG_2104, uploaded to the Drive inbox Nov 1",
    "note": "brands in frame: Harris Teeter cart handle, Jackson's, Kraft, Birds Eye, Promised Land, too good, Vital Farms"
+  },
+  {
+   "file": "app-ready-now-r2.jpg",
+   "category": "app",
+   "url": "https://raw.githubusercontent.com/travi-trav3/iEatz/add-food-photography/assets/photos/app-ready-now-r2.jpg",
+   "style": "product",
+   "note": "Real iEatz screen, the Ready now list scrolled: Spicy Herb Cheese Balls (15 mins), Banana Energy Bites (15 mins), Avocado and Tomato Salsa (10 mins), each with its photo. A frame at 11.4 s of the Nov 2 2026 onboarding recording, cropped to those three cards; content untouched. Use this one: app-ready-now.jpg shows a recipe the app has no photo for (F-029).",
+   "source": "stock"
   }
  ],
  "sources": {

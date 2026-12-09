@@ -211,3 +211,8 @@ One entry per note or idea, newest last. Format:
 - Privacy: the filmed receipt shows the store address, a manager's name and a card's last four digits. Both blocks are blurred in dc1r; the receipt itself is not in the repo.
 - New in the pipeline: `render/custom/reel-stringout.js`; `scrim: "strong"` on footage reels; `buffer-api.js create` (drafts by default).
 - Already drafted by the Dec 8 session and untouched: dw09 bin-beef pin (Dec 9) and st08 spinach send-this (Dec 10).
+
+## 2026-12-09 · Note on dc4: a recipe with no photo in the app screen
+- Travis, Buffer note on dc4-pin (Dec 9): "the top recipe in tthe app screen is missing a photo" → F-029. The grey box is the app's own: it has no image for Creamy Spinach and Tomato Dip. Reported to Travis as an app bug.
+- Fixed in the pin (dc4, new file `-r2`, phone framed on Spicy Herb Cheese Balls, Banana Energy Bites and Avocado and Tomato Salsa) and, without waiting for notes, in the three reel drafts that had the same flaw: dc1r and dc2r now hold that same three-recipe screen; dc3r stops on the Dinner filter, before the Snack card with no photo. All four Buffer drafts updated in place; first cuts stay hosted.
+- Travis scheduled dc6 (goal pin, Dec 9 12:30 PT) and st08 (Dec 9 13:12 PT) and moved dw09 to Dec 12. He asked for Slack go-live messages for today's two posts: scheduled in #social for 12:32 and 13:14 PT (ids Dr0CRVGJHX9N, Dr0CR32929Q9). They link to the board and the profile, since a post has no link until it publishes.
