@@ -216,3 +216,8 @@ One entry per note or idea, newest last. Format:
 - Travis, Buffer note on dc4-pin (Dec 9): "the top recipe in tthe app screen is missing a photo" → F-029. The grey box is the app's own: it has no image for Creamy Spinach and Tomato Dip. Reported to Travis as an app bug.
 - Fixed in the pin (dc4, new file `-r2`, phone framed on Spicy Herb Cheese Balls, Banana Energy Bites and Avocado and Tomato Salsa) and, without waiting for notes, in the three reel drafts that had the same flaw: dc1r and dc2r now hold that same three-recipe screen; dc3r stops on the Dinner filter, before the Snack card with no photo. All four Buffer drafts updated in place; first cuts stay hosted.
 - Travis scheduled dc6 (goal pin, Dec 9 12:30 PT) and st08 (Dec 9 13:12 PT) and moved dw09 to Dec 12. He asked for Slack go-live messages for today's two posts: scheduled in #social for 12:32 and 13:14 PT (ids Dr0CRVGJHX9N, Dr0CR32929Q9). They link to the board and the profile, since a post has no link until it publishes.
+
+## 2026-12-13 · Sunday routine
+- Notes since Dec 6 (`buffer-api.js dump`): one, the Dec 9 note on dc4, already applied (F-029).
+- Buffer: four drafts, all from the Dec 7 week and unscheduled: dc5 pin (Dec 11), dc1r bin reel (Dec 11 17:15), dc2r haul reel (Dec 12 17:15), dc3r reel (today 17:15). Two of the reels have passed their slots without music. Nothing in Buffer from Dec 14 on.
+- Drafted nothing new: three finished reels (the strongest material we have) are waiting on music and a go, so a new week of drafts would stack behind them. Asked Travis to re-slot or ship those first.
