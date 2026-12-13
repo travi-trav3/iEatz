@@ -221,3 +221,4 @@ One entry per note or idea, newest last. Format:
 - Notes since Dec 6 (`buffer-api.js dump`): one, the Dec 9 note on dc4, already applied (F-029).
 - Buffer: four drafts, all from the Dec 7 week and unscheduled: dc5 pin (Dec 11), dc1r bin reel (Dec 11 17:15), dc2r haul reel (Dec 12 17:15), dc3r reel (today 17:15). Two of the reels have passed their slots without music. Nothing in Buffer from Dec 14 on.
 - Drafted nothing new: three finished reels (the strongest material we have) are waiting on music and a go, so a new week of drafts would stack behind them. Asked Travis to re-slot or ship those first.
+- 13:45 PT: Travis (via another session): "move the two missed reels: dc1r to Tuesday, Dec 15 at 5:15 PM and dc2r to Thursday, Dec 17 at 5:15 PM." Done through `buffer-api.js edit` (mode customScheduled, saveToDraft true); both still drafts with the 🎵 block, no music yet. Ledger updated.
