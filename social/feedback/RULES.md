@@ -660,3 +660,21 @@ as a broken app: crop or cut so it is not in frame (cropping only, never paintin
 another screen. The gap is reported to Travis as an app bug, with the recipe's name.
 Enforced by: Creative QA (F-019) on every post that shows the app; the note on `app-ready-now.jpg`
 in `assets/photos/photos.json`.
+
+### F-030 · 2026-12-15 · Reels can carry their track from the start (amends F-012)
+
+**What changed.** F-012 split the music work (Claude picks, Travis adds) because Buffer's API had no
+music field on Nov 4. On Dec 15 it does: `searchInstagramAudio` and `trendingInstagramAudio` read
+Instagram's music library for our channel, and a reel's `metadata.instagram.audio` takes a track
+(`audioId`, `title`, `displayArtist`, `duration`, `type: music`). Three finished reels sat for a
+week waiting on music, so the two reels drafted on Dec 15 went in with a track attached.
+
+**The rule (Claude's proposal until Travis confirms it).**
+1. A new reel is drafted with a track attached through the API: `node social/feedback/buffer-api.js
+   audio <words>` to find it, then `audio` in the create payload. The ledger row keeps `sound.picks`
+   (F-012's gate still checks them) and records what was attached in `sound.attached`.
+2. No 🎵 block and no Needs Music tag on a draft that already has a track.
+3. Claude cannot hear the track: picks are by title, artist and what has fitted before, and are
+   never called trending unless they come from `audio --trending`. Travis hears it in Buffer's
+   editor and swaps it there if it is wrong. That is still his go.
+4. Drafts Travis already has in hand are not changed to add a track unless he asks.

@@ -222,3 +222,11 @@ One entry per note or idea, newest last. Format:
 - Buffer: four drafts, all from the Dec 7 week and unscheduled: dc5 pin (Dec 11), dc1r bin reel (Dec 11 17:15), dc2r haul reel (Dec 12 17:15), dc3r reel (today 17:15). Two of the reels have passed their slots without music. Nothing in Buffer from Dec 14 on.
 - Drafted nothing new: three finished reels (the strongest material we have) are waiting on music and a go, so a new week of drafts would stack behind them. Asked Travis to re-slot or ship those first.
 - 13:45 PT: Travis (via another session): "move the two missed reels: dc1r to Tuesday, Dec 15 at 5:15 PM and dc2r to Thursday, Dec 17 at 5:15 PM." Done through `buffer-api.js edit` (mode customScheduled, saveToDraft true); both still drafts with the 🎵 block, no music yet. Ledger updated.
+
+## 2026-12-15 · Footage-free Instagram posts for the week of Dec 14
+- Travis: "add a few IG posts to buffer for this week. just do static graphics - or make them reels, but have that kind of layout - generate a animated video that doesnt rely on raw video footage - try somehting new here bc we are bottle neceked by new dinner footage. maybe a carousel of static images that tell a story too."
+- Two new motion formats in `render-motion.js` (no footage, frame-by-frame from the same shells and brand CSS): `thread` now animates (a chat that types itself out, with a typing indicator), and a new `week` shell (one food day by day, a freshness bar, then a real app screen).
+- Drafted in Buffer: de1r "You have had this exact conversation." (thread reel, Wed Dec 16 17:15); de3 "Every grocery run has five stages." (six-slide carousel, all our own photos from the Nov 1 trip, Fri Dec 18 11:00); de2r "The life of a bunch of bananas" (week reel, Sat Dec 19 17:15). Slots are suggestions.
+- Found: Buffer's API now reads Instagram's music library and sets a reel's track. Both new reels were drafted with a track attached (Sunset Circuit; Like A Star, instrumental), no 🎵 block, no Needs Music tag → F-030, proposed. The three older reel drafts (dc1r, dc2r, dc3r) were left as they are.
+- Buffer takes an Instagram carousel as type `post` with several images; `carousel` is refused.
+- Still true: these formats have no reach history. Rendered reels before them reached 13 to 46 against 127 to 1,155 for footage.
