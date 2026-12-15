@@ -1,0 +1,183 @@
+{
+ "name": "dec-14-20",
+ "createdAt": "2026-12-15",
+ "note": "Week of Dec 14: footage-free Instagram posts Travis asked for on Dec 15 (animated graphic reels and a story carousel), because new dinner footage is the bottleneck.",
+ "posts": [
+  {
+   "file": "de1r-ig-thread-dinner",
+   "w": 1080,
+   "h": 1920,
+   "template": "thread",
+   "footer": "badge-bl",
+   "bg": "mint",
+   "grade": false,
+   "head": "You have had this <br>exact conversation.",
+   "msgs": [
+    {
+     "time": "Tue 6:14 PM"
+    },
+    {
+     "who": "them",
+     "text": "what do you want for dinner"
+    },
+    {
+     "who": "me",
+     "text": "idk what do you want"
+    },
+    {
+     "who": "them",
+     "text": "we do this every night"
+    },
+    {
+     "who": "me",
+     "text": "asking iEatz"
+    },
+    {
+     "who": "me",
+     "photo": "app-recipe-card-skillet.jpg"
+    },
+    {
+     "who": "them",
+     "text": "35 minutes?? getting the pan"
+    }
+   ],
+   "foot": "Add what's in your kitchen. iEatz answers the question.",
+   "motion": {
+    "duration": 12.5,
+    "fps": 30,
+    "start": 1,
+    "maxMb": 8
+   },
+   "photoClaim": "a real iEatz recipe card from the Recipes screen, Dinner filter: Spicy Chicken and Potato Skillet, 35 mins, 500 calories, with the app's 100% badge",
+   "hookType": "problem",
+   "why": "Every couple and every household has the 'what do you want / idk, what do you want' exchange, nightly. A chat that types itself out is the native way to tell it, needs no footage, and the answer arrives the way it would in life: someone sends a screenshot.",
+   "app": "Add what is in your kitchen and iEatz shows recipes you can make, each with minutes and calories."
+  },
+  {
+   "file": "de2r-ig-banana-week",
+   "w": 1080,
+   "h": 1920,
+   "template": "week",
+   "footer": "none",
+   "grade": false,
+   "eyebrow": "The life of a bunch of bananas",
+   "days": [
+    {
+     "day": "Sunday",
+     "line": "Bought with a plan.",
+     "fresh": 100,
+     "photo": "own/2026-11-01-team-bananas-shelf-frame.jpg",
+     "objPos": "50% 72%"
+    },
+    {
+     "day": "Monday",
+     "line": "One eaten. Strong start.",
+     "fresh": 86
+    },
+    {
+     "day": "Tuesday",
+     "line": "Tomorrow.",
+     "fresh": 68
+    },
+    {
+     "day": "Wednesday",
+     "line": "Takeout.",
+     "fresh": 48
+    },
+    {
+     "day": "Thursday",
+     "line": "Banana bread, soon.",
+     "fresh": 24
+    },
+    {
+     "day": "Friday",
+     "line": "Bin.",
+     "fresh": 0,
+     "photo": "own/2026-11-09-team-bananas-bin-frame.jpg",
+     "objPos": "50% 78%"
+    }
+   ],
+   "barFrom": "fresh",
+   "barTo": "bin",
+   "end": {
+    "head": "Give them a plan <br><span class=\"accent\">on Sunday.</span>",
+    "cap": "Add what you buy to iEatz. It shows what's ready to cook while it's still yellow.",
+    "photo": "app-ready-now-r2.jpg",
+    "foot": "Free on iOS and Android."
+   },
+   "motion": {
+    "duration": 13.5,
+    "fps": 30,
+    "day": 1.45,
+    "maxMb": 8
+   },
+   "photoClaim": "the team's own frames: a hand taking a bunch of yellow Chiquita bananas off the shelf (Nov 1), and a hand dropping a bunch of brown-spotted bananas into a kitchen bin (uploaded Nov 9); the end panel is the real iEatz Ready now list: Spicy Herb Cheese Balls, Banana Energy Bites, Avocado and Tomato Salsa",
+   "hookType": "problem",
+   "why": "Everyone has watched a bunch of bananas go from a plan on Sunday to the bin on Friday. Counting the week down day by day makes the waste funny before it stings; both photos are our own, and the end is the real app list from a kitchen with bananas in it.",
+   "app": "Add what you buy and iEatz lists recipes that are ready to cook now, with the minutes on each (the list shown includes Banana Energy Bites, 15 mins)."
+  },
+  {
+   "file": "de3-ig-five-stages",
+   "w": 1080,
+   "h": 1350,
+   "grade": false,
+   "slides": [
+    {
+     "template": "bleed",
+     "footer": "badge-br",
+     "photo": "own/2026-11-01-team-img2089.jpg",
+     "objPos": "50% 50%",
+     "eyebrow": "Swipe",
+     "head": "Every grocery run <br>has <span class=\"accent\">five stages.</span>",
+     "photoClaim": "the produce aisle of a grocery store (Harris Teeter) at night with the front of an empty cart at the bottom edge, at the start of the Nov 1 grocery run"
+    },
+    {
+     "template": "bleed",
+     "photo": "own/2026-11-01-team-cart-frame.jpg",
+     "objPos": "50% 35%",
+     "eyebrow": "Stage 1: denial",
+     "head": "“I don’t need <br>a list.”",
+     "photoClaim": "the full Harris Teeter cart from the handle on Nov 1: chips, cheese, frozen vegetables, chocolate milk, yogurt, potatoes, beef"
+    },
+    {
+     "template": "bleed",
+     "photo": "own/2026-11-01-team-img2111.jpg",
+     "objPos": "50% 100%",
+     "eyebrow": "Stage 2: anger",
+     "head": "$86.63 and there is <br><span class=\"accent\">nothing to eat.</span>",
+     "photoClaim": "the Nov 1 grocery haul on the stove top from the side: chips, frozen vegetables, cheese, bananas and a carton of eggs, the oven clock at 9:30, the receipt at the right edge; the receipt for that trip totals $86.63"
+    },
+    {
+     "template": "bleed",
+     "photo": "own/2026-11-01-team-plate-frame.jpg",
+     "objPos": "50% 62%",
+     "eyebrow": "Stage 3: bargaining",
+     "head": "“Eggs are <br>a dinner.”",
+     "sub": "With a banana. And a yogurt. On a paper plate.",
+     "photoClaim": "a paper plate on the stove top with scrambled eggs, a banana and a strawberry yogurt cup, from the team clip of Nov 1"
+    },
+    {
+     "template": "bleed",
+     "photo": "own/2026-11-09-team-beef-bin-frame.jpg",
+     "objPos": "50% 72%",
+     "eyebrow": "Stage 4: depression",
+     "head": "The $12.59 beef, <br><span class=\"accent\">one week later.</span>",
+     "photoClaim": "a hand holding a sealed tray of diced beef with a $12.59 label over an open kitchen bin with bananas and a paper plate inside, a frame of the team clip uploaded Nov 9"
+    },
+    {
+     "template": "device",
+     "footer": "badge-bl",
+     "photo": "app-ready-now-r2.jpg",
+     "phoneW": 620,
+     "eyebrow": "Stage 5: acceptance",
+     "head": "Fine. <span class=\"accent\">Ask iEatz.</span>",
+     "cap": "Add what you bought. It shows what you can cook right now, before stage four.",
+     "photoClaim": "a real iEatz screen, the Ready now list: Spicy Herb Cheese Balls, Banana Energy Bites, Avocado and Tomato Salsa, each with a photo and a Start cooking button"
+    }
+   ],
+   "hookType": "surprise",
+   "why": "One real grocery run told as the five stages of grief: no list, $86.63, a paper plate dinner, the beef in the bin, and the fix. Every photo is from the same trip, so the story is true, and the swipe pays off on a real app screen.",
+   "app": "Add what you bought and iEatz shows what you can cook right now, with the minutes on each."
+  }
+ ]
+}

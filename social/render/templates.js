@@ -206,6 +206,50 @@ const notLower = (s) => {
 // approved posts (72 to 84 chars) all sit in tier 1, as in the design export.
 const hookSize = (n) => n <= 90 ? 124 : n <= 105 ? 110 : 98;
 
+// thread: a chat that types itself out. The headline holds from frame 0 (the hook), each bubble
+// pops in top to bottom on its beat, a typing indicator sits where the next "them" bubble will
+// land, and the foot line fades in after the last bubble. motion: { start?: s, gaps?: [s per
+// child of .th-msgs], hold?: s }. The static render of the same post is the final frame.
+const threadMotion = (p) => motionScript(p, timeline(p, {}), `
+const M=${JSON.stringify({ start: (p.motion && p.motion.start) ?? 0.9, gaps: (p.motion && p.motion.gaps) || [] })};
+let els, at, dots, line, box;
+function setup(){box=document.querySelector('.th-msgs');els=[...box.children];line=document.querySelector('.th-line');
+let t=M.start;at=els.map((el,i)=>{const meta=el.classList.contains('th-time')||el.classList.contains('th-dlv');
+const gap=M.gaps[i]!=null?M.gaps[i]:(meta?0:(el.classList.contains('them')?1.3:1.0));t+=gap;return t;});
+dots=document.createElement('div');dots.className='th-b them th-typing';dots.innerHTML='<i></i><i></i><i></i>';
+box.style.position='relative';dots.style.position='absolute';box.appendChild(dots);ready=true;}
+window.setT=(t)=>{if(!ready)setup();let ty=-1;
+els.forEach((el,i)=>{const a=clamp((t-at[i])/0.3);el.style.opacity=clamp(a*2.5);
+el.style.transformOrigin=el.classList.contains('me')?'100% 100%':'0 100%';
+el.style.transform='translateY('+((1-ease(a))*24)+'px) scale('+(0.84+0.16*back(a))+')';
+if(el.classList.contains('them')&&!el.classList.contains('th-typing')&&t<at[i]&&t>=at[i]-0.8&&(i===0||t>=at[i-1]+0.25))ty=i;});
+if(ty>=0){const el=els[ty];dots.style.display='flex';dots.style.left=el.offsetLeft+'px';dots.style.top=el.offsetTop+'px';
+[...dots.children].forEach((d,k)=>{const w=Math.max(0,Math.sin((t*2.4-k*0.18)*Math.PI*2));d.style.transform='translateY('+(-9*w)+'px)';d.style.opacity=0.4+0.6*w;});}
+else dots.style.display='none';
+if(line){line.style.opacity=ease(clamp((t-(at[at.length-1]+0.8))/0.5));}};`);
+
+// week: one food, day by day. Each day gets a beat: the day name and one line swap in, the chip
+// row advances, the freshness bar drains to that day's "fresh" value, and the photo cuts when a
+// day names a new one. Then the whole card gives way to the end panel: a real app screen and the
+// line that says what iEatz does about it (F-025). motion: { day: seconds per day (1.5), endAt?: s }.
+const weekMotion = (p) => motionScript(p, timeline(p, {}), `
+const DAY=${(p.motion && p.motion.day) || 1.5},N=${p.days.length},FR=${JSON.stringify(p.days.map(d => d.fresh == null ? 100 : d.fresh))};
+let days, imgs, chips, bar, main, end, eh, ec, ph, ef;
+function setup(){days=[...document.querySelectorAll('.wk-day')];imgs=[...document.querySelectorAll('.wk-photo img')];
+chips=[...document.querySelectorAll('.wk-chip')];bar=document.querySelector('.wk-bar i');main=document.querySelector('.wk-main');
+end=document.querySelector('.wk-end');eh=document.querySelector('.wk-ehead');ec=document.querySelector('.wk-ecap');ph=document.querySelector('.wk-phone');ef=document.querySelector('.wk-free');ready=true;}
+const col=(f)=>f>55?'#1F8B4C':f>22?'#E4A93C':'#C9412B';
+window.setT=(t)=>{if(!ready)setup();const E=N*DAY;const i=Math.min(N-1,Math.floor(t/DAY));const u=t-i*DAY;
+days.forEach((d,k)=>{const on=k===i;const a=on?ease(clamp(u/0.22)):0;d.style.opacity=a;d.style.transform='translateY('+((1-a)*26)+'px)';});
+imgs.forEach((im)=>{const from=+im.dataset.from;const on=from<=i;const fresh=on&&from===i;im.style.opacity=on?1:0;
+im.style.transform='scale('+((fresh?1.08-0.04*ease(clamp(u/0.3)):1.04)+0.03*clamp(t/E))+')';});
+chips.forEach((c,k)=>{c.classList.toggle('on',k===i);c.classList.toggle('done',k<i);});
+const prev=i>0?FR[i-1]:100;const f=prev+(FR[i]-prev)*ease(clamp(u/0.6));bar.style.width=f+'%';bar.style.background=col(f);
+const x=ease(clamp((t-E)/0.35));main.style.opacity=1-x;main.style.transform='scale('+(1-0.04*x)+')';end.style.opacity=x;
+const s=(d)=>ease(clamp((t-E-d)/0.45));
+eh.style.opacity=s(0.1);eh.style.transform='translateY('+((1-s(0.1))*28)+'px)';
+ec.style.opacity=s(0.45);ph.style.opacity=s(0.7);ph.style.transform='translateY('+((1-s(0.7))*70)+'px)';if(ef)ef.style.opacity=s(1.3);};`);
+
 const TEMPLATES = {
   // ---------- paper surfaces ----------
   photo: { surface: 'paper', render: (p, PHOTOS) => `<div class="pin t-photo">
@@ -429,10 +473,34 @@ const TEMPLATES = {
     ${f === 'badge-tl' || f === 'badge-tr' ? footer(p, { top: 'photo', bottom: 'dark' }) : ''}
   </div>`; } },
 
+  // week: the life of one food across a week, as a motion graphic (no footage needed): a day name,
+  // one line, a photo, a chip per day and a freshness bar, then an end panel on a real app screen.
+  // days: [{ day, line, fresh: 0-100, photo?, objPos? }] (a photo holds until a later day names a new
+  // one); end: { head, cap, photo, foot? }. Motion only: the static render is the end panel.
+  week: { surface: 'paper', defaultFooter: 'none', motion: weekMotion, render: (p, PHOTOS) => {
+    need(p, 'days', 'end');
+    if (p.days.length < 4 || p.days.length > 7) throw new Error(`${p.file}: week needs 4 to 7 days, got ${p.days.length}`);
+    if (!p.days[0].photo) throw new Error(`${p.file}: the first day needs a photo`);
+    return `<div class="pin sh-week">
+    <div class="wk-main">
+      ${p.eyebrow ? `<p class="wk-eyebrow">${p.eyebrow}</p>` : ''}
+      <div class="wk-days">${p.days.map(d => `<div class="wk-day"><h1 class="wk-name">${d.day}</h1><p class="wk-line">${d.line}</p></div>`).join('')}</div>
+      <div class="wk-photo">${p.days.map((d, i) => d.photo ? `<img data-from="${i}" src="${PHOTOS}/${d.photo}" alt="" style="object-position:${d.objPos || 'center'}">` : '').join('')}</div>
+      <div class="wk-track">${p.days.map(d => `<span class="wk-chip">${d.day.slice(0, 3)}</span>`).join('')}</div>
+      <div class="wk-bar"><i></i></div>
+      <div class="wk-barlab"><span>${p.barFrom || 'fresh'}</span><span>${p.barTo || 'gone'}</span></div>
+    </div>
+    <div class="wk-end">
+      <h1 class="wk-ehead">${p.end.head}</h1><p class="wk-ecap">${p.end.cap}</p>
+      <div class="wk-phone"><div class="screen"><img src="${PHOTOS}/${p.end.photo}" alt=""></div></div>
+      ${p.end.foot ? `<p class="wk-free">${p.end.foot}</p>` : ''}
+    </div>
+  </div>`; } },
+
   // thread: the 5:45 "what do you want for dinner" text exchange. A messaging UI, not iEatz UI.
   // bg: "mint" (panel) or {photo, objPos} (bubbles float over a full-bleed photo, "Delivered"
   // under the last me bubble, one white line at the bottom).
-  thread: { defaultFooter: 'badge-br', surface: (p) => (p.bg && typeof p.bg === 'object' ? 'photo-bleed' : 'mint'), render: (p, PHOTOS) => {
+  thread: { defaultFooter: 'badge-br', motion: threadMotion, surface: (p) => (p.bg && typeof p.bg === 'object' ? 'photo-bleed' : 'mint'), render: (p, PHOTOS) => {
     const onPhoto = p.bg && typeof p.bg === 'object';
     const bubbles = (p.msgs || []).filter(m => m.who);
     if (!bubbles.length) throw new Error(`${p.file}: thread needs at least one message`);

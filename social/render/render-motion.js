@@ -6,7 +6,8 @@
 // through Buffer, because Instagram's API cannot attach library music and posts file audio as
 // "original audio".
 // Outputs out/<name>/<file>.mp4 and <file>-cover.png (the final frame, for the ledger/manifest).
-// Motion-capable shells: receipt, poster, bleed. Posts without "motion" are skipped.
+// Motion-capable shells: receipt, poster, bleed, thread (a chat that types itself out), week (one
+// food day by day, then a real app screen). Posts without "motion" are skipped.
 const fs = require('fs');
 const path = require('path');
 const { spawn, spawnSync, execFileSync } = require('child_process');
@@ -167,7 +168,8 @@ const volume = (ff, mp4) => {
     problems.push(...await page.evaluate(() => (window.__orphans ? window.__orphans() : [])));
     await page.close();
     const mb = fs.statSync(mp4).size / 1048576;
-    if (mb >= MAX_MB) problems.push(`size ${mb.toFixed(2)}MB >= ${MAX_MB}MB`);
+    const maxMb = p.motion.maxMb || MAX_MB;   // motion.maxMb raises the ceiling for a longer reel
+    if (mb >= maxMb) problems.push(`size ${mb.toFixed(2)}MB >= ${maxMb}MB`);
     let probe = '';
     try { probe = execFileSync(ff, ['-hide_banner', '-i', mp4], { stdio: ['ignore', 'pipe', 'pipe'] }).toString(); } catch (e) { probe = String(e.stderr || ''); }
     const v = (probe.match(/Video: ([^\n]+)/) || [])[1] || '?';

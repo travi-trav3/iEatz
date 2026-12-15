@@ -12,6 +12,7 @@
 //                                                        never send mode or dueAt unless rescheduling)
 //   node buffer-api.js create <file.json>                createPost: { channelId, text, assets, metadata?, dueAt?, tagIds? };
 //                                                        saved as a draft at dueAt unless the file sets saveToDraft false
+//   node buffer-api.js audio <search words> | --trending   Instagram's music library for our channel, as JSON lines
 //   node buffer-api.js reply <postId> <text>             add a note to a post's thread
 //   node buffer-api.js dump <sinceISO> <outDir>          window-1.json, queue-1.json and ideas.json in the
 //                                                        shape feedback.js reads (`fb new --json <outDir>/*.json`)
@@ -70,6 +71,16 @@ if (cmd === 'notes') {
   const r = gql(CREATE, { input }).createPost;
   console.log(JSON.stringify(r));
   if (r.__typename !== 'PostActionSuccess') process.exit(2);
+} else if (cmd === 'audio') {
+  // Instagram's music library as Buffer sees it for our channel: search by text, or --trending.
+  // A result's id, title, displayArtist, duration and type go into metadata.instagram.audio on a reel.
+  const IG = '6a14b495c687a22dd4267bfc', F = '{ __typename ... on SearchInstagramAudioSuccess { audio { id title displayArtist duration type previewUrl } } ... on ChannelRefreshRequired { message } }';
+  const trending = args[0] === '--trending';
+  const r = trending
+    ? gql(`query T($i: TrendingInstagramAudioInput!) { trendingInstagramAudio(input: $i) ${F} }`, { i: { audioType: 'music', channelId: IG } }).trendingInstagramAudio
+    : gql(`query S($i: SearchInstagramAudioInput!) { searchInstagramAudio(input: $i) ${F} }`, { i: { audioType: 'music', channelId: IG, query: args.join(' ') } }).searchInstagramAudio;
+  if (!r.audio) { console.log(JSON.stringify(r)); process.exit(2); }
+  for (const a of r.audio) console.log(JSON.stringify(a));
 } else if (cmd === 'reply') {
   console.log(JSON.stringify(gql(NOTE, { input: { subject: { postId: args[0] }, text: args.slice(1).join(' ') } })));
 } else if (cmd === 'dump') {
@@ -97,4 +108,4 @@ if (cmd === 'notes') {
   console.log(`${win.length} posts in the window, ${withNotes} with notes; dumps in ${outDir}`);
 } else if (cmd === 'raw') {
   const b = JSON.parse(fs.readFileSync(args[0], 'utf8')); console.log(JSON.stringify(gql(b.query, b.variables)));
-} else { console.error('usage: node buffer-api.js notes|edit|create|reply|dump|raw ...'); process.exit(1); }
+} else { console.error('usage: node buffer-api.js notes|edit|create|audio|reply|dump|raw ...'); process.exit(1); }

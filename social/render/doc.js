@@ -66,6 +66,8 @@ function photosOf(p) {
   if (p.bottom) add(p.bottom.photo);
   if (p.bg && typeof p.bg === 'object') add(p.bg.photo);
   (p.msgs || []).forEach(m => add(m.photo));
+  (p.days || []).forEach(d => add(d.photo));
+  if (p.end) add(p.end.photo);
   return out;
 }
 

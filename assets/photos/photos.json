@@ -10,15 +10,15 @@
   "own",
   "pantry"
  ],
- "count": 126,
+ "count": 131,
  "countByCategory": {
   "food": 47,
   "fridge": 9,
   "grocery": 6,
   "lifestyle": 20,
   "pantry": 4,
-  "app": 7,
-  "own": 11,
+  "app": 8,
+  "own": 15,
   "thanksgiving": 21
  },
  "styles": [
@@ -33,8 +33,8 @@
   "plated": 41,
   "process": 23,
   "people": 16,
-  "kitchen": 19,
-  "product": 7,
+  "kitchen": 23,
+  "product": 8,
   "receipt": 1
  },
  "styleNote": "style is what the frame documents, tagged by opening every photo (Sep 2026): kitchen = fridge/pantry/counter/stock as a place; process = hands or tools mid-task; people = a person is the subject; plated = finished food styled for camera (every styled overhead bowl or flat lay); product = a phone showing the real iEatz app; receipt = a grocery receipt in frame. app-*.jpg screenshots are not indexed here and count as product.",
@@ -1068,6 +1068,50 @@
    "url": "https://raw.githubusercontent.com/travi-trav3/iEatz/add-food-photography/assets/photos/app-ready-now-r2.jpg",
    "style": "product",
    "note": "Real iEatz screen, the Ready now list scrolled: Spicy Herb Cheese Balls (15 mins), Banana Energy Bites (15 mins), Avocado and Tomato Salsa (10 mins), each with its photo. A frame at 11.4 s of the Nov 2 2026 onboarding recording, cropped to those three cards; content untouched. Use this one: app-ready-now.jpg shows a recipe the app has no photo for (F-029).",
+   "source": "stock"
+  },
+  {
+   "file": "own/2026-11-01-team-bananas-shelf-frame.jpg",
+   "category": "own",
+   "url": "https://raw.githubusercontent.com/travi-trav3/iEatz/add-food-photography/assets/photos/own/2026-11-01-team-bananas-shelf-frame.jpg",
+   "style": "kitchen",
+   "source": "own",
+   "description": "a hand taking a bunch of yellow Chiquita bananas from a full banana display at Harris Teeter; a frame at 3.0 s of the team's clip IMG_2091, Nov 1",
+   "note": "brands in frame: Chiquita stickers"
+  },
+  {
+   "file": "own/2026-11-09-team-bananas-bin-frame.jpg",
+   "category": "own",
+   "url": "https://raw.githubusercontent.com/travi-trav3/iEatz/add-food-photography/assets/photos/own/2026-11-09-team-bananas-bin-frame.jpg",
+   "style": "kitchen",
+   "source": "own",
+   "description": "a hand holding a bunch of brown-spotted bananas over an open kitchen bin with a paper plate inside; a frame at 0.8 s of the team's clip IMG_2144, uploaded Nov 9",
+   "note": "no brands in frame"
+  },
+  {
+   "file": "own/2026-11-01-team-plate-frame.jpg",
+   "category": "own",
+   "url": "https://raw.githubusercontent.com/travi-trav3/iEatz/add-food-photography/assets/photos/own/2026-11-01-team-plate-frame.jpg",
+   "style": "kitchen",
+   "source": "own",
+   "description": "a paper plate on a black glass stove top with scrambled eggs, a banana and a strawberry yogurt cup, oven controls above; a frame at 3.4 s of the team's clip IMG_2124, Nov 1",
+   "note": "brands in frame: Chiquita sticker, yogurt lid"
+  },
+  {
+   "file": "own/2026-11-09-team-beef-bin-frame.jpg",
+   "category": "own",
+   "url": "https://raw.githubusercontent.com/travi-trav3/iEatz/add-food-photography/assets/photos/own/2026-11-09-team-beef-bin-frame.jpg",
+   "style": "kitchen",
+   "source": "own",
+   "description": "a hand holding a sealed tray of diced Angus beef (Harris Teeter label, $12.59) over an open kitchen bin with bananas and a paper plate inside; a frame at 0.7 s of the team's clip IMG_2145, uploaded Nov 9. Full frame; own/2026-11-09-team-bin-beef.jpg is a tight crop of the same moment",
+   "note": "brands in frame: Harris Teeter label"
+  },
+  {
+   "file": "app-recipe-card-skillet.jpg",
+   "category": "app",
+   "url": "https://raw.githubusercontent.com/travi-trav3/iEatz/add-food-photography/assets/photos/app-recipe-card-skillet.jpg",
+   "style": "product",
+   "note": "Real iEatz recipe card from the Recipes screen, Dinner filter: Spicy Chicken and Potato Skillet, 35 mins, 500 calories, with the app's 100% badge. A frame at 8.6 s of the Nov 2 2026 recording (ScreenRecording_11-02-2026 07-10-47), cropped to the one card; content untouched. What the 100% badge measures is not confirmed: do not caption it.",
    "source": "stock"
   }
  ],
