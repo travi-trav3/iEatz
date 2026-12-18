@@ -10,7 +10,7 @@
   "own",
   "pantry"
  ],
- "count": 131,
+ "count": 132,
  "countByCategory": {
   "food": 47,
   "fridge": 9,
@@ -18,7 +18,7 @@
   "lifestyle": 20,
   "pantry": 4,
   "app": 8,
-  "own": 15,
+  "own": 16,
   "thanksgiving": 21
  },
  "styles": [
@@ -33,7 +33,7 @@
   "plated": 41,
   "process": 23,
   "people": 16,
-  "kitchen": 23,
+  "kitchen": 24,
   "product": 8,
   "receipt": 1
  },
@@ -1113,6 +1113,15 @@
    "style": "product",
    "note": "Real iEatz recipe card from the Recipes screen, Dinner filter: Spicy Chicken and Potato Skillet, 35 mins, 500 calories, with the app's 100% badge. A frame at 8.6 s of the Nov 2 2026 recording (ScreenRecording_11-02-2026 07-10-47), cropped to the one card; content untouched. What the 100% badge measures is not confirmed: do not caption it.",
    "source": "stock"
+  },
+  {
+   "file": "own/2026-11-09-team-bananas-plate-frame.jpg",
+   "category": "own",
+   "url": "https://raw.githubusercontent.com/travi-trav3/iEatz/add-food-photography/assets/photos/own/2026-11-09-team-bananas-plate-frame.jpg",
+   "style": "kitchen",
+   "source": "own",
+   "description": "a hand holding a bunch of brown-spotted bananas just above a paper plate inside an open kitchen bin, light wood floor above; a frame at 1.4 s of the team's clip IMG_2144, uploaded Nov 9",
+   "note": "no brands in frame"
   }
  ],
  "sources": {

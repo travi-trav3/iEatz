@@ -178,6 +178,121 @@
    "hookType": "surprise",
    "why": "One real grocery run told as the five stages of grief: no list, $86.63, a paper plate dinner, the beef in the bin, and the fix. Every photo is from the same trip, so the story is true, and the swipe pays off on a real app screen.",
    "app": "Add what you bought and iEatz shows what you can cook right now, with the minutes on each."
+  },
+  {
+   "file": "df1-pin-bananas-sharpie",
+   "w": 1000,
+   "h": 1500,
+   "template": "sharpie",
+   "footer": "badge-br",
+   "photo": "own/2026-11-09-team-bananas-plate-frame.jpg",
+   "objPos": "50% 85%",
+   "grade": false,
+   "shade": true,
+   "ink": "#0A0F0C",
+   "head": "Banana bread never came.",
+   "marks": [
+    {
+     "x": 400,
+     "y": 900,
+     "rx": 240,
+     "ry": 270,
+     "label": "bought with a plan",
+     "labelSide": "below"
+    }
+   ],
+   "photoClaim": "a hand holding a bunch of brown-spotted bananas over a paper plate inside an open kitchen bin, a frame of the team clip uploaded Nov 9",
+   "hookType": "problem",
+   "why": "Everyone has binned bananas they meant to bake with. The pen says what the person would: bought with a plan, banana bread never came. People search what to do with ripe bananas every week of the year.",
+   "app": "Add what you buy and iEatz lists recipes that are ready to cook now, with the minutes on each (the list from a kitchen with bananas in it included Banana Energy Bites, 15 mins).",
+   "markClaim": "the ring surrounds the bunch of brown-spotted bananas in the hand"
+  },
+  {
+   "file": "df2-pin-nachos-collage",
+   "w": 1000,
+   "h": 1500,
+   "template": "collage",
+   "footer": "badge-bl",
+   "headAt": "top",
+   "headSize": 80,
+   "grain": false,
+   "grade": false,
+   "head": "Dinner was already<br>in the kitchen.",
+   "sub": "Tell the iEatz app what you have. It writes the dinner.",
+   "cards": [
+    {
+     "photo": "own/2026-10-29-travis-img6201.jpg",
+     "x": 56,
+     "y": 470,
+     "w": 560,
+     "h": 640,
+     "rot": -3,
+     "tape": true,
+     "objPos": "50% 55%"
+    },
+    {
+     "photo": "own/2026-10-29-travis-img4952.jpg",
+     "x": 580,
+     "y": 600,
+     "w": 440,
+     "h": 500,
+     "rot": 3,
+     "tape": "right",
+     "objPos": "50% 70%"
+    }
+   ],
+   "notes": [
+    {
+     "text": "nachos count as dinner",
+     "x": 70,
+     "y": 1160
+    },
+    {
+     "text": "one can of coconut milk",
+     "x": 590,
+     "y": 1150
+    }
+   ],
+   "photoClaim": "sheet-pan nachos with black beans, jalapeno, cherry tomatoes and guacamole on a baking tray; a stove from above with a pan of red coconut curry, a tray of browned tofu and a bowl of grain",
+   "hookType": "promise",
+   "why": "Two real dinners from our own kitchen that did not need a shop: the food is the proof, and the handwritten notes say the thing people tell themselves (nachos count as dinner).",
+   "app": "Tell iEatz what is in your kitchen and it writes the dinner, with calories and protein estimated; anything missing goes to Instacart."
+  },
+  {
+   "file": "df3-pin-plate-sharpie",
+   "w": 1000,
+   "h": 1500,
+   "template": "sharpie",
+   "footer": "badge-br",
+   "photo": "own/2026-11-01-team-plate-frame.jpg",
+   "objPos": "50% 62%",
+   "grade": false,
+   "shade": true,
+   "ink": "#0A0F0C",
+   "head": "$86 of food. <br>Ate this.",
+   "marks": [
+    {
+     "x": 640,
+     "y": 985,
+     "rx": 275,
+     "ry": 235,
+     "label": "the main course",
+     "labelSide": "above"
+    },
+    {
+     "x": 255,
+     "y": 790,
+     "rx": 150,
+     "ry": 180,
+     "label": "dessert",
+     "labelSide": "above"
+    }
+   ],
+   "photoClaim": "a paper plate on a stove top with scrambled eggs, a banana and a strawberry yogurt cup, a frame of the team clip of Nov 1; the receipt for that trip totals $86.63",
+   "hookType": "problem",
+   "why": "The only pin of ours that has travelled was the Nov 27 grocery haul with pen marks on it (135 impressions, 12 clicks). This is the next frame of the same true story: $86 of groceries and dinner was eggs, a banana and a yogurt.",
+   "app": "Add what you bought, or import the receipt, and iEatz shows what you can cook from it with calories and protein estimated.",
+   "markClaim": "the large ring surrounds the scrambled eggs (noted the main course); the small ring surrounds the strawberry yogurt cup (noted dessert)"
   }
  ]
 }
