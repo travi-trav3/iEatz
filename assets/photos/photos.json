@@ -10,14 +10,14 @@
   "own",
   "pantry"
  ],
- "count": 132,
+ "count": 144,
  "countByCategory": {
   "food": 47,
   "fridge": 9,
   "grocery": 6,
   "lifestyle": 20,
   "pantry": 4,
-  "app": 8,
+  "app": 20,
   "own": 16,
   "thanksgiving": 21
  },
@@ -34,7 +34,7 @@
   "process": 23,
   "people": 16,
   "kitchen": 24,
-  "product": 8,
+  "product": 20,
   "receipt": 1
  },
  "styleNote": "style is what the frame documents, tagged by opening every photo (Sep 2026): kitchen = fridge/pantry/counter/stock as a place; process = hands or tools mid-task; people = a person is the subject; plated = finished food styled for camera (every styled overhead bowl or flat lay); product = a phone showing the real iEatz app; receipt = a grocery receipt in frame. app-*.jpg screenshots are not indexed here and count as product.",
@@ -1122,6 +1122,102 @@
    "source": "own",
    "description": "a hand holding a bunch of brown-spotted bananas just above a paper plate inside an open kitchen bin, light wood floor above; a frame at 1.4 s of the team's clip IMG_2144, uploaded Nov 9",
    "note": "no brands in frame"
+  },
+  {
+   "file": "app-recipe-stuffed-bell-peppers.jpg",
+   "category": "app",
+   "url": "https://raw.githubusercontent.com/travi-trav3/iEatz/add-food-photography/assets/photos/app-recipe-stuffed-bell-peppers.jpg",
+   "style": "product",
+   "note": "The photo from the iEatz app's own recipe card for Spinach & Cheese Stuffed Bell Peppers (35 mins, 320 calories on the card). Cut from the Nov 2 2026 screen recordings: the top 60% of the card, above its text, so the picture carries no app type. The dish's name, minutes and calories must be set next to it exactly as the card shows them.",
+   "source": "stock"
+  },
+  {
+   "file": "app-recipe-vegetable-frittata.jpg",
+   "category": "app",
+   "url": "https://raw.githubusercontent.com/travi-trav3/iEatz/add-food-photography/assets/photos/app-recipe-vegetable-frittata.jpg",
+   "style": "product",
+   "note": "The photo from the iEatz app's own recipe card for Cheesy Vegetable Frittata (30 mins, 320 calories on the card). Cut from the Nov 2 2026 screen recordings: the top 60% of the card, above its text, so the picture carries no app type. The dish's name, minutes and calories must be set next to it exactly as the card shows them.",
+   "source": "stock"
+  },
+  {
+   "file": "app-recipe-spinach-quesadilla.jpg",
+   "category": "app",
+   "url": "https://raw.githubusercontent.com/travi-trav3/iEatz/add-food-photography/assets/photos/app-recipe-spinach-quesadilla.jpg",
+   "style": "product",
+   "note": "The photo from the iEatz app's own recipe card for Cheesy Spinach and Tomato Quesadilla (20 mins, 410 calories on the card). Cut from the Nov 2 2026 screen recordings: the top 60% of the card, above its text, so the picture carries no app type. The dish's name, minutes and calories must be set next to it exactly as the card shows them.",
+   "source": "stock"
+  },
+  {
+   "file": "app-recipe-bacon-wrapped-chicken.jpg",
+   "category": "app",
+   "url": "https://raw.githubusercontent.com/travi-trav3/iEatz/add-food-photography/assets/photos/app-recipe-bacon-wrapped-chicken.jpg",
+   "style": "product",
+   "note": "The photo from the iEatz app's own recipe card for Bacon-Wrapped Chicken with Spinach & Tomato Salad (30 mins, 420 calories on the card). Cut from the Nov 2 2026 screen recordings: the top 60% of the card, above its text, so the picture carries no app type. The dish's name, minutes and calories must be set next to it exactly as the card shows them.",
+   "source": "stock"
+  },
+  {
+   "file": "app-recipe-lemon-herb-chicken-quinoa.jpg",
+   "category": "app",
+   "url": "https://raw.githubusercontent.com/travi-trav3/iEatz/add-food-photography/assets/photos/app-recipe-lemon-herb-chicken-quinoa.jpg",
+   "style": "product",
+   "note": "The photo from the iEatz app's own recipe card for Lemon Herb Grilled Chicken with Quinoa and Spinach Salad (30 mins, 480 calories on the card). Cut from the Nov 2 2026 screen recordings: the top 60% of the card, above its text, so the picture carries no app type. The dish's name, minutes and calories must be set next to it exactly as the card shows them.",
+   "source": "stock"
+  },
+  {
+   "file": "app-recipe-chicken-potato-skillet.jpg",
+   "category": "app",
+   "url": "https://raw.githubusercontent.com/travi-trav3/iEatz/add-food-photography/assets/photos/app-recipe-chicken-potato-skillet.jpg",
+   "style": "product",
+   "note": "The photo from the iEatz app's own recipe card for Spicy Chicken and Potato Skillet (35 mins, 500 calories on the card). Cut from the Nov 2 2026 screen recordings: the top 60% of the card, above its text, so the picture carries no app type. The dish's name, minutes and calories must be set next to it exactly as the card shows them.",
+   "source": "stock"
+  },
+  {
+   "file": "app-recipe-garden-omelette.jpg",
+   "category": "app",
+   "url": "https://raw.githubusercontent.com/travi-trav3/iEatz/add-food-photography/assets/photos/app-recipe-garden-omelette.jpg",
+   "style": "product",
+   "note": "The photo from the iEatz app's own recipe card for Garden Omelette with Feta and Tomato (15 mins, 320 calories on the card). Cut from the Nov 2 2026 screen recordings: the top 60% of the card, above its text, so the picture carries no app type. The dish's name, minutes and calories must be set next to it exactly as the card shows them.",
+   "source": "stock"
+  },
+  {
+   "file": "app-recipe-egg-muffins.jpg",
+   "category": "app",
+   "url": "https://raw.githubusercontent.com/travi-trav3/iEatz/add-food-photography/assets/photos/app-recipe-egg-muffins.jpg",
+   "style": "product",
+   "note": "The photo from the iEatz app's own recipe card for Savory Breakfast Egg Muffins with Spinach and Cheese (30 mins, 265 calories on the card). Cut from the Nov 2 2026 screen recordings: the top 60% of the card, above its text, so the picture carries no app type. The dish's name, minutes and calories must be set next to it exactly as the card shows them.",
+   "source": "stock"
+  },
+  {
+   "file": "app-recipe-grapefruit-chicken-bowl.jpg",
+   "category": "app",
+   "url": "https://raw.githubusercontent.com/travi-trav3/iEatz/add-food-photography/assets/photos/app-recipe-grapefruit-chicken-bowl.jpg",
+   "style": "product",
+   "note": "The photo from the iEatz app's own recipe card for Grapefruit Chicken Breakfast Bowl (20 mins, 350 calories on the card). Cut from the Nov 2 2026 screen recordings: the top 60% of the card, above its text, so the picture carries no app type. The dish's name, minutes and calories must be set next to it exactly as the card shows them.",
+   "source": "stock"
+  },
+  {
+   "file": "app-recipe-turkey-wrap.jpg",
+   "category": "app",
+   "url": "https://raw.githubusercontent.com/travi-trav3/iEatz/add-food-photography/assets/photos/app-recipe-turkey-wrap.jpg",
+   "style": "product",
+   "note": "The photo from the iEatz app's own recipe card for Spinach and Turkey Wrap with Yogurt Dressing (20 mins, 320 calories on the card). Cut from the Nov 2 2026 screen recordings: the top 60% of the card, above its text, so the picture carries no app type. The dish's name, minutes and calories must be set next to it exactly as the card shows them.",
+   "source": "stock"
+  },
+  {
+   "file": "app-recipe-herb-cheese-balls.jpg",
+   "category": "app",
+   "url": "https://raw.githubusercontent.com/travi-trav3/iEatz/add-food-photography/assets/photos/app-recipe-herb-cheese-balls.jpg",
+   "style": "product",
+   "note": "The photo from the iEatz app's own recipe card for Spicy Herb Cheese Balls (15 mins, 150 calories on the card). Cut from the Nov 2 2026 screen recordings: the top 60% of the card, above its text, so the picture carries no app type. The dish's name, minutes and calories must be set next to it exactly as the card shows them.",
+   "source": "stock"
+  },
+  {
+   "file": "app-recipe-banana-energy-bites.jpg",
+   "category": "app",
+   "url": "https://raw.githubusercontent.com/travi-trav3/iEatz/add-food-photography/assets/photos/app-recipe-banana-energy-bites.jpg",
+   "style": "product",
+   "note": "The photo from the iEatz app's own recipe card for Banana Energy Bites (15 mins, 150 calories on the card). Cut from the Nov 2 2026 screen recordings: the top 60% of the card, above its text, so the picture carries no app type. The dish's name, minutes and calories must be set next to it exactly as the card shows them.",
+   "source": "stock"
   }
  ],
  "sources": {

@@ -497,6 +497,25 @@ const TEMPLATES = {
     </div>
   </div>`; } },
 
+  // menu: a list pin that pays off its title on the image. A serif promise, then 3 to 6 rows, each
+  // a recipe photo with its name and "minutes · calories" in type large enough to read in a feed.
+  // rows: [{ photo, name, min, cal?, objPos? }]; fine: one line under the list saying where the
+  // numbers come from. Built Dec 18 2026 for Pinterest, after three joke pins on ugly frames were
+  // rejected: food first, something to save, no phone, no handwriting.
+  menu: { surface: 'paper', defaultFooter: 'badge-bl', render: (p, PHOTOS) => {
+    need(p, 'head'); cap(p, 'rows', 6, 3);
+    const n = p.rows.length, k = p.h / 1500;
+    const rowH = Math.round((n <= 3 ? 262 : n === 4 ? 196 : n === 5 ? 150 : 124) * k), phW = Math.round(rowH * 1.42);
+    const glue = (t) => String(t).replace(/ (\S+)$/, '&nbsp;$1');
+    const rows = p.rows.map(r => `<div class="mn-row"><div class="mn-ph" style="width:${phW}px;height:${rowH}px">${img(PHOTOS, r.photo, r.objPos)}</div>
+      <div class="mn-txt"><div class="mn-name">${glue(r.name)}</div><div class="mn-meta">${r.min}&nbsp;min${r.cal != null ? ` <i>·</i> ${r.cal}&nbsp;cal` : ''}</div></div></div>`).join('');
+    return `<div class="pin sh-menu n${n}">
+    <div class="mn-wrap">${eyebrow(p)}<h1 class="mn-head">${p.head}</h1>
+      <div class="mn-rows">${rows}</div>
+      ${p.fine ? `<p class="mn-fine">${p.fine}</p>` : ''}
+    </div>${footer(p, F_PAPER)}
+  </div>`; } },
+
   // thread: the 5:45 "what do you want for dinner" text exchange. A messaging UI, not iEatz UI.
   // bg: "mint" (panel) or {photo, objPos} (bubbles float over a full-bleed photo, "Delivered"
   // under the last me bubble, one white line at the bottom).

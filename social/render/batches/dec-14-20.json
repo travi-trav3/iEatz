@@ -293,6 +293,177 @@
    "why": "The only pin of ours that has travelled was the Nov 27 grocery haul with pen marks on it (135 impressions, 12 clicks). This is the next frame of the same true story: $86 of groceries and dinner was eggs, a banana and a yogurt.",
    "app": "Add what you bought, or import the receipt, and iEatz shows what you can cook from it with calories and protein estimated.",
    "markClaim": "the large ring surrounds the scrambled eggs (noted the main course); the small ring surrounds the strawberry yogurt cup (noted dessert)"
+  },
+  {
+   "file": "dg1-pin-500-calories-menu",
+   "w": 1000,
+   "h": 1500,
+   "template": "menu",
+   "footer": "badge-bl",
+   "grade": false,
+   "eyebrow": "5 low calorie meal ideas",
+   "head": "Every meal here is <br><span class=\"accent\">500 calories or less.</span>",
+   "fine": "Recipes, minutes and calories as shown in the iEatz app.",
+   "rows": [
+    {
+     "photo": "app-recipe-stuffed-bell-peppers.jpg",
+     "name": "Spinach & Cheese Stuffed Bell Peppers",
+     "min": 35,
+     "cal": 320
+    },
+    {
+     "photo": "app-recipe-vegetable-frittata.jpg",
+     "name": "Cheesy Vegetable Frittata",
+     "min": 30,
+     "cal": 320
+    },
+    {
+     "photo": "app-recipe-bacon-wrapped-chicken.jpg",
+     "name": "Bacon-Wrapped Chicken with Spinach & Tomato Salad",
+     "min": 30,
+     "cal": 420
+    },
+    {
+     "photo": "app-recipe-lemon-herb-chicken-quinoa.jpg",
+     "name": "Lemon Herb Grilled Chicken with Quinoa and Spinach Salad",
+     "min": 30,
+     "cal": 480
+    },
+    {
+     "photo": "app-recipe-chicken-potato-skillet.jpg",
+     "name": "Spicy Chicken and Potato Skillet",
+     "min": 35,
+     "cal": 500
+    }
+   ],
+   "photoClaim": "five recipe photos from the iEatz app: stuffed bell peppers, a vegetable frittata, bacon-wrapped chicken with a spinach and tomato salad, grilled chicken on quinoa and spinach, and a chicken and potato skillet",
+   "hookType": "promise",
+   "why": "In late December people start pinning January: lower-calorie meals they can actually picture eating. The pin answers the search on the image itself (five dishes, minutes, calories), so there is something to save, and every number is the app's own.",
+   "app": "Every recipe in iEatz shows its minutes and calories before you start, and the app builds meals from what is already in your kitchen."
+  },
+  {
+   "file": "dg2-pin-breakfast-menu",
+   "w": 1000,
+   "h": 1500,
+   "template": "menu",
+   "footer": "badge-bl",
+   "grade": false,
+   "eyebrow": "3 healthy breakfast ideas",
+   "head": "Each breakfast is <br><span class=\"accent\">350 calories or less.</span>",
+   "fine": "Recipes, minutes and calories as shown in the iEatz app.",
+   "rows": [
+    {
+     "photo": "app-recipe-garden-omelette.jpg",
+     "name": "Garden Omelette with Feta and Tomato",
+     "min": 15,
+     "cal": 320
+    },
+    {
+     "photo": "app-recipe-egg-muffins.jpg",
+     "name": "Savory Breakfast Egg Muffins with Spinach and Cheese",
+     "min": 30,
+     "cal": 265
+    },
+    {
+     "photo": "app-recipe-grapefruit-chicken-bowl.jpg",
+     "name": "Grapefruit Chicken Breakfast Bowl",
+     "min": 20,
+     "cal": 350
+    }
+   ],
+   "photoClaim": "three recipe photos from the iEatz app: an omelette with tomato and feta, spinach and cheese egg muffins, and a breakfast bowl of sliced chicken, grapefruit, potatoes and spinach",
+   "hookType": "promise",
+   "why": "Healthy breakfast ideas with the calories on them are a year-round search that peaks in January. Three real dishes with big photos and their numbers give the pinner the answer in one look.",
+   "app": "Every recipe in iEatz shows its minutes and calories before you start, and the app builds meals from what is already in your kitchen."
+  },
+  {
+   "file": "dg3-pin-20-minutes-menu",
+   "w": 1000,
+   "h": 1500,
+   "template": "menu",
+   "footer": "badge-bl",
+   "grade": false,
+   "eyebrow": "5 quick healthy recipes",
+   "head": "Each is ready in <br><span class=\"accent\">20 minutes or less.</span>",
+   "fine": "Recipes, minutes and calories as shown in the iEatz app.",
+   "rows": [
+    {
+     "photo": "app-recipe-turkey-wrap.jpg",
+     "name": "Spinach and Turkey Wrap with Yogurt Dressing",
+     "min": 20,
+     "cal": 320
+    },
+    {
+     "photo": "app-recipe-spinach-quesadilla.jpg",
+     "name": "Cheesy Spinach and Tomato Quesadilla",
+     "min": 20,
+     "cal": 410
+    },
+    {
+     "photo": "app-recipe-garden-omelette.jpg",
+     "name": "Garden Omelette with Feta and Tomato",
+     "min": 15,
+     "cal": 320
+    },
+    {
+     "photo": "app-recipe-herb-cheese-balls.jpg",
+     "name": "Spicy Herb Cheese Balls",
+     "min": 15,
+     "cal": 150
+    },
+    {
+     "photo": "app-recipe-banana-energy-bites.jpg",
+     "name": "Banana Energy Bites",
+     "min": 15,
+     "cal": 150
+    }
+   ],
+   "photoClaim": "five recipe photos from the iEatz app: a spinach and turkey wrap, a spinach and tomato quesadilla, an omelette with tomato and feta, herb cheese balls and banana energy bites",
+   "hookType": "promise",
+   "why": "Quick meals is the other half of every January plan: people give up on the ones that take an hour. Five dishes, none over 20 minutes, with the calories, is a list worth saving.",
+   "app": "Every recipe in iEatz shows its minutes and calories before you start, and the app builds meals from what is already in your kitchen."
+  },
+  {
+   "file": "dg4-pin-nachos-photo",
+   "w": 1000,
+   "h": 1500,
+   "template": "photo",
+   "footer": "badge-bl",
+   "grade": false,
+   "photo": "own/2026-10-29-travis-img6201.jpg",
+   "objPos": "50% 55%",
+   "eyebrow": "Easy dinner ideas",
+   "head": "Sheet pan nachos <br><span class=\"accent\">count as dinner.</span>",
+   "chips": [
+    "black beans",
+    "jalapenos",
+    "guacamole"
+   ],
+   "photoClaim": "sheet-pan nachos on a baking tray: tortilla chips with cheese sauce, black beans, mushrooms, cherry tomatoes, jalapeno slices, salsa and guacamole, a bowl of guacamole beside them",
+   "hookType": "promise",
+   "why": "Sheet pan nachos is a dinner people actually search for and save, and this is one of our own, shot on a phone. The chips name what is on the tray, so the pin answers what goes on it.",
+   "app": "Tell iEatz what is in your kitchen and it writes the dinner, with calories and protein estimated; anything missing goes to Instacart."
+  },
+  {
+   "file": "dg5-pin-burger-bowl-photo",
+   "w": 1000,
+   "h": 1500,
+   "template": "photo",
+   "footer": "badge-bl",
+   "grade": false,
+   "photo": "own/2026-10-29-travis-img6315.jpg",
+   "objPos": "50% 80%",
+   "eyebrow": "Weeknight dinner ideas",
+   "head": "A burger bowl <br><span class=\"accent\">needs no bun.</span>",
+   "chips": [
+    "beef patty",
+    "avocado",
+    "tomato"
+   ],
+   "photoClaim": "a bunless burger bowl on a wooden table: a beef patty under lettuce, tomato, avocado and a pickle in a white bowl, a bowl of fries and a burger behind it",
+   "hookType": "promise",
+   "why": "Burger bowls are a dinner people search for and save, and this is a real one from our own table. The chips say what is in the bowl.",
+   "app": "Tell iEatz what is in your kitchen and it writes the dinner, with calories and protein estimated; anything missing goes to Instacart."
   }
  ]
 }
