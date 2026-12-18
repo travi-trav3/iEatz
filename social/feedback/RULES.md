@@ -680,23 +680,28 @@ week waiting on music, so the two reels drafted on Dec 15 went in with a track a
 4. The Needs Music tag and the 🎵 block are retired. On Dec 17 the three reel drafts still carrying
    them (dc1r, dc2r, dc3r) were given a track through the API and had the block and tag removed.
 
-### F-031 · 2026-12-17 · Pinterest: our own photo with handwriting on it, not an app screenshot
+### F-031 · 2026-12-18 · A pin is food someone wants to save, and the image pays off the title
 
 **Source.** Travis, Dec 17: "theres no pinterest posts added this week? can you get some strong ones
-loaded up to buffer?" Buffer's numbers for the 24 pins sent Nov 20 to Dec 15: one pin has real
-traction, the Nov 27 grocery haul photo with pen marks ("Nobody made a list.": 135 impressions, 12
-clicks). Every other pin shows 0 to 2 impressions, including all six app-screen pins (device, goal,
-bundle, receipt, ready-now) and both plain full-bleed food pins. (Buffer under-reports Pinterest, so
-the zeros may be late; the ranking is still one against twenty-three.)
+loaded up to buffer?" Then on Dec 18, on the three pins drafted for that (spotted bananas over a bin,
+a paper-plate dinner, two taped dinner photos, all with handwritten marks): "none of those pinterest
+drafts are good enough, tell me why i think that." Claude's answer, which he accepted with "proceed
+with what youd build instead": they were jokes about failure on a platform where people save things
+they want; their titles promised an answer the pins did not give; two were dim video frames with
+marker scrawl; it was the same grocery trip again; and nothing was built for the season.
+(An earlier version of this rule, written Dec 17 from one pin's 135 impressions, said the opposite:
+handwriting on our own photos. It was a guess from one data point and is withdrawn.)
 
-**The rule (Claude's reading of the numbers, not Travis's words).**
-1. The default pin is one of our own photos (the team's grocery runs, Travis's dinners) with
-   handwriting on it: the `sharpie` shell, or `collage` for two dinners. A phone on a card is not a
-   pin unless Travis asks for one.
-2. The title is what someone types into Pinterest ("what to do with ripe bananas", "grocery haul but
-   nothing for dinner"). The joke lives on the image; the title is for search.
-3. Marks in the `sharpie` shell are placed in its own 1080x1350 space, of which a 1000x1500 pin shows
-   x 90 to 990. Black pen needs a light or colourful surface under it: pick the frame accordingly.
-4. A pin is never skipped for a week because Instagram got the attention: the Sunday routine and
-   every weekly batch check both channels.
-Enforced by: this file at planning; the Sunday routine's queue check.
+**The rule.**
+1. A pin shows food someone would want to eat, large and well lit. No bins, no sad plates, no
+   failure jokes: that register belongs to reels.
+2. The image answers the title. If the title says "5 meals at 500 calories or less", the five meals
+   and their numbers are on the pin. A title that needs a click to pay off is clickbait.
+3. Facts on a pin are the app's own: a recipe's name, minutes and calories exactly as its card in
+   iEatz shows them (`app-recipe-*.jpg` in the photo index records each card's numbers), or one of
+   our own dinners with what is in it named.
+4. Clean brand type. No phone on a card and no handwriting unless Travis asks for one.
+5. Plan for what people are pinning a month ahead (in December: January's healthier, quicker meals).
+6. Every weekly batch covers Pinterest as well as Instagram.
+Known gap: pins link to the homepage. A page that matches a list pin would make the click pay off too.
+Enforced by: Creative QA on every pin; the `menu` shell for list pins; the Sunday routine's queue check.
