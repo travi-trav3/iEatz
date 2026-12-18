@@ -1,296 +1,299 @@
 {
- "organization": {
-  "name": "Applied Intelligence Co.",
-  "id": "6a138b7d82bb2ed009fed356"
- },
- "channels": {
-  "pinterest": {
-   "id": "6a7a4b64b2d9d577435279f6"
+  "organization": {
+    "name": "Applied Intelligence Co.",
+    "id": "6a138b7d82bb2ed009fed356"
   },
-  "instagram": {
-   "id": "6a14b495c687a22dd4267bfc"
-  }
- },
- "urlBase": "https://raw.githubusercontent.com/travi-trav3/iEatz/add-food-photography/",
- "appStoreUrl": "https://apps.apple.com/us/app/id6475559706",
- "igMetadata": {
-  "post": {
-   "type": "post",
-   "shouldShareToFeed": true
-  },
-  "reel": {
-   "type": "reel",
-   "shouldShareToFeed": true
-  },
-  "carousel": {
-   "type": "post",
-   "shouldShareToFeed": true,
-   "note": "Buffer takes an Instagram carousel as type post with several image assets"
-  }
- },
- "batch": "dec-14-20",
- "createdAt": "2026-12-15",
- "renderBatch": "social/render/batches/dec-14-20.json",
- "note": "Week of Dec 14: footage-free Instagram posts (two animated graphic reels, one story carousel), asked for by Travis on Dec 15.",
- "posts": [
-  {
-   "id": "de1r-ig",
-   "status": "sent",
-   "channel": "instagram",
-   "format": "reel",
-   "dueAt": "2026-12-16T17:15:00-08:00",
-   "file": "assets/social/dec14/de1r-ig-thread-dinner.mp4",
-   "cover": "assets/social/dec14/de1r-ig-thread-dinner-cover.png",
-   "renderBatchFile": "de1r-ig-thread-dinner",
-   "pillar": "Lifestyle",
-   "topic": "The nightly what-do-you-want text",
-   "cta": "app-value",
-   "hook": "problem",
-   "sound": {
-    "recommendation": "Attached in Buffer through its API: Sunset Circuit. Swap it in the editor if it does not fit.",
-    "attached": {
-     "audioId": "1691352385272941",
-     "title": "Sunset Circuit",
-     "displayArtist": "Fellow Travelers",
-     "duration": 63348,
-     "type": "music"
+  "channels": {
+    "pinterest": {
+      "id": "6a7a4b64b2d9d577435279f6"
     },
-    "picks": [
-     {
-      "title": "Sunset Circuit",
-      "artist": "Fellow Travelers",
-      "source": "fit",
-      "why": "dry and easy under a deadpan text exchange"
-     },
-     {
-      "title": "Quirky Bossa (Vocals)",
-      "artist": "Scott Dugdale",
-      "source": "fit",
-      "why": "lighter and sillier, if the dry one reads flat"
-     }
-    ],
-    "search": [
-     "quirky",
-     "funky groove",
-     "lofi morning"
-    ],
-    "cue": "bubbles land at 2.3, 3.3, 4.6, 5.6, 6.6 and 7.9 s"
-   },
-   "text": "every night, the same three texts.\n\nwhat do you want. idk, what do you want. repeat until somebody orders delivery.\n\nadd what's in your kitchen to iEatz and it answers the question: recipes you can make from what you have, with the minutes and calories on each. this one was a spicy chicken and potato skillet, 35 minutes.\n\nfree on iOS and Android. link in bio.\n\n#whatsfordinner #dinnerideas #easydinner #mealplanning #ieatzhealthy",
-   "firstComment": "tag the person who always says \"idk, what do you want\"",
-   "alt": "An animated text thread under the headline You have had this exact conversation. Tue 6:14 PM: what do you want for dinner. idk what do you want. we do this every night. asking iEatz. A recipe card arrives: Spicy Chicken and Potato Skillet, 35 mins, 500 calories. Reply: 35 minutes?? getting the pan. Last line: Add what's in your kitchen. iEatz answers the question.",
-   "qa": {
-    "verdict": "pass",
-    "rounds": 2,
-    "read": "the nightly what-do-you-want text loop; someone asks iEatz and sends back a real recipe card; the other person gets the pan; add what's in your kitchen and iEatz answers the question",
-    "fixed": [
-     "the thread ran into Instagram's bottom band at reel size: type and photo tightened so the last line clears it"
-    ]
-   },
-   "why": "Every couple and every household has the 'what do you want / idk, what do you want' exchange, nightly. A chat that types itself out is the native way to tell it, needs no footage, and the answer arrives the way it would in life: someone sends a screenshot.",
-   "app": "Add what is in your kitchen and iEatz shows recipes you can make, each with minutes and calories.",
-   "photoClaim": "a real iEatz recipe card from the Recipes screen, Dinner filter: Spicy Chicken and Potato Skillet, 35 mins, 500 calories, with the app's 100% badge",
-   "note": "Dec 15: Travis asked for a few Instagram posts that do not depend on new footage: static graphics, animated graphic reels, a story carousel ('try something new here bc we are bottlenecked by new dinner footage'). Suggested slot only; he schedules.",
-   "bufferId": "6b2176c2c6aa5bdbe89bef44",
-   "sentAt": "2026-12-17T21:37:55-08:00",
-   "postUrl": "https://www.instagram.com/reel/DhFBJJEBNaN/"
+    "instagram": {
+      "id": "6a14b495c687a22dd4267bfc"
+    }
   },
-  {
-   "id": "de3-ig",
-   "status": "planned",
-   "channel": "instagram",
-   "format": "carousel",
-   "template": "carousel",
-   "dueAt": "2026-12-18T11:00:00-08:00",
-   "file": "assets/social/dec14/de3-ig-five-stages--01.png",
-   "slides": [
-    "assets/social/dec14/de3-ig-five-stages--01.png",
-    "assets/social/dec14/de3-ig-five-stages--02.png",
-    "assets/social/dec14/de3-ig-five-stages--03.png",
-    "assets/social/dec14/de3-ig-five-stages--04.png",
-    "assets/social/dec14/de3-ig-five-stages--05.png",
-    "assets/social/dec14/de3-ig-five-stages--06.png"
-   ],
-   "renderBatchFile": "de3-ig-five-stages",
-   "pillar": "Grocery/Instacart",
-   "topic": "A grocery run in five stages",
-   "cta": "app-value",
-   "hook": "surprise",
-   "text": "every grocery run has five stages.\n\n1. denial: \"i don't need a list.\"\n2. anger: $86.63 and there's nothing to eat.\n3. bargaining: eggs are a dinner. with a banana. and a yogurt.\n4. depression: the $12.59 beef, one week later.\n5. acceptance: fine. ask iEatz.\n\nadd what you bought and it shows what you can cook right now, before stage four. free on iOS and Android. link in bio.\n\n#groceryhaul #whatsfordinner #foodwaste #mealplanning #ieatzhealthy",
-   "firstComment": "which stage are you in this week?",
-   "alt": "Six-slide carousel, all our own photos from one grocery trip. One: a produce aisle at night, Every grocery run has five stages. Two, denial: a full cart, I don't need a list. Three, anger: the haul on the stove at 9:30, $86.63 and there is nothing to eat. Four, bargaining: scrambled eggs, a banana and a yogurt on a paper plate, Eggs are a dinner. Five, depression: a tray of beef held over a bin, The $12.59 beef, one week later. Six, acceptance: Fine. Ask iEatz, with the app's Ready now list of three recipes.",
-   "qa": {
-    "verdict": "pass",
-    "rounds": 2,
-    "read": "one grocery run as five stages: no list, $86.63 and nothing to eat, a paper plate dinner, the beef in the bin, then ask iEatz, which shows what you can cook right now",
-    "fixed": [
-     "the beef photo was a tight low-resolution crop with no bin in it: replaced by the full frame from the clip",
-     "the anger headline sat on the egg carton's lettering: side view of the haul instead",
-     "the phone on the last slide was small in the frame: enlarged"
-    ]
-   },
-   "why": "One real grocery run told as the five stages of grief: no list, $86.63, a paper plate dinner, the beef in the bin, and the fix. Every photo is from the same trip, so the story is true, and the swipe pays off on a real app screen.",
-   "app": "Add what you bought and iEatz shows what you can cook right now, with the minutes on each.",
-   "photoClaim": "the produce aisle of a grocery store (Harris Teeter) at night with the front of an empty cart at the bottom edge, at the start of the Nov 1 grocery run",
-   "note": "Dec 15: Travis asked for a few Instagram posts that do not depend on new footage: static graphics, animated graphic reels, a story carousel ('try something new here bc we are bottlenecked by new dinner footage'). Suggested slot only; he schedules.",
-   "bufferId": "6b2176dfdd9e454c6cdd798f"
-  },
-  {
-   "id": "de2r-ig",
-   "status": "planned",
-   "channel": "instagram",
-   "format": "reel",
-   "dueAt": "2026-12-19T17:15:00-08:00",
-   "file": "assets/social/dec14/de2r-ig-banana-week.mp4",
-   "cover": "assets/social/dec14/de2r-ig-banana-week-cover.png",
-   "renderBatchFile": "de2r-ig-banana-week",
-   "pillar": "Money/Waste",
-   "topic": "The life of a bunch of bananas",
-   "cta": "app-value",
-   "hook": "problem",
-   "sound": {
-    "recommendation": "Attached in Buffer through its API: Like A Star (Instrumental). Swap it in the editor if it does not fit.",
-    "attached": {
-     "audioId": "1531773151571917",
-     "title": "Like A Star (Instrumental)",
-     "displayArtist": "Otis McDonald",
-     "duration": 128330,
-     "type": "music"
+  "urlBase": "https://raw.githubusercontent.com/travi-trav3/iEatz/add-food-photography/",
+  "appStoreUrl": "https://apps.apple.com/us/app/id6475559706",
+  "igMetadata": {
+    "post": {
+      "type": "post",
+      "shouldShareToFeed": true
     },
-    "picks": [
-     {
-      "title": "Like A Star (Instrumental)",
-      "artist": "Otis McDonald",
-      "source": "fit",
-      "why": "warm and unhurried for a week ticking by"
-     },
-     {
-      "title": "Sunset Circuit",
-      "artist": "Fellow Travelers",
-      "source": "fit",
-      "why": "drier, if the warm one undersells the joke"
-     }
-    ],
-    "search": [
-     "lofi morning",
-     "funky groove",
-     "quirky"
-    ],
-    "cue": "a beat per day, every 1.45 s; the turn at 8.7 s when the app panel comes in"
-   },
-   "text": "the life of a bunch of bananas: bought sunday with a plan, in the bin by friday. thursday's \"banana bread, soon\" was never going to happen.\n\nadd what you buy to iEatz on sunday and it shows what's ready to cook while it's still yellow. banana energy bites were on our list, 15 minutes.\n\nfree on iOS and Android. link in bio.\n\n#foodwaste #bananas #whatsfordinner #mealplanning #ieatzhealthy",
-   "firstComment": "what's the food in your kitchen that never makes it to friday?",
-   "alt": "An animated graphic titled The life of a bunch of bananas. Sunday: bought with a plan, over a photo of yellow bananas. Monday: one eaten, strong start. Tuesday: tomorrow. Wednesday: takeout. Thursday: banana bread, soon. A freshness bar drains each day. Friday: bin, over a photo of spotted bananas going into a kitchen bin. Then: Give them a plan on Sunday. Add what you buy to iEatz. It shows what's ready to cook while it's still yellow, above the app's Ready now list.",
-   "qa": {
-    "verdict": "pass",
-    "rounds": 2,
-    "read": "a bunch of bananas bought Sunday with a plan drains day by day to the bin on Friday; give them a plan on Sunday: add what you buy and iEatz shows what is ready to cook while it is still yellow",
-    "fixed": [
-     "the small type (label, day chips, bar ends) was too small for a phone: enlarged",
-     "the end phone had an empty lower half: sized to the screen"
-    ]
-   },
-   "why": "Everyone has watched a bunch of bananas go from a plan on Sunday to the bin on Friday. Counting the week down day by day makes the waste funny before it stings; both photos are our own, and the end is the real app list from a kitchen with bananas in it.",
-   "app": "Add what you buy and iEatz lists recipes that are ready to cook now, with the minutes on each (the list shown includes Banana Energy Bites, 15 mins).",
-   "photoClaim": "the team's own frames: a hand taking a bunch of yellow Chiquita bananas off the shelf (Nov 1), and a hand dropping a bunch of brown-spotted bananas into a kitchen bin (uploaded Nov 9); the end panel is the real iEatz Ready now list: Spicy Herb Cheese Balls, Banana Energy Bites, Avocado and Tomato Salsa",
-   "note": "Dec 15: Travis asked for a few Instagram posts that do not depend on new footage: static graphics, animated graphic reels, a story carousel ('try something new here bc we are bottlenecked by new dinner footage'). Suggested slot only; he schedules.",
-   "bufferId": "6b2176d4e9ffaf9007d4c3aa"
+    "reel": {
+      "type": "reel",
+      "shouldShareToFeed": true
+    },
+    "carousel": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "note": "Buffer takes an Instagram carousel as type post with several image assets"
+    }
   },
-  {
-   "id": "df1-pin",
-   "status": "planned",
-   "channel": "pinterest",
-   "format": "static",
-   "dueAt": "2026-12-18T12:10:00-08:00",
-   "file": "assets/pinterest/dec14/df1-pin-bananas-sharpie.png",
-   "renderBatchFile": "df1-pin-bananas-sharpie",
-   "url": "https://ieatzhealthy.com/",
-   "pillar": "Money/Waste",
-   "topic": "Ripe bananas, no banana bread",
-   "cta": "app-value",
-   "hook": "problem",
-   "board": "Pantry meals",
-   "boardServiceId": "1011339728762228744",
-   "title": "What to do with ripe bananas before they go bad",
-   "text": "bought sunday with a plan. by friday the banana bread still hadn't happened.\n\nadd what you buy to iEatz and it shows what's ready to cook while it's still good. ours listed banana energy bites, 15 minutes.\n\nfree on iOS and Android.",
-   "alt": "A hand holds a bunch of brown-spotted bananas over a kitchen bin. Handwritten in marker: Banana bread never came. The bananas are circled in pen with the note: bought with a plan.",
-   "qa": {
-    "verdict": "pass",
-    "rounds": 3,
-    "read": "spotted bananas going in the bin; banana bread never came; they were bought with a plan",
-    "fixed": [
-     "the pen ring and its note sat on the dark bin and could not be read: swapped to the frame where the bananas are over the white plate",
-     "headline was over the 24-character limit for handwriting"
-    ]
-   },
-   "why": "Everyone has binned bananas they meant to bake with. The pen says what the person would: bought with a plan, banana bread never came. People search what to do with ripe bananas every week of the year.",
-   "app": "Add what you buy and iEatz lists recipes that are ready to cook now, with the minutes on each (the list from a kitchen with bananas in it included Banana Energy Bites, 15 mins).",
-   "photoClaim": "a hand holding a bunch of brown-spotted bananas over a paper plate inside an open kitchen bin, a frame of the team clip uploaded Nov 9",
-   "note": "Dec 17: Travis asked for strong Pinterest pins for this week. Built on what the numbers say: the one pin with real traction is the Nov 27 haul photo with pen marks (135 impressions, 12 clicks); every app-screenshot pin since shows 0 in Buffer. So: our own photos, handwriting, search-led titles. Suggested slot only.",
-   "markClaim": "the ring surrounds the bunch of brown-spotted bananas in the hand"
-  },
-  {
-   "id": "df2-pin",
-   "status": "planned",
-   "channel": "pinterest",
-   "format": "static",
-   "dueAt": "2026-12-19T12:10:00-08:00",
-   "file": "assets/pinterest/dec14/df2-pin-nachos-collage.png",
-   "renderBatchFile": "df2-pin-nachos-collage",
-   "url": "https://ieatzhealthy.com/",
-   "pillar": "Recipe/Food",
-   "topic": "Dinner from what's in the kitchen",
-   "cta": "app-value",
-   "hook": "promise",
-   "board": "Easy weeknight dinner ideas",
-   "boardServiceId": "1011339728762228746",
-   "title": "Easy dinners from what's already in your kitchen: sheet pan nachos and coconut curry",
-   "text": "two dinners made from what was already in the kitchen: sheet pan nachos with black beans and jalapenos, and a coconut curry with tofu.\n\ntell iEatz what you have and it writes the dinner, with calories and protein estimated. anything missing goes to Instacart.\n\nfree on iOS and Android.",
-   "alt": "Two taped photos on paper under the headline Dinner was already in the kitchen. Left: sheet pan nachos with black beans, jalapeno, tomatoes and guacamole, noted nachos count as dinner. Right: a stove with a pan of coconut curry, browned tofu and a bowl of grain, noted one can of coconut milk.",
-   "qa": {
-    "verdict": "pass",
-    "rounds": 1,
-    "read": "two real dinners, nachos and a coconut curry, that were already in the kitchen; tell iEatz what you have and it writes the dinner",
-    "fixed": []
-   },
-   "why": "Two real dinners from our own kitchen that did not need a shop: the food is the proof, and the handwritten notes say the thing people tell themselves (nachos count as dinner).",
-   "app": "Tell iEatz what is in your kitchen and it writes the dinner, with calories and protein estimated; anything missing goes to Instacart.",
-   "photoClaim": "sheet-pan nachos with black beans, jalapeno, cherry tomatoes and guacamole on a baking tray; a stove from above with a pan of red coconut curry, a tray of browned tofu and a bowl of grain",
-   "note": "Dec 17: Travis asked for strong Pinterest pins for this week. Built on what the numbers say: the one pin with real traction is the Nov 27 haul photo with pen marks (135 impressions, 12 clicks); every app-screenshot pin since shows 0 in Buffer. So: our own photos, handwriting, search-led titles. Suggested slot only."
-  },
-  {
-   "id": "df3-pin",
-   "status": "planned",
-   "channel": "pinterest",
-   "format": "static",
-   "dueAt": "2026-12-20T12:10:00-08:00",
-   "file": "assets/pinterest/dec14/df3-pin-plate-sharpie.png",
-   "renderBatchFile": "df3-pin-plate-sharpie",
-   "url": "https://ieatzhealthy.com/",
-   "pillar": "Grocery/Instacart",
-   "topic": "$86 of groceries, paper plate dinner",
-   "cta": "receipt-scan",
-   "hook": "problem",
-   "board": "Grocery list ideas",
-   "boardServiceId": "1011339728762228750",
-   "title": "Grocery haul but nothing for dinner: easy meals from what you just bought",
-   "text": "$86.63 at the store and dinner was scrambled eggs, a banana and a yogurt on a paper plate. the food was there. nobody decided what to do with it.\n\nadd what you bought to iEatz, or scan the receipt, and it shows what you can cook from it, with calories and protein estimated.\n\nfree on iOS and Android.",
-   "alt": "A paper plate on a stove with scrambled eggs, a banana and a strawberry yogurt cup. Handwritten in marker: $86 of food. Ate this. The eggs are circled and noted the main course; the yogurt is circled and noted dessert.",
-   "qa": {
-    "verdict": "pass",
-    "rounds": 3,
-    "read": "$86 of food and this plate is what got eaten: eggs as the main course, a yogurt as dessert",
-    "fixed": [
-     "marks were placed in the wrong coordinate space and landed off the food",
-     "a price ended a line and a word sat alone: headline reworded",
-     "the main-course note ran into the badge: badge moved left"
-    ]
-   },
-   "why": "The only pin of ours that has travelled was the Nov 27 grocery haul with pen marks on it (135 impressions, 12 clicks). This is the next frame of the same true story: $86 of groceries and dinner was eggs, a banana and a yogurt.",
-   "app": "Add what you bought, or import the receipt, and iEatz shows what you can cook from it with calories and protein estimated.",
-   "photoClaim": "a paper plate on a stove top with scrambled eggs, a banana and a strawberry yogurt cup, a frame of the team clip of Nov 1; the receipt for that trip totals $86.63",
-   "note": "Dec 17: Travis asked for strong Pinterest pins for this week. Built on what the numbers say: the one pin with real traction is the Nov 27 haul photo with pen marks (135 impressions, 12 clicks); every app-screenshot pin since shows 0 in Buffer. So: our own photos, handwriting, search-led titles. Suggested slot only.",
-   "markClaim": "the large ring surrounds the scrambled eggs (noted the main course); the small ring surrounds the strawberry yogurt cup (noted dessert)"
-  }
- ]
+  "batch": "dec-14-20",
+  "createdAt": "2026-12-15",
+  "renderBatch": "social/render/batches/dec-14-20.json",
+  "note": "Week of Dec 14: footage-free Instagram posts (two animated graphic reels, one story carousel), asked for by Travis on Dec 15.",
+  "posts": [
+    {
+      "id": "de1r-ig",
+      "status": "sent",
+      "channel": "instagram",
+      "format": "reel",
+      "dueAt": "2026-12-16T17:15:00-08:00",
+      "file": "assets/social/dec14/de1r-ig-thread-dinner.mp4",
+      "cover": "assets/social/dec14/de1r-ig-thread-dinner-cover.png",
+      "renderBatchFile": "de1r-ig-thread-dinner",
+      "pillar": "Lifestyle",
+      "topic": "The nightly what-do-you-want text",
+      "cta": "app-value",
+      "hook": "problem",
+      "sound": {
+        "recommendation": "Attached in Buffer through its API: Sunset Circuit. Swap it in the editor if it does not fit.",
+        "attached": {
+          "audioId": "1691352385272941",
+          "title": "Sunset Circuit",
+          "displayArtist": "Fellow Travelers",
+          "duration": 63348,
+          "type": "music"
+        },
+        "picks": [
+          {
+            "title": "Sunset Circuit",
+            "artist": "Fellow Travelers",
+            "source": "fit",
+            "why": "dry and easy under a deadpan text exchange"
+          },
+          {
+            "title": "Quirky Bossa (Vocals)",
+            "artist": "Scott Dugdale",
+            "source": "fit",
+            "why": "lighter and sillier, if the dry one reads flat"
+          }
+        ],
+        "search": [
+          "quirky",
+          "funky groove",
+          "lofi morning"
+        ],
+        "cue": "bubbles land at 2.3, 3.3, 4.6, 5.6, 6.6 and 7.9 s"
+      },
+      "text": "every night, the same three texts.\n\nwhat do you want. idk, what do you want. repeat until somebody orders delivery.\n\nadd what's in your kitchen to iEatz and it answers the question: recipes you can make from what you have, with the minutes and calories on each. this one was a spicy chicken and potato skillet, 35 minutes.\n\nfree on iOS and Android. link in bio.\n\n#whatsfordinner #dinnerideas #easydinner #mealplanning #ieatzhealthy",
+      "firstComment": "tag the person who always says \"idk, what do you want\"",
+      "alt": "An animated text thread under the headline You have had this exact conversation. Tue 6:14 PM: what do you want for dinner. idk what do you want. we do this every night. asking iEatz. A recipe card arrives: Spicy Chicken and Potato Skillet, 35 mins, 500 calories. Reply: 35 minutes?? getting the pan. Last line: Add what's in your kitchen. iEatz answers the question.",
+      "qa": {
+        "verdict": "pass",
+        "rounds": 2,
+        "read": "the nightly what-do-you-want text loop; someone asks iEatz and sends back a real recipe card; the other person gets the pan; add what's in your kitchen and iEatz answers the question",
+        "fixed": [
+          "the thread ran into Instagram's bottom band at reel size: type and photo tightened so the last line clears it"
+        ]
+      },
+      "why": "Every couple and every household has the 'what do you want / idk, what do you want' exchange, nightly. A chat that types itself out is the native way to tell it, needs no footage, and the answer arrives the way it would in life: someone sends a screenshot.",
+      "app": "Add what is in your kitchen and iEatz shows recipes you can make, each with minutes and calories.",
+      "photoClaim": "a real iEatz recipe card from the Recipes screen, Dinner filter: Spicy Chicken and Potato Skillet, 35 mins, 500 calories, with the app's 100% badge",
+      "note": "Dec 15: Travis asked for a few Instagram posts that do not depend on new footage: static graphics, animated graphic reels, a story carousel ('try something new here bc we are bottlenecked by new dinner footage'). Suggested slot only; he schedules.",
+      "bufferId": "6b2176c2c6aa5bdbe89bef44",
+      "sentAt": "2026-12-17T21:37:55-08:00",
+      "postUrl": "https://www.instagram.com/reel/DhFBJJEBNaN/"
+    },
+    {
+      "id": "de3-ig",
+      "status": "planned",
+      "channel": "instagram",
+      "format": "carousel",
+      "template": "carousel",
+      "dueAt": "2026-12-18T11:00:00-08:00",
+      "file": "assets/social/dec14/de3-ig-five-stages--01.png",
+      "slides": [
+        "assets/social/dec14/de3-ig-five-stages--01.png",
+        "assets/social/dec14/de3-ig-five-stages--02.png",
+        "assets/social/dec14/de3-ig-five-stages--03.png",
+        "assets/social/dec14/de3-ig-five-stages--04.png",
+        "assets/social/dec14/de3-ig-five-stages--05.png",
+        "assets/social/dec14/de3-ig-five-stages--06.png"
+      ],
+      "renderBatchFile": "de3-ig-five-stages",
+      "pillar": "Grocery/Instacart",
+      "topic": "A grocery run in five stages",
+      "cta": "app-value",
+      "hook": "surprise",
+      "text": "every grocery run has five stages.\n\n1. denial: \"i don't need a list.\"\n2. anger: $86.63 and there's nothing to eat.\n3. bargaining: eggs are a dinner. with a banana. and a yogurt.\n4. depression: the $12.59 beef, one week later.\n5. acceptance: fine. ask iEatz.\n\nadd what you bought and it shows what you can cook right now, before stage four. free on iOS and Android. link in bio.\n\n#groceryhaul #whatsfordinner #foodwaste #mealplanning #ieatzhealthy",
+      "firstComment": "which stage are you in this week?",
+      "alt": "Six-slide carousel, all our own photos from one grocery trip. One: a produce aisle at night, Every grocery run has five stages. Two, denial: a full cart, I don't need a list. Three, anger: the haul on the stove at 9:30, $86.63 and there is nothing to eat. Four, bargaining: scrambled eggs, a banana and a yogurt on a paper plate, Eggs are a dinner. Five, depression: a tray of beef held over a bin, The $12.59 beef, one week later. Six, acceptance: Fine. Ask iEatz, with the app's Ready now list of three recipes.",
+      "qa": {
+        "verdict": "pass",
+        "rounds": 2,
+        "read": "one grocery run as five stages: no list, $86.63 and nothing to eat, a paper plate dinner, the beef in the bin, then ask iEatz, which shows what you can cook right now",
+        "fixed": [
+          "the beef photo was a tight low-resolution crop with no bin in it: replaced by the full frame from the clip",
+          "the anger headline sat on the egg carton's lettering: side view of the haul instead",
+          "the phone on the last slide was small in the frame: enlarged"
+        ]
+      },
+      "why": "One real grocery run told as the five stages of grief: no list, $86.63, a paper plate dinner, the beef in the bin, and the fix. Every photo is from the same trip, so the story is true, and the swipe pays off on a real app screen.",
+      "app": "Add what you bought and iEatz shows what you can cook right now, with the minutes on each.",
+      "photoClaim": "the produce aisle of a grocery store (Harris Teeter) at night with the front of an empty cart at the bottom edge, at the start of the Nov 1 grocery run",
+      "note": "Dec 15: Travis asked for a few Instagram posts that do not depend on new footage: static graphics, animated graphic reels, a story carousel ('try something new here bc we are bottlenecked by new dinner footage'). Suggested slot only; he schedules.",
+      "bufferId": "6b2176dfdd9e454c6cdd798f"
+    },
+    {
+      "id": "de2r-ig",
+      "status": "planned",
+      "channel": "instagram",
+      "format": "reel",
+      "dueAt": "2026-12-19T17:15:00-08:00",
+      "file": "assets/social/dec14/de2r-ig-banana-week.mp4",
+      "cover": "assets/social/dec14/de2r-ig-banana-week-cover.png",
+      "renderBatchFile": "de2r-ig-banana-week",
+      "pillar": "Money/Waste",
+      "topic": "The life of a bunch of bananas",
+      "cta": "app-value",
+      "hook": "problem",
+      "sound": {
+        "recommendation": "Attached in Buffer through its API: Like A Star (Instrumental). Swap it in the editor if it does not fit.",
+        "attached": {
+          "audioId": "1531773151571917",
+          "title": "Like A Star (Instrumental)",
+          "displayArtist": "Otis McDonald",
+          "duration": 128330,
+          "type": "music"
+        },
+        "picks": [
+          {
+            "title": "Like A Star (Instrumental)",
+            "artist": "Otis McDonald",
+            "source": "fit",
+            "why": "warm and unhurried for a week ticking by"
+          },
+          {
+            "title": "Sunset Circuit",
+            "artist": "Fellow Travelers",
+            "source": "fit",
+            "why": "drier, if the warm one undersells the joke"
+          }
+        ],
+        "search": [
+          "lofi morning",
+          "funky groove",
+          "quirky"
+        ],
+        "cue": "a beat per day, every 1.45 s; the turn at 8.7 s when the app panel comes in"
+      },
+      "text": "the life of a bunch of bananas: bought sunday with a plan, in the bin by friday. thursday's \"banana bread, soon\" was never going to happen.\n\nadd what you buy to iEatz on sunday and it shows what's ready to cook while it's still yellow. banana energy bites were on our list, 15 minutes.\n\nfree on iOS and Android. link in bio.\n\n#foodwaste #bananas #whatsfordinner #mealplanning #ieatzhealthy",
+      "firstComment": "what's the food in your kitchen that never makes it to friday?",
+      "alt": "An animated graphic titled The life of a bunch of bananas. Sunday: bought with a plan, over a photo of yellow bananas. Monday: one eaten, strong start. Tuesday: tomorrow. Wednesday: takeout. Thursday: banana bread, soon. A freshness bar drains each day. Friday: bin, over a photo of spotted bananas going into a kitchen bin. Then: Give them a plan on Sunday. Add what you buy to iEatz. It shows what's ready to cook while it's still yellow, above the app's Ready now list.",
+      "qa": {
+        "verdict": "pass",
+        "rounds": 2,
+        "read": "a bunch of bananas bought Sunday with a plan drains day by day to the bin on Friday; give them a plan on Sunday: add what you buy and iEatz shows what is ready to cook while it is still yellow",
+        "fixed": [
+          "the small type (label, day chips, bar ends) was too small for a phone: enlarged",
+          "the end phone had an empty lower half: sized to the screen"
+        ]
+      },
+      "why": "Everyone has watched a bunch of bananas go from a plan on Sunday to the bin on Friday. Counting the week down day by day makes the waste funny before it stings; both photos are our own, and the end is the real app list from a kitchen with bananas in it.",
+      "app": "Add what you buy and iEatz lists recipes that are ready to cook now, with the minutes on each (the list shown includes Banana Energy Bites, 15 mins).",
+      "photoClaim": "the team's own frames: a hand taking a bunch of yellow Chiquita bananas off the shelf (Nov 1), and a hand dropping a bunch of brown-spotted bananas into a kitchen bin (uploaded Nov 9); the end panel is the real iEatz Ready now list: Spicy Herb Cheese Balls, Banana Energy Bites, Avocado and Tomato Salsa",
+      "note": "Dec 15: Travis asked for a few Instagram posts that do not depend on new footage: static graphics, animated graphic reels, a story carousel ('try something new here bc we are bottlenecked by new dinner footage'). Suggested slot only; he schedules.",
+      "bufferId": "6b2176d4e9ffaf9007d4c3aa"
+    },
+    {
+      "id": "df1-pin",
+      "status": "planned",
+      "channel": "pinterest",
+      "format": "static",
+      "dueAt": "2026-12-18T12:10:00-08:00",
+      "file": "assets/pinterest/dec14/df1-pin-bananas-sharpie.png",
+      "renderBatchFile": "df1-pin-bananas-sharpie",
+      "url": "https://ieatzhealthy.com/",
+      "pillar": "Money/Waste",
+      "topic": "Ripe bananas, no banana bread",
+      "cta": "app-value",
+      "hook": "problem",
+      "board": "Pantry meals",
+      "boardServiceId": "1011339728762228744",
+      "title": "What to do with ripe bananas before they go bad",
+      "text": "bought sunday with a plan. by friday the banana bread still hadn't happened.\n\nadd what you buy to iEatz and it shows what's ready to cook while it's still good. ours listed banana energy bites, 15 minutes.\n\nfree on iOS and Android.",
+      "alt": "A hand holds a bunch of brown-spotted bananas over a kitchen bin. Handwritten in marker: Banana bread never came. The bananas are circled in pen with the note: bought with a plan.",
+      "qa": {
+        "verdict": "pass",
+        "rounds": 3,
+        "read": "spotted bananas going in the bin; banana bread never came; they were bought with a plan",
+        "fixed": [
+          "the pen ring and its note sat on the dark bin and could not be read: swapped to the frame where the bananas are over the white plate",
+          "headline was over the 24-character limit for handwriting"
+        ]
+      },
+      "why": "Everyone has binned bananas they meant to bake with. The pen says what the person would: bought with a plan, banana bread never came. People search what to do with ripe bananas every week of the year.",
+      "app": "Add what you buy and iEatz lists recipes that are ready to cook now, with the minutes on each (the list from a kitchen with bananas in it included Banana Energy Bites, 15 mins).",
+      "photoClaim": "a hand holding a bunch of brown-spotted bananas over a paper plate inside an open kitchen bin, a frame of the team clip uploaded Nov 9",
+      "note": "Dec 17: Travis asked for strong Pinterest pins for this week. Built on what the numbers say: the one pin with real traction is the Nov 27 haul photo with pen marks (135 impressions, 12 clicks); every app-screenshot pin since shows 0 in Buffer. So: our own photos, handwriting, search-led titles. Suggested slot only.",
+      "markClaim": "the ring surrounds the bunch of brown-spotted bananas in the hand",
+      "bufferId": "6b24c85e1944729d88b0d8a9"
+    },
+    {
+      "id": "df2-pin",
+      "status": "planned",
+      "channel": "pinterest",
+      "format": "static",
+      "dueAt": "2026-12-19T12:10:00-08:00",
+      "file": "assets/pinterest/dec14/df2-pin-nachos-collage.png",
+      "renderBatchFile": "df2-pin-nachos-collage",
+      "url": "https://ieatzhealthy.com/",
+      "pillar": "Recipe/Food",
+      "topic": "Dinner from what's in the kitchen",
+      "cta": "app-value",
+      "hook": "promise",
+      "board": "Easy weeknight dinner ideas",
+      "boardServiceId": "1011339728762228746",
+      "title": "Easy dinners from what's already in your kitchen: sheet pan nachos and coconut curry",
+      "text": "two dinners made from what was already in the kitchen: sheet pan nachos with black beans and jalapenos, and a coconut curry with tofu.\n\ntell iEatz what you have and it writes the dinner, with calories and protein estimated. anything missing goes to Instacart.\n\nfree on iOS and Android.",
+      "alt": "Two taped photos on paper under the headline Dinner was already in the kitchen. Left: sheet pan nachos with black beans, jalapeno, tomatoes and guacamole, noted nachos count as dinner. Right: a stove with a pan of coconut curry, browned tofu and a bowl of grain, noted one can of coconut milk.",
+      "qa": {
+        "verdict": "pass",
+        "rounds": 1,
+        "read": "two real dinners, nachos and a coconut curry, that were already in the kitchen; tell iEatz what you have and it writes the dinner",
+        "fixed": []
+      },
+      "why": "Two real dinners from our own kitchen that did not need a shop: the food is the proof, and the handwritten notes say the thing people tell themselves (nachos count as dinner).",
+      "app": "Tell iEatz what is in your kitchen and it writes the dinner, with calories and protein estimated; anything missing goes to Instacart.",
+      "photoClaim": "sheet-pan nachos with black beans, jalapeno, cherry tomatoes and guacamole on a baking tray; a stove from above with a pan of red coconut curry, a tray of browned tofu and a bowl of grain",
+      "note": "Dec 17: Travis asked for strong Pinterest pins for this week. Built on what the numbers say: the one pin with real traction is the Nov 27 haul photo with pen marks (135 impressions, 12 clicks); every app-screenshot pin since shows 0 in Buffer. So: our own photos, handwriting, search-led titles. Suggested slot only.",
+      "bufferId": "6b24c86121cd8a987d5f376d"
+    },
+    {
+      "id": "df3-pin",
+      "status": "planned",
+      "channel": "pinterest",
+      "format": "static",
+      "dueAt": "2026-12-20T12:10:00-08:00",
+      "file": "assets/pinterest/dec14/df3-pin-plate-sharpie.png",
+      "renderBatchFile": "df3-pin-plate-sharpie",
+      "url": "https://ieatzhealthy.com/",
+      "pillar": "Grocery/Instacart",
+      "topic": "$86 of groceries, paper plate dinner",
+      "cta": "receipt-scan",
+      "hook": "problem",
+      "board": "Grocery list ideas",
+      "boardServiceId": "1011339728762228750",
+      "title": "Grocery haul but nothing for dinner: easy meals from what you just bought",
+      "text": "$86.63 at the store and dinner was scrambled eggs, a banana and a yogurt on a paper plate. the food was there. nobody decided what to do with it.\n\nadd what you bought to iEatz, or scan the receipt, and it shows what you can cook from it, with calories and protein estimated.\n\nfree on iOS and Android.",
+      "alt": "A paper plate on a stove with scrambled eggs, a banana and a strawberry yogurt cup. Handwritten in marker: $86 of food. Ate this. The eggs are circled and noted the main course; the yogurt is circled and noted dessert.",
+      "qa": {
+        "verdict": "pass",
+        "rounds": 3,
+        "read": "$86 of food and this plate is what got eaten: eggs as the main course, a yogurt as dessert",
+        "fixed": [
+          "marks were placed in the wrong coordinate space and landed off the food",
+          "a price ended a line and a word sat alone: headline reworded",
+          "the main-course note ran into the badge: badge moved left"
+        ]
+      },
+      "why": "The only pin of ours that has travelled was the Nov 27 grocery haul with pen marks on it (135 impressions, 12 clicks). This is the next frame of the same true story: $86 of groceries and dinner was eggs, a banana and a yogurt.",
+      "app": "Add what you bought, or import the receipt, and iEatz shows what you can cook from it with calories and protein estimated.",
+      "photoClaim": "a paper plate on a stove top with scrambled eggs, a banana and a strawberry yogurt cup, a frame of the team clip of Nov 1; the receipt for that trip totals $86.63",
+      "note": "Dec 17: Travis asked for strong Pinterest pins for this week. Built on what the numbers say: the one pin with real traction is the Nov 27 haul photo with pen marks (135 impressions, 12 clicks); every app-screenshot pin since shows 0 in Buffer. So: our own photos, handwriting, search-led titles. Suggested slot only.",
+      "markClaim": "the large ring surrounds the scrambled eggs (noted the main course); the small ring surrounds the strawberry yogurt cup (noted dessert)",
+      "bufferId": "6b24c8639ad967ec1ef47703"
+    }
+  ]
 }

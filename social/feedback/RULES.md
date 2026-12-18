@@ -669,7 +669,7 @@ Instagram's music library for our channel, and a reel's `metadata.instagram.audi
 (`audioId`, `title`, `displayArtist`, `duration`, `type: music`). Three finished reels sat for a
 week waiting on music, so the two reels drafted on Dec 15 went in with a track attached.
 
-**The rule (Claude's proposal until Travis confirms it).**
+**The rule (confirmed by Travis, Dec 17: "you wont need to use that 'needs music' tab any longer").**
 1. A new reel is drafted with a track attached through the API: `node social/feedback/buffer-api.js
    audio <words>` to find it, then `audio` in the create payload. The ledger row keeps `sound.picks`
    (F-012's gate still checks them) and records what was attached in `sound.attached`.
@@ -677,4 +677,26 @@ week waiting on music, so the two reels drafted on Dec 15 went in with a track a
 3. Claude cannot hear the track: picks are by title, artist and what has fitted before, and are
    never called trending unless they come from `audio --trending`. Travis hears it in Buffer's
    editor and swaps it there if it is wrong. That is still his go.
-4. Drafts Travis already has in hand are not changed to add a track unless he asks.
+4. The Needs Music tag and the 🎵 block are retired. On Dec 17 the three reel drafts still carrying
+   them (dc1r, dc2r, dc3r) were given a track through the API and had the block and tag removed.
+
+### F-031 · 2026-12-17 · Pinterest: our own photo with handwriting on it, not an app screenshot
+
+**Source.** Travis, Dec 17: "theres no pinterest posts added this week? can you get some strong ones
+loaded up to buffer?" Buffer's numbers for the 24 pins sent Nov 20 to Dec 15: one pin has real
+traction, the Nov 27 grocery haul photo with pen marks ("Nobody made a list.": 135 impressions, 12
+clicks). Every other pin shows 0 to 2 impressions, including all six app-screen pins (device, goal,
+bundle, receipt, ready-now) and both plain full-bleed food pins. (Buffer under-reports Pinterest, so
+the zeros may be late; the ranking is still one against twenty-three.)
+
+**The rule (Claude's reading of the numbers, not Travis's words).**
+1. The default pin is one of our own photos (the team's grocery runs, Travis's dinners) with
+   handwriting on it: the `sharpie` shell, or `collage` for two dinners. A phone on a card is not a
+   pin unless Travis asks for one.
+2. The title is what someone types into Pinterest ("what to do with ripe bananas", "grocery haul but
+   nothing for dinner"). The joke lives on the image; the title is for search.
+3. Marks in the `sharpie` shell are placed in its own 1080x1350 space, of which a 1000x1500 pin shows
+   x 90 to 990. Black pen needs a light or colourful surface under it: pick the frame accordingly.
+4. A pin is never skipped for a week because Instagram got the attention: the Sunday routine and
+   every weekly batch check both channels.
+Enforced by: this file at planning; the Sunday routine's queue check.

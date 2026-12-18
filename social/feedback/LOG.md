@@ -230,3 +230,11 @@ One entry per note or idea, newest last. Format:
 - Found: Buffer's API now reads Instagram's music library and sets a reel's track. Both new reels were drafted with a track attached (Sunset Circuit; Like A Star, instrumental), no 🎵 block, no Needs Music tag → F-030, proposed. The three older reel drafts (dc1r, dc2r, dc3r) were left as they are.
 - Buffer takes an Instagram carousel as type `post` with several images; `carousel` is refused.
 - Still true: these formats have no reach history. Rendered reels before them reached 13 to 46 against 127 to 1,155 for footage.
+
+## 2026-12-17 · Pinterest for the week of Dec 14; music on every reel draft
+- Travis: "theres no pinterest posts added this week? can you get some strong ones loaded up to buffer?" Fair: the Dec 15 batch was Instagram only. → F-031.
+- What the numbers say (Buffer, pins sent Nov 20 to Dec 15): only the Nov 27 haul photo with pen marks moved (135 impressions, 12 clicks, 1 reaction). All app-screen pins and plain bleed pins read 0 to 2.
+- Drafted three pins on that pattern, all our own photos: df1 "Banana bread never came." (spotted bananas over the bin, Fri Dec 18 12:10, Pantry meals); df2 "Dinner was already in the kitchen." (Travis's nachos and coconut curry as taped photos, Sat Dec 19 12:10, Easy weeknight dinner ideas); df3 "$86 of food. Ate this." (the paper-plate dinner, Sun Dec 20 12:10, Grocery list ideas, the winner's board).
+- Dropped: a fourth pin circling the receipt beside the haul; the receipt falls outside a 2:3 pin's crop of that photo.
+- Travis, Dec 17: "you can choose music on buffer now?" Yes: de1r went out that night with Sunset Circuit attached through the API (Buffer shows the track on the sent post). Then: "you wont need to use that 'needs music' tab any longer" → F-030 confirmed. The three older reel drafts got tracks through the API (dc1r Festival, instrumental, Sleeping Lion; dc2r Cookin, Jumbo; dc3r Sometimes, Otis McDonald), their 🎵 blocks and tags removed. Tracks are chosen by title and artist; Claude cannot hear them.
+- Ledger: de1r sent (https://www.instagram.com/reel/DhFBJJEBNaN/); dc4 and dc5 pins sent.
