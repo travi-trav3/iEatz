@@ -1,0 +1,65 @@
+# Verifies recipe landing pages are live after a push to main. Registered 2026-09-12.
+# Cloudflare Pages deploys main; this job polls each page's final URL until it
+# returns 200 with the right body (og:title present, JSON-LD parses), then
+# records a commit status "recipes/verify-live" on the deploy commit. The
+# pages pipeline in ieatz-social reads that status, so verification works
+# from environments that cannot reach the domain themselves.
+name: verify-recipes
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "recipes/**"
+      - "sitemap.xml"
+  workflow_dispatch:
+    inputs:
+      slugs:
+        description: "Comma-separated recipe slugs to verify (default: pages changed in the triggering commit)"
+        required: false
+        default: ""
+      probe_urls:
+        description: "Diagnostic: comma-separated URLs to fetch once and report (status, headers, title). Skips verification."
+        required: false
+        default: ""
+      cf_action:
+        description: "Cloudflare Pages: inspect (settings + recent deployments), deploy (new production deployment), set-production-branch (point production at main, then deploy), add-domain (add www.ieatzhealthy.com as a custom domain), or fix-dns (point the zone's www record at the project; needs DNS Edit on the token). Needs the CLOUDFLARE_API_TOKEN secret. Skips verification."
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+  statuses: write
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    # No marketplace actions: the repo's Actions policy may allow only
+    # first-party workflows, so the checkout is a plain git clone with the job
+    # token and Node comes preinstalled on the runner.
+    steps:
+      - name: Checkout
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git clone --depth 2 --branch "${GITHUB_REF_NAME}" "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" .
+          git checkout --quiet "${GITHUB_SHA}"
+          node --version
+      - name: Cloudflare Pages
+        if: ${{ github.event.inputs.cf_action != '' }}
+        env:
+          CF_ACTION: ${{ github.event.inputs.cf_action }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: node .github/scripts/cf-pages.js
+      - name: Verify live
+        if: ${{ github.event.inputs.cf_action == '' }}
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SLUGS: ${{ github.event.inputs.slugs }}
+          PROBE_URLS: ${{ github.event.inputs.probe_urls }}
+          ORIGIN: https://ieatzhealthy.com
+          TIMEOUT_MINUTES: "20"
+          INTERVAL_SECONDS: "30"
+        run: node .github/scripts/verify-live.js

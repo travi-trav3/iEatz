@@ -44,27 +44,77 @@ document,'script','https://connect.facebook.net/en_US/fbevents.js');
    consent mechanism and privacy policy are live. */
 fbq('dataProcessingOptions', ['LDU'], 0, 0);
 
+/* No automatic events. The only click event is AppStoreClick, fired below.
+   autoConfig=false stops the pixel from inventing its own button-click
+   (SubscribedButtonClick) and page-metadata events. */
+fbq('set', 'autoConfig', false, '766649737085123');
 fbq('init', '766649737085123');
 fbq('track', 'PageView');
 
-/* App Store CTA clicks. Every CTA is target="_blank", so this page stays
-   alive when the store opens and the beacons complete reliably. Fires both
-   the Meta AppStoreClick custom event and a Pinterest `lead` conversion. */
-document.addEventListener('click', function (e) {
-  var t = e.target;
-  if (!t || typeof t.closest !== 'function') return;
-  var a = t.closest('a[href*="apps.apple.com"]');
-  if (!a) return;
-  var placement = a.getAttribute('data-cta') || 'unlabeled';
+/* Store CTA clicks (App Store, Google Play, and the store-agnostic buttons).
+   A store CTA is an <a> with data-store="ios" | "android" | "auto"; the
+   href is not consulted because the AppsFlyer Smart Script points every one
+   of them at the OneLink. Links that still carry a bare store URL without
+   data-store are matched by href as a safety net. Fires the Meta
+   AppStoreClick custom event (name kept so existing custom conversions keep
+   matching), the Meta standard Lead event (so ad sets can optimize on store
+   clicks), and a Pinterest `lead`.
+   Counted once per visit, so one visitor is one conversion: a tap, a trip
+   to the store and back, and a second tap within 30 minutes send nothing
+   more. A page reload, or a tap 30+ minutes later, counts again.
+   Fired from the tap itself (a primary-button pointerdown followed by a
+   pointerup within 10px, so a scroll that starts on a CTA does not count)
+   and from click; the window dedupes the pair, and click alone covers
+   keyboard activation. */
+var STORE_CLICK_WINDOW_MS = 30 * 60 * 1000, lastStoreClickAt = 0, pdStart = null;
+function storeLink(t) {
+  return t && typeof t.closest === 'function'
+    ? t.closest('a[data-store], a[href*="apps.apple.com"], a[href*="play.google.com"], a[href*="onelink"]') : null;
+}
+/* store=app_store|google_play|onelink, same values as before. ios/android
+   come straight from data-store. A store-agnostic button (data-store="auto")
+   is labeled by the device class the phone script above sets on <html>, and
+   "onelink" on desktop, which is where its click actually went before. */
+function storeOf(a) {
+  var ds = a.getAttribute('data-store'), h = document.documentElement.classList;
+  if (ds === 'android') return 'google_play';
+  if (ds === 'ios') return 'app_store';
+  if (ds === 'auto') return h.contains('is-android') ? 'google_play' : h.contains('is-ios') ? 'app_store' : 'onelink';
+  return a.href.indexOf('play.google.com') > -1 ? 'google_play'
+    : a.href.indexOf('apps.apple.com') > -1 ? 'app_store' : 'onelink';
+}
+function fireStoreClick(a) {
+  var now = Date.now();
+  if (now - lastStoreClickAt < STORE_CLICK_WINDOW_MS) return;
+  lastStoreClickAt = now;
+  var store = storeOf(a);
+  var placement = a.getAttribute('data-cta') || a.getAttribute('data-cta-position') || 'unlabeled';
   if (typeof window.fbq === 'function') {
-    fbq('trackCustom', 'AppStoreClick', { placement: placement, page: location.pathname });
+    fbq('trackCustom', 'AppStoreClick', { placement: placement, store: store, page: location.pathname });
+    fbq('track', 'Lead', { placement: placement, store: store, page: location.pathname });
   }
   if (typeof window.pintrk === 'function') {
     pintrk('track', 'lead', {
-      event_id: 'appstore-' + placement + '-' + Date.now() + '-' + Math.random().toString(36).slice(2, 8),
-      lead_type: 'App Store Download'
+      event_id: store + '-' + placement + '-' + now + '-' + Math.random().toString(36).slice(2, 8),
+      lead_type: store === 'google_play' ? 'Google Play Download'
+        : store === 'onelink' ? 'App Download' : 'App Store Download'
     });
   }
+}
+document.addEventListener('pointerdown', function (e) {
+  var a = e.isPrimary && e.button === 0 ? storeLink(e.target) : null;
+  pdStart = a ? { a: a, x: e.clientX, y: e.clientY } : null;
+}, true);
+document.addEventListener('pointercancel', function () { pdStart = null; }, true);
+document.addEventListener('pointerup', function (e) {
+  if (!pdStart) return;
+  var s = pdStart; pdStart = null;
+  if (Math.abs(e.clientX - s.x) + Math.abs(e.clientY - s.y) > 10) return;
+  fireStoreClick(s.a);
+}, true);
+document.addEventListener('click', function (e) {
+  var a = storeLink(e.target);
+  if (a) fireStoreClick(a);
 }, true);
 </script>
 <noscript><img height="1" width="1" style="display:none" alt=""
@@ -94,6 +144,73 @@ pintrk('track', 'pagevisit', {
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-12ZB2TGF7R');
+</script>
+
+<script async src="https://onelinksmartscript.appsflyer.com/onelink-smart-script-latest.js" id="af-smart-script"></script>
+<script>
+(function () {
+  var android = /Android/i.test(navigator.userAgent);
+  if (android) document.documentElement.classList.add('is-android');
+  var domReady = false, applied = false;
+
+  /* Fallback, the pre-OneLink behavior: on Android a text CTA marked
+     data-store="ios" goes to Google Play; badge links hold an <img> and keep
+     their own store. The Play URL comes from the page's own Play link so
+     campaign tags stay consistent. Runs first on DOM ready, so if the
+     OneLink never arrives this is the end state. */
+  function androidFallback() {
+    if (!android) return;
+    var play = document.querySelector('a[data-store="android"]');
+    var href = play ? play.href : 'https://play.google.com/store/apps/details?id=com.ieatzhealthy.fridgetotable';
+    var links = document.querySelectorAll('a[data-store="ios"]');
+    for (var i = 0; i < links.length; i++) {
+      if (!links[i].querySelector('img')) links[i].href = href;
+    }
+  }
+
+  function oneLinkURL() {
+    var af = window.AF_SMART_SCRIPT;
+    if (!af || typeof af.generateOneLinkURL !== 'function') return null;
+    try {
+      var result = af.generateOneLinkURL({
+        oneLinkURL: 'https://ieatz.onelink.me/paiG',
+        afParameters: {
+          mediaSource: {
+            keys: ['utm_source'],
+            overrideValues: { facebook: 'meta_web', instagram: 'meta_web' },
+            defaultValue: 'website'
+          },
+          campaign: { keys: ['utm_campaign'], defaultValue: 'lp_direct' },
+          channel:  { keys: ['utm_medium'] },
+          adSet:    { keys: ['utm_term'] },
+          ad:       { keys: ['utm_content'] }
+        }
+      });
+      return result && result.clickURL ? String(result.clickURL) : null;
+    } catch (e) {
+      return null;
+    }
+  }
+
+  /* Runs on DOM ready and on script load; whichever comes second does the
+     work, so the result is the same regardless of load order. */
+  function applyOneLink() {
+    if (applied || !domReady) return;
+    var url = oneLinkURL();
+    if (!url) return;
+    var links = document.querySelectorAll('a[data-store]');
+    for (var i = 0; i < links.length; i++) links[i].href = url;
+    applied = true;
+  }
+
+  document.addEventListener('DOMContentLoaded', function () {
+    domReady = true;
+    androidFallback();
+    applyOneLink();
+  });
+  var s = document.getElementById('af-smart-script');
+  if (s) s.addEventListener('load', applyOneLink);
+})();
 </script>
 </head>
 <body>
@@ -179,6 +296,7 @@ pintrk('track', 'pagevisit', {
 </div>
 <div style="margin-top:40px;display:flex;flex-wrap:wrap;align-items:center;gap:16px">
 <a href="https://apps.apple.com/us/app/id6475559706?mt=8" data-store="ios" data-cta="bridge" onclick="track('app_store_click',{cta_position:'bridge',platform:'ios'})" style="display:inline-block;text-decoration:none;line-height:0"><img src="/assets/app-store-badge.png" alt="Download on the App Store" style="height:54px;display:block"></a>
+<a href="https://play.google.com/store/apps/details?id=com.ieatzhealthy.fridgetotable&amp;referrer=utm_source%3Dpinterest%26utm_campaign%3Dpin-lp" data-store="android" data-cta="bridge" onclick="track('app_store_click',{cta_position:'bridge',platform:'android'})" class="cta-play" style="display:inline-flex;align-items:center;gap:10px;height:54px;padding:0 22px;background:#0A0F0C;color:#FFFFFF;border-radius:10px;text-decoration:none"><span style="font-size:20px;line-height:1">&#9654;</span><span style="display:flex;flex-direction:column;line-height:1.1"><span style="font-size:9px;letter-spacing:0.12em;text-transform:uppercase;opacity:0.85">Get it on</span><span style="font-size:18px;font-weight:600;letter-spacing:-0.01em">Google Play</span></span></a>
 </div>
 </div>
 </section>
@@ -311,7 +429,7 @@ pintrk('track', 'pagevisit', {
 <p style="font-family:'Instrument Serif',Georgia,serif;font-size:clamp(28px,3.4vw,44px);line-height:1.08;letter-spacing:-0.014em;color:#F5F2EA;margin:0;max-width:22ch;text-wrap:balance">Three things you already have. That is the whole input.</p>
 <div style="display:flex;flex-wrap:wrap;align-items:center;gap:16px;margin-top:28px">
 <a href="https://apps.apple.com/us/app/id6475559706?mt=8" data-store="ios" data-cta="photo_break" onclick="track('app_store_click',{cta_position:'photo_break',platform:'ios'})" class="cta-light" style="display:inline-flex;align-items:center;gap:9px;background:#F5F2EA;color:#0E4A2A;font-weight:600;font-size:17px;padding:16px 28px;border-radius:999px;text-decoration:none">Get the free app<span>&rarr;</span></a>
-<span style="font-size:15px;color:#E6F4EC;opacity:0.85">Free to try.</span>
+<span style="font-size:15px;color:#E6F4EC;opacity:0.85">iOS and Android. Free to try.</span>
 </div>
 </div>
 </section>
@@ -534,12 +652,12 @@ pintrk('track', 'pagevisit', {
 <a href="https://ieatzhealthy.com/recipes/" class="link-card" style="display:block;background:#FFFFFF;border:1px solid rgba(10,15,12,0.06);border-radius:20px;padding:24px;text-decoration:none;box-shadow:0 1px 2px rgba(14,74,42,.04)">
 <span style="display:block;width:26px;height:2px;border-radius:2px;background:var(--accent)"></span>
 <span style="display:block;font-family:'Instrument Serif',Georgia,serif;font-size:24px;line-height:1.14;letter-spacing:-0.012em;color:#0A0F0C;margin-top:16px">All recipes</span>
-<span style="display:block;font-size:13px;color:#9CA29F;margin-top:10px">Every page, complete and free</span>
+<span style="display:block;font-size:13px;color:#9CA29F;margin-top:10px">The hub</span>
 </a>
-<a href="https://ieatzhealthy.com/" class="link-card" style="display:block;background:#FFFFFF;border:1px solid rgba(10,15,12,0.06);border-radius:20px;padding:24px;text-decoration:none;box-shadow:0 1px 2px rgba(14,74,42,.04)">
+<a href="https://ieatzhealthy.com/recipes/high-protein-dinners-kids-actually-eat/" class="link-card" style="display:block;background:#FFFFFF;border:1px solid rgba(10,15,12,0.06);border-radius:20px;padding:24px;text-decoration:none;box-shadow:0 1px 2px rgba(14,74,42,.04)">
 <span style="display:block;width:26px;height:2px;border-radius:2px;background:var(--accent)"></span>
-<span style="display:block;font-family:'Instrument Serif',Georgia,serif;font-size:24px;line-height:1.14;letter-spacing:-0.012em;color:#0A0F0C;margin-top:16px">iEatz Healthy</span>
-<span style="display:block;font-size:13px;color:#9CA29F;margin-top:10px">The app that starts from your kitchen</span>
+<span style="display:block;font-family:'Instrument Serif',Georgia,serif;font-size:24px;line-height:1.14;letter-spacing:-0.012em;color:#0A0F0C;margin-top:16px">High protein dinners kids will actually eat</span>
+<span style="display:block;font-size:13px;color:#9CA29F;margin-top:10px">4 recipes</span>
 </a>
 </div>
 </section>
@@ -556,6 +674,7 @@ pintrk('track', 'pagevisit', {
 </div>
 <div style="display:flex;flex-wrap:wrap;gap:14px;align-items:center">
 <a href="https://apps.apple.com/us/app/id6475559706?mt=8" data-store="ios" data-cta="footer" onclick="track('app_store_click',{cta_position:'footer',platform:'ios'})" style="display:inline-block;text-decoration:none;line-height:0"><img src="/assets/app-store-badge.png" alt="Download on the App Store" style="height:54px;display:block"></a>
+<a href="https://play.google.com/store/apps/details?id=com.ieatzhealthy.fridgetotable&amp;referrer=utm_source%3Dpinterest%26utm_campaign%3Dpin-lp" data-store="android" data-cta="footer" onclick="track('app_store_click',{cta_position:'footer',platform:'android'})" class="cta-play" style="display:inline-flex;align-items:center;gap:10px;height:54px;padding:0 22px;background:#0A0F0C;color:#FFFFFF;border-radius:10px;text-decoration:none"><span style="font-size:20px;line-height:1">&#9654;</span><span style="display:flex;flex-direction:column;line-height:1.1"><span style="font-size:9px;letter-spacing:0.12em;text-transform:uppercase;opacity:0.85">Get it on</span><span style="font-size:18px;font-weight:600;letter-spacing:-0.01em">Google Play</span></span></a>
 </div>
 </div>
 </section>
@@ -563,7 +682,7 @@ pintrk('track', 'pagevisit', {
 <footer style="max-width:1140px;margin:0 auto;padding:44px 28px 96px;display:grid;gap:18px">
 <div style="display:flex;align-items:center;gap:10px"><span style="width:22px;height:22px;display:block;color:#1F8B4C" aria-hidden="true"><svg viewBox="0 0 38.25 58.486" fill="none" aria-hidden="true" style="width:100%;height:100%;display:block"><path d="M 0 5.03 C 0 2.252 2.252 0 5.03 0 L 33.22 0 C 35.998 0 38.25 2.252 38.25 5.03 L 38.25 20.119 L 0 20.119 L 0 5.03 Z" fill="currentColor"></path><path d="M 0 49.83 C 0 52.608 2.252 54.86 5.03 54.86 L 33.22 54.86 C 35.998 54.86 38.25 52.608 38.25 49.83 L 38.25 22.81 L 0 22.81 L 0 49.83 Z" fill="currentColor"></path><path d="M 6.083 6.2 C 6.083 5.489 6.659 4.913 7.369 4.913 C 8.08 4.913 8.656 5.489 8.656 6.2 L 8.656 16.259 C 8.656 16.97 8.08 17.546 7.369 17.546 C 6.659 17.546 6.083 16.97 6.083 16.259 L 6.083 6.2 Z" fill="currentColor"></path><path d="M 6.083 26.787 C 6.083 26.076 6.659 25.5 7.369 25.5 C 8.08 25.5 8.656 26.076 8.656 26.787 L 8.656 36.846 C 8.656 37.557 8.08 38.133 7.369 38.133 C 6.659 38.133 6.083 37.557 6.083 36.846 L 6.083 26.787 Z" fill="currentColor"></path><path d="M 5.264 54.86 L 10.878 54.86 L 9.892 57.771 C 9.748 58.199 9.347 58.486 8.895 58.486 L 7.2 58.486 C 6.743 58.486 6.338 58.192 6.198 57.757 L 5.264 54.86 Z" fill="currentColor"></path><path d="M 27.489 54.86 L 33.103 54.86 L 32.117 57.771 C 31.972 58.199 31.571 58.486 31.12 58.486 L 29.425 58.486 C 28.968 58.486 28.563 58.192 28.423 57.757 L 27.489 54.86 Z" fill="currentColor"></path></svg></span><span style="font-weight:600;font-size:15px;color:#0A0F0C">iEatz Healthy</span></div>
 <p style="font-size:14px;line-height:1.6;color:#9CA29F;margin:0;max-width:70ch">Recipes on this page are developed with the iEatz recipe engine and edited by a person before publishing. Times, servings and protein figures are tested against the written method.</p>
-<div style="display:flex;flex-wrap:wrap;gap:18px;font-size:14px"><a href="https://ieatzhealthy.com/recipes/" class="foot-link" style="color:#5C625E;text-decoration:none">All recipes</a><a href="https://ieatzhealthy.com/" class="foot-link" style="color:#5C625E;text-decoration:none">iEatz Healthy</a><a href="https://apps.apple.com/us/app/id6475559706?mt=8" data-store="ios" data-cta="footer_link" class="foot-link" style="color:#5C625E;text-decoration:none">App Store</a></div>
+<div style="display:flex;flex-wrap:wrap;gap:18px;font-size:14px"><a href="https://ieatzhealthy.com/recipes/" class="foot-link" style="color:#5C625E;text-decoration:none">All recipes</a><a href="https://ieatzhealthy.com/" class="foot-link" style="color:#5C625E;text-decoration:none">iEatz Healthy</a><a href="https://apps.apple.com/us/app/id6475559706?mt=8" data-store="ios" data-cta="footer_link" class="foot-link" style="color:#5C625E;text-decoration:none">App Store</a><a href="https://play.google.com/store/apps/details?id=com.ieatzhealthy.fridgetotable&amp;referrer=utm_source%3Dpinterest%26utm_campaign%3Dpin-lp" data-store="android" class="foot-link" style="color:#5C625E;text-decoration:none">Google Play</a></div>
 </footer>
 
 <div id="sticky-cta" style="display:none;position:fixed;left:0;right:0;bottom:0;z-index:45;background:rgba(245,242,234,0.97);border-top:1px solid rgba(10,15,12,0.08);box-shadow:0 -8px 24px rgba(14,74,42,.10);padding:12px 20px;align-items:center;justify-content:space-between;gap:16px">

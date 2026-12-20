@@ -3,12 +3,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>iEatz Healthy | Fridge to Table: AI Recipes</title>
-<meta name="description" content="Tell iEatz what's in your kitchen and get healthy meals back in seconds. Available on the App Store as Fridge to Table: AI Recipes.">
+<meta name="description" content="Tell iEatz what's in your kitchen and get healthy meals back in seconds. Available on the App Store as Fridge to Table: AI Recipes, and on Google Play.">
 
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:ital,wght@0,300..800;1,300..800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:ital,wght@0,300..800;1,300..800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono&display=swap">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
 <style>/* ==========================================================================
    iEatz Healthy — Design System Tokens
@@ -414,7 +414,7 @@ a:hover{color:var(--brand-green)}
 
 /* ----- Nav ----- */
 .nav{position:sticky;top:0;z-index:50;background:rgba(245,242,234,0.86);backdrop-filter:saturate(180%) blur(14px);-webkit-backdrop-filter:saturate(180%) blur(14px);border-bottom:1px solid rgba(10,15,12,0.06)}
-.nav-inner{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;padding-top:18px;padding-bottom:18px}
 .brand{display:inline-flex;align-items:center;gap:12px;font-family:var(--font-sans);font-weight:600;font-size:18px;letter-spacing:-0.01em;color:var(--ink-1)}
 .brand:hover{color:var(--ink-1)}
 .brand .mark{width:22px;height:auto;color:var(--brand-green)}
@@ -459,16 +459,6 @@ a:hover{color:var(--brand-green)}
 .hero-fine{margin-top:16px;font-size:14px;color:var(--ink-4);display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .hero-fine .dot{width:4px;height:4px;border-radius:999px;background:var(--ink-5);flex:none}
 
-.hero-photo{position:relative;aspect-ratio:4/5;border-radius:24px;background:var(--ie-green-light)}
-.hero-photo img{width:100%;height:100%;object-fit:cover;border-radius:24px;box-shadow:var(--shadow-lg);display:block}
-.hero-photo .pill{position:absolute;bottom:24px;left:24px;display:inline-flex;align-items:center;gap:10px;padding:12px 18px;background:rgba(245,242,234,0.94);backdrop-filter:blur(8px);border-radius:999px;font-size:14px;font-weight:600;color:var(--ink-1)}
-.hero-photo .pill .ind{width:8px;height:8px;border-radius:999px;background:var(--brand-green);box-shadow:0 0 0 4px rgba(31,139,76,0.18)}
-.hero-photo .recipe-card{position:absolute;bottom:-32px;right:-32px;width:268px;background:var(--white);border-radius:20px;padding:20px 22px 22px;box-shadow:var(--shadow-lg);border:1px solid rgba(10,15,12,0.04)}
-.hero-photo .recipe-card .ingredients{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
-.hero-photo .recipe-card .ingr{font-size:12px;font-weight:500;padding:5px 10px;border-radius:999px;background:var(--ie-green-light);color:var(--ie-green-dark);letter-spacing:0.02em}
-.hero-photo .recipe-card .rname{font-family:var(--font-serif);font-size:21px;line-height:1.12;letter-spacing:-0.01em;color:var(--ink-1);margin:4px 0 10px;text-wrap:balance}
-.hero-photo .recipe-card .meta{font-size:12px;color:var(--ink-4);letter-spacing:0.06em;text-transform:uppercase;font-weight:600}
-@media (max-width:980px){.hero-photo .recipe-card{right:-12px;bottom:-24px;width:236px}}
 
 @media (max-width:720px){.hero{padding:44px 0 96px}.hero .sub{font-size:19px;margin-top:22px}.hero-ctas{margin-top:28px;gap:16px 24px}.hero h1{margin-top:18px}}
 
@@ -658,10 +648,9 @@ a:hover{color:var(--brand-green)}
 /* ===========================================================
    STICKY MOBILE CTA
    =========================================================== */
-.sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:60;display:none;align-items:center;justify-content:space-between;gap:14px;padding:12px 18px;background:rgba(245,242,234,0.96);backdrop-filter:saturate(180%) blur(14px);-webkit-backdrop-filter:saturate(180%) blur(14px);border-top:1px solid rgba(10,15,12,0.08);box-shadow:0 -6px 24px rgba(14,74,42,0.10);transform:translateY(115%);transition:transform 240ms ease}
+.sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:60;display:none;align-items:center;justify-content:center;gap:14px;padding:12px 18px;background:rgba(245,242,234,0.96);backdrop-filter:saturate(180%) blur(14px);-webkit-backdrop-filter:saturate(180%) blur(14px);border-top:1px solid rgba(10,15,12,0.08);box-shadow:0 -6px 24px rgba(14,74,42,0.10);transform:translateY(115%);transition:transform 240ms ease}
 .sticky-cta.on{transform:none}
-.sticky-cta .as-badge{height:44px}
-.sticky-cta .btn{padding:14px 22px}
+.sticky-cta .btn{padding:14px 22px;flex:1;max-width:520px;justify-content:center}
 @media (max-width:900px){.sticky-cta{display:flex}body{padding-bottom:80px}}
 
 /* ===========================================================
@@ -744,7 +733,7 @@ footer{background:var(--ink-1);color:var(--paper);padding:80px 0 56px}
   }
   .nav-inner {
     display: flex; align-items: center; justify-content: space-between;
-    padding: 18px 0;
+    padding-top: 18px; padding-bottom: 18px; /* sides come from .wrap */
   }
   .brand {
     display: inline-flex; align-items: center; gap: 12px;
@@ -760,6 +749,12 @@ footer{background:var(--ink-1);color:var(--paper);padding:80px 0 56px}
   }
   .nav-links a:hover { color: var(--ink-1); }
   @media (max-width: 820px) { .nav-links a:not(.btn) { display: none; } }
+  /* Phones: the header keeps one store badge, the visitor's own */
+  @media (max-width: 820px) {
+    .nav-links .as-badge[data-store="ios"] { display: inline-block; height: 40px; }
+    html.is-android .nav-links .as-badge[data-store="ios"] { display: none; }
+    html.is-android .nav-links .as-badge[data-store="android"] { display: inline-block; height: 40px; }
+  }
 
   /* ----- Buttons ----- */
   .btn {
@@ -828,94 +823,100 @@ footer{background:var(--ink-1);color:var(--paper);padding:80px 0 56px}
     margin: 32px 0 0; max-width: 540px;
   }
   .hero-ctas { margin-top: 44px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; }
+  /* Hero button names the store for Android visitors (it already links there) */
+  .cta-lbl-android { display: none; }
+  html.is-android .cta-lbl { display: none; }
+  html.is-android .cta-lbl-android { display: inline; }
   .hero-fine {
     margin-top: 18px; font-size: 14px; color: var(--ink-4);
     display: flex; align-items: center; gap: 10px;
   }
   .hero-fine .dot { width: 4px; height: 4px; border-radius: 999px; background: var(--ink-5); }
+  .hero-fine a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+  .hero-fine a:hover { color: var(--ink-1); }
 
-  .hero-photo {
-    position: relative; aspect-ratio: 4 / 5;
-    border-radius: 24px;
-    background: var(--ie-green-light);
-  }
-  .hero-photo img {
-    width: 100%; height: 100%; object-fit: cover;
-    border-radius: 24px;
+  /* Hero visual · text thread: the full fridge, the excuse, and the dinner
+     iEatz makes from it. Text inside the photo is sized in cqw (1cqw = 1% of
+     the frame's width) so it scales with the frame like the 1080x1350 source
+     design: 62px on that canvas = 5.74cqw. The recipe card overhangs the
+     frame's right edge on wide screens and tucks under it on phones. */
+  /* The card starts at 57% of the frame (clear of the caption) and is at least
+     256px wide; on narrow desktop columns the frame shrinks so the card still
+     fits inside the column plus the page gutter. */
+  .hero-visual { position: relative; width: min(460px, 85%, calc((100% + 40px - 256px) / 0.57)); }
+  @media (max-width: 980px) { .hero-visual { width: min(460px, 82%); } }
+  .hv-photo {
+    position: relative; aspect-ratio: 4 / 5; overflow: hidden;
+    border-radius: 28px; background: #111;
     box-shadow: var(--shadow-lg);
-    display: block;
+    container-type: inline-size;
+  }
+  .hv-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+  .hv-photo::after {
+    content: ""; position: absolute; inset: 0;
+    background: linear-gradient(180deg, rgba(0,0,0,0.45) 0%, rgba(0,0,0,0) 34%, rgba(0,0,0,0) 62%, rgba(0,0,0,0.72) 100%);
+  }
+  .hv-thread {
+    position: absolute; z-index: 1; left: 5.19cqw; right: 5.19cqw; top: 4.81cqw;
+    display: flex; flex-direction: column; gap: 1.85cqw;
+    font-family: -apple-system, BlinkMacSystemFont, var(--font-sans);
+  }
+  .hv-time { align-self: center; font-size: 2.78cqw; color: #FFFFFF; text-shadow: 0 1px 8px rgba(0,0,0,0.6); }
+  .hv-bubble {
+    margin: 0; white-space: nowrap;
+    font-size: 5.74cqw; line-height: 1.15;
+    padding: 2.22cqw 3.52cqw; border-radius: 4.26cqw;
+    box-shadow: 0 0.74cqw 2.78cqw rgba(0,0,0,0.22);
+  }
+  .hv-them { align-self: flex-start; background: #E9E9EB; color: #0A0F0C; border-bottom-left-radius: 1.3cqw; }
+  .hv-me { align-self: flex-end; background: #0A84FF; color: #FFFFFF; border-bottom-right-radius: 1.3cqw; }
+  .hv-caption {
+    position: absolute; z-index: 1; left: 5.56cqw; bottom: 5.93cqw; width: 55.6cqw; margin: 0;
+    font-family: var(--font-sans); font-weight: 700;
+    font-size: 5.56cqw; line-height: 1.06; letter-spacing: -0.02em;
+    color: #FFFFFF; text-shadow: 0 0.19cqw 1.67cqw rgba(0,0,0,0.45);
   }
 
-  .hero-photo .pill {
-    position: absolute; bottom: 24px; left: 24px;
-    display: inline-flex; align-items: center; gap: 10px;
-    padding: 12px 18px;
-    background: rgba(245,242,234,0.94);
-    backdrop-filter: blur(8px);
-    border-radius: 999px;
-    font-size: 14px; font-weight: 600;
-    color: var(--ink-1);
+  .hv-card {
+    position: absolute; z-index: 2; left: 57%; top: 64.7%;
+    width: max(256px, 60.9%);
+    display: flex; flex-direction: column; gap: 12px;
+    padding: 16px; background: var(--white); border-radius: 24px;
+    box-shadow: 0 4px 12px rgba(14,74,42,.08), 0 16px 40px rgba(14,74,42,.14), 0 32px 72px rgba(14,74,42,.08);
+    font-family: 'Plus Jakarta Sans', var(--font-sans); color: var(--ie-ink);
+    text-decoration: none;
+    transition: transform 140ms ease;
   }
-  .hero-photo .pill .ind {
-    width: 8px; height: 8px; border-radius: 999px;
-    background: var(--brand-green);
-    box-shadow: 0 0 0 4px rgba(31,139,76,0.18);
+  .hv-card:hover { transform: translateY(-2px); }
+  .hv-card-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: 11px; }
+  .hv-tag { display: flex; align-items: center; gap: 6px; white-space: nowrap; font-weight: 700; letter-spacing: 0.04em; color: var(--brand-green); }
+  .hv-mins { white-space: nowrap; font-weight: 600; color: #6B716D; }
+  .hv-title { font-weight: 800; font-size: 20px; line-height: 1.18; letter-spacing: -0.01em; text-wrap: balance; }
+  .hv-chips { display: flex; flex-wrap: wrap; gap: 5px; }
+  .hv-chips > span {
+    display: flex; align-items: center; gap: 4px;
+    background: #E3F2E8; color: var(--ie-green-dark);
+    font-weight: 600; font-size: 11px; padding: 4px 9px; border-radius: 999px;
   }
-
-  /* Floating "card" of generated dinner — overlaps bottom-right edge */
-  .hero-photo .recipe-card {
-    position: absolute; bottom: -32px; right: -32px;
-    width: 268px;
-    background: var(--white);
-    border-radius: 20px;
-    padding: 20px 22px 22px;
-    box-shadow: var(--shadow-lg);
-    border: 1px solid rgba(10,15,12,0.04);
+  .hv-macros { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
+  .hv-macros > span {
+    display: flex; flex-direction: column; align-items: center; gap: 2px;
+    padding: 8px 0; background: #F1FCF3; border-radius: 10px;
+    font-weight: 500; font-size: 10px; color: #6B716D;
   }
-  .hero-photo .recipe-card .ingredients {
-    display: flex; flex-wrap: wrap; gap: 6px;
-    margin-bottom: 12px;
+  .hv-macros b { font-weight: 700; font-size: 15px; color: var(--ie-ink); }
+  .hv-go {
+    display: flex; align-items: center; justify-content: center; gap: 8px;
+    background: var(--ie-green-dark); color: #FFFFFF;
+    font-weight: 700; font-size: 15px; padding: 13px 0; border-radius: 14px;
+    transition: background 120ms ease;
   }
-  .hero-photo .recipe-card .ingr {
-    font-size: 12px; font-weight: 500;
-    padding: 5px 10px; border-radius: 999px;
-    background: var(--ie-green-light);
-    color: var(--ie-green-dark);
-    letter-spacing: 0.02em;
+  .hv-card:hover .hv-go { background: var(--brand-green); }
+  @media (max-width: 560px) {
+    .hero-visual { width: 100%; }
+    .hv-caption { bottom: 16cqw; }
+    .hv-card { position: relative; left: auto; top: auto; width: min(300px, 88%); margin: -44px 0 0 auto; }
   }
-  .hero-photo .recipe-card .rname {
-    font-family: var(--font-serif);
-    font-size: 21px;
-    line-height: 1.12;
-    letter-spacing: -0.01em;
-    color: var(--ink-1);
-    margin: 4px 0 10px;
-    text-wrap: balance;
-  }
-  .hero-photo .recipe-card .meta {
-    font-size: 12px; color: var(--ink-4);
-    letter-spacing: 0.06em; text-transform: uppercase;
-    font-weight: 600;
-  }
-
-  .hero-photo .stat-tag {
-    position: absolute; left: -28px; top: 48px;
-    background: var(--ie-green-dark);
-    color: var(--paper);
-    border-radius: 14px;
-    padding: 14px 20px;
-    box-shadow: var(--shadow-md);
-    font-family: var(--font-sans);
-  }
-  .stat-tag .num {
-    font-family: var(--font-serif);
-    font-style: italic; font-size: 40px;
-    line-height: 1.05;
-    letter-spacing: -0.02em;
-    color: #9FE4B3;
-    padding-right: 4px;
-  }
-  .stat-tag .lbl { font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; margin-top: 8px; opacity: 0.85; font-weight: 600; }
 
   /* Background accent — concentric arcs (subtle) */
   .arcs {
@@ -2260,18 +2261,52 @@ footer{background:var(--ink-1);color:var(--paper);padding:80px 0 56px}
   @media (max-width: 1180px) { .obj-item--shot { grid-template-columns: 1fr 1.1fr 250px; gap: 36px; } }
   @media (max-width: 820px)  { .obj-item--shot { grid-template-columns: 1fr; } }
 </style>
+<!-- Store-agnostic buttons ("Get the app free" etc., data-store="auto") link
+     to the onelink.to redirect, which covers desktop and anything we can't
+     identify. On a phone we skip that hop and link straight to its store.
+     The device also tags <html> (is-android / is-ios): the sticky bar and
+     hero label switch to Google Play, and the click tracker below uses the
+     class to label the store. Store badges carry data-store="ios"/"android"
+     and always keep their own store.
+     This is the fallback only: when the AppsFlyer Smart Script (further
+     down) produces a OneLink, every data-store link is pointed at it after
+     this runs, and OneLink routes the device to its store itself. -->
+<script>
+(function () {
+  var ua = navigator.userAgent;
+  var android = /Android/i.test(ua);
+  var ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  if (!android && !ios) return;
+  document.documentElement.classList.add(android ? 'is-android' : 'is-ios');
+  var url = android
+    ? 'https://play.google.com/store/apps/details?id=com.ieatzhealthy.fridgetotable&utm_source=ieatzhealthy.com&utm_campaign=landing_page'
+    : 'https://apps.apple.com/us/app/ai-recipe-generator-by-ieatz/id6475559706';
+  document.addEventListener('DOMContentLoaded', function () {
+    var links = document.querySelectorAll('a[data-store="auto"]');
+    for (var i = 0; i < links.length; i++) links[i].href = url;
+  });
+})();
+</script>
+
 <!-- ==========================================================================
      Meta Pixel — iEatz Healthy
      Dataset 766649737085123 ("iEatzHealthy's Pixel", Business Mgr 106110620475071)
 
      Fires:
        PageView       on every page load
-       AppStoreClick  on any App Store CTA, with the placement label from the
-                      link's data-cta attribute, so we can see which of the
-                      nine CTAs actually earns the tap.
+       AppStoreClick  on any store CTA (an <a> carrying data-store), with the
+                      placement label from the link's data-cta (or
+                      data-cta-position) attribute and
+                      store=app_store|google_play|onelink, so we can see
+                      which CTA and which store actually earns the tap.
+                      The store comes from data-store, not the href: the
+                      AppsFlyer Smart Script rewrites every href to the
+                      OneLink, so the URL no longer says which store.
+                      Once per visit: repeat taps within 30 minutes of the
+                      counted one don't fire again.
 
      To carry this into the redesign: copy this whole block into <head>, and
-     keep data-cta="..." on every App Store link.
+     keep data-cta="..." on every store link.
      ========================================================================== -->
 
 <meta name="facebook-domain-verification" content="4vsll065anwfckfjcq90owsoxcprqg" />
@@ -2289,27 +2324,77 @@ document,'script','https://connect.facebook.net/en_US/fbevents.js');
    consent mechanism and privacy policy are live. */
 fbq('dataProcessingOptions', ['LDU'], 0, 0);
 
+/* No automatic events. The only click event is AppStoreClick, fired below.
+   autoConfig=false stops the pixel from inventing its own button-click
+   (SubscribedButtonClick) and page-metadata events. */
+fbq('set', 'autoConfig', false, '766649737085123');
 fbq('init', '766649737085123');
 fbq('track', 'PageView');
 
-/* App Store CTA clicks. Every CTA is target="_blank", so this page stays
-   alive when the store opens and the beacons complete reliably. Fires both
-   the Meta AppStoreClick custom event and a Pinterest `lead` conversion. */
-document.addEventListener('click', function (e) {
-  var t = e.target;
-  if (!t || typeof t.closest !== 'function') return;
-  var a = t.closest('a[href*="apps.apple.com"]');
-  if (!a) return;
-  var placement = a.getAttribute('data-cta') || 'unlabeled';
+/* Store CTA clicks (App Store, Google Play, and the store-agnostic buttons).
+   A store CTA is an <a> with data-store="ios" | "android" | "auto"; the
+   href is not consulted because the AppsFlyer Smart Script points every one
+   of them at the OneLink. Links that still carry a bare store URL without
+   data-store are matched by href as a safety net. Fires the Meta
+   AppStoreClick custom event (name kept so existing custom conversions keep
+   matching), the Meta standard Lead event (so ad sets can optimize on store
+   clicks), and a Pinterest `lead`.
+   Counted once per visit, so one visitor is one conversion: a tap, a trip
+   to the store and back, and a second tap within 30 minutes send nothing
+   more. A page reload, or a tap 30+ minutes later, counts again.
+   Fired from the tap itself (a primary-button pointerdown followed by a
+   pointerup within 10px, so a scroll that starts on a CTA does not count)
+   and from click; the window dedupes the pair, and click alone covers
+   keyboard activation. */
+var STORE_CLICK_WINDOW_MS = 30 * 60 * 1000, lastStoreClickAt = 0, pdStart = null;
+function storeLink(t) {
+  return t && typeof t.closest === 'function'
+    ? t.closest('a[data-store], a[href*="apps.apple.com"], a[href*="play.google.com"], a[href*="onelink"]') : null;
+}
+/* store=app_store|google_play|onelink, same values as before. ios/android
+   come straight from data-store. A store-agnostic button (data-store="auto")
+   is labeled by the device class the phone script above sets on <html>, and
+   "onelink" on desktop, which is where its click actually went before. */
+function storeOf(a) {
+  var ds = a.getAttribute('data-store'), h = document.documentElement.classList;
+  if (ds === 'android') return 'google_play';
+  if (ds === 'ios') return 'app_store';
+  if (ds === 'auto') return h.contains('is-android') ? 'google_play' : h.contains('is-ios') ? 'app_store' : 'onelink';
+  return a.href.indexOf('play.google.com') > -1 ? 'google_play'
+    : a.href.indexOf('apps.apple.com') > -1 ? 'app_store' : 'onelink';
+}
+function fireStoreClick(a) {
+  var now = Date.now();
+  if (now - lastStoreClickAt < STORE_CLICK_WINDOW_MS) return;
+  lastStoreClickAt = now;
+  var store = storeOf(a);
+  var placement = a.getAttribute('data-cta') || a.getAttribute('data-cta-position') || 'unlabeled';
   if (typeof window.fbq === 'function') {
-    fbq('trackCustom', 'AppStoreClick', { placement: placement, page: location.pathname });
+    fbq('trackCustom', 'AppStoreClick', { placement: placement, store: store, page: location.pathname });
+    fbq('track', 'Lead', { placement: placement, store: store, page: location.pathname });
   }
   if (typeof window.pintrk === 'function') {
     pintrk('track', 'lead', {
-      event_id: 'appstore-' + placement + '-' + Date.now() + '-' + Math.random().toString(36).slice(2, 8),
-      lead_type: 'App Store Download'
+      event_id: store + '-' + placement + '-' + now + '-' + Math.random().toString(36).slice(2, 8),
+      lead_type: store === 'google_play' ? 'Google Play Download'
+        : store === 'onelink' ? 'App Download' : 'App Store Download'
     });
   }
+}
+document.addEventListener('pointerdown', function (e) {
+  var a = e.isPrimary && e.button === 0 ? storeLink(e.target) : null;
+  pdStart = a ? { a: a, x: e.clientX, y: e.clientY } : null;
+}, true);
+document.addEventListener('pointercancel', function () { pdStart = null; }, true);
+document.addEventListener('pointerup', function (e) {
+  if (!pdStart) return;
+  var s = pdStart; pdStart = null;
+  if (Math.abs(e.clientX - s.x) + Math.abs(e.clientY - s.y) > 10) return;
+  fireStoreClick(s.a);
+}, true);
+document.addEventListener('click', function (e) {
+  var a = storeLink(e.target);
+  if (a) fireStoreClick(a);
 }, true);
 </script>
 <noscript><img height="1" width="1" style="display:none" alt=""
@@ -2345,6 +2430,86 @@ pintrk('track', 'pagevisit', {
   gtag('js', new Date());
   gtag('config', 'G-12ZB2TGF7R');
 </script>
+<!-- AppsFlyer OneLink Smart Script (web-to-app attribution). This block is
+     copied into every recipe page at render time, like the tags above.
+     Loaded on every page so the landing URL's UTMs survive navigation: the
+     script keeps the incoming parameters in localStorage for two hours and
+     reads them back on later pages. Once the DOM is ready and the script has
+     loaded, every a[data-store] link (App Store, Google Play and the
+     store-agnostic buttons) is pointed at the generated OneLink; OneLink
+     routes each device to its store. utm_source/campaign/medium/term/content
+     map to pid/c/af_channel/af_adset/af_ad; facebook and instagram sources
+     become pid=meta_web; no UTMs gives pid=website, c=lp_direct.
+     No referrerSkipList: Meta clicks must pass through.
+     Fail safe: if the script is blocked, errors, or returns null, the links
+     keep their original store URLs and the Android fallback below applies,
+     so the site behaves exactly as it did before AppsFlyer. -->
+<script async src="https://onelinksmartscript.appsflyer.com/onelink-smart-script-latest.js" id="af-smart-script"></script>
+<script>
+(function () {
+  var android = /Android/i.test(navigator.userAgent);
+  if (android) document.documentElement.classList.add('is-android');
+  var domReady = false, applied = false;
+
+  /* Fallback, the pre-OneLink behavior: on Android a text CTA marked
+     data-store="ios" goes to Google Play; badge links hold an <img> and keep
+     their own store. The Play URL comes from the page's own Play link so
+     campaign tags stay consistent. Runs first on DOM ready, so if the
+     OneLink never arrives this is the end state. */
+  function androidFallback() {
+    if (!android) return;
+    var play = document.querySelector('a[data-store="android"]');
+    var href = play ? play.href : 'https://play.google.com/store/apps/details?id=com.ieatzhealthy.fridgetotable';
+    var links = document.querySelectorAll('a[data-store="ios"]');
+    for (var i = 0; i < links.length; i++) {
+      if (!links[i].querySelector('img')) links[i].href = href;
+    }
+  }
+
+  function oneLinkURL() {
+    var af = window.AF_SMART_SCRIPT;
+    if (!af || typeof af.generateOneLinkURL !== 'function') return null;
+    try {
+      var result = af.generateOneLinkURL({
+        oneLinkURL: 'https://ieatz.onelink.me/paiG',
+        afParameters: {
+          mediaSource: {
+            keys: ['utm_source'],
+            overrideValues: { facebook: 'meta_web', instagram: 'meta_web' },
+            defaultValue: 'website'
+          },
+          campaign: { keys: ['utm_campaign'], defaultValue: 'lp_direct' },
+          channel:  { keys: ['utm_medium'] },
+          adSet:    { keys: ['utm_term'] },
+          ad:       { keys: ['utm_content'] }
+        }
+      });
+      return result && result.clickURL ? String(result.clickURL) : null;
+    } catch (e) {
+      return null;
+    }
+  }
+
+  /* Runs on DOM ready and on script load; whichever comes second does the
+     work, so the result is the same regardless of load order. */
+  function applyOneLink() {
+    if (applied || !domReady) return;
+    var url = oneLinkURL();
+    if (!url) return;
+    var links = document.querySelectorAll('a[data-store]');
+    for (var i = 0; i < links.length; i++) links[i].href = url;
+    applied = true;
+  }
+
+  document.addEventListener('DOMContentLoaded', function () {
+    domReady = true;
+    androidFallback();
+    applyOneLink();
+  });
+  var s = document.getElementById('af-smart-script');
+  if (s) s.addEventListener('load', applyOneLink);
+})();
+</script>
 </head>
 <body>
 
@@ -2363,8 +2528,11 @@ pintrk('track', 'pagevisit', {
     </a>
     <div class="nav-links">
       <a href="#s7-how">How it works</a>
-      <a class="as-badge as-badge--sm" href="https://apps.apple.com/us/app/ai-recipe-generator-by-ieatz/id6475559706" data-cta-position="nav" aria-label="Get the app free on the App Store" target="_blank" rel="noopener">
+      <a class="as-badge as-badge--sm" href="https://apps.apple.com/us/app/ai-recipe-generator-by-ieatz/id6475559706" data-store="ios" data-cta-position="nav" aria-label="Get the app free on the App Store" target="_blank" rel="noopener">
         <img src="assets/app-store-badge.png" alt="Download on the App Store" width="180" height="60">
+      </a>
+      <a class="as-badge as-badge--sm" href="https://play.google.com/store/apps/details?id=com.ieatzhealthy.fridgetotable&amp;utm_source=ieatzhealthy.com&amp;utm_campaign=landing_page" data-store="android" data-cta-position="nav" aria-label="Get the app free on Google Play" target="_blank" rel="noopener">
+        <img src="assets/google-play-badge.svg" alt="Get it on Google Play" width="202" height="60">
       </a>
     </div>
   </div>
@@ -2380,7 +2548,7 @@ pintrk('track', 'pagevisit', {
         <h1>Dinner, <span class="accent">decided.</span></h1>
         <p class="sub" id="heroSub">Tell iEatz what's in your kitchen. Get healthy meals back in seconds. No recipes to search. No groceries to buy. Just cook.</p>
         <div class="hero-ctas">
-          <a class="btn btn--lg" href="https://apps.apple.com/us/app/ai-recipe-generator-by-ieatz/id6475559706" data-cta-position="hero" target="_blank" rel="noopener">Get the app free</a>
+          <a class="btn btn--lg" href="https://onelink.to/2xynd2" data-store="auto" data-cta-position="hero" target="_blank" rel="noopener"><span class="cta-lbl">Get the app free</span><span class="cta-lbl-android">Get it free on Google Play</span></a>
           <a class="textlink" href="#s7-how">See how it works</a>
         </div>
         <div class="rating">
@@ -2393,25 +2561,27 @@ pintrk('track', 'pagevisit', {
           <span class="dot"></span>
           <span>One free receipt scan and one free recipe, every week.</span>
           <span class="dot"></span>
-          <span id="androidNote">iOS only, Android coming soon.</span>
+          <a id="androidNote" href="https://play.google.com/store/apps/details?id=com.ieatzhealthy.fridgetotable&amp;utm_source=ieatzhealthy.com&amp;utm_campaign=landing_page" data-store="android" data-cta-position="hero-note" target="_blank" rel="noopener">Now on Google Play for Android.</a>
         </div>
       </div>
 
-      <div class="hero-photo">
-        <img src="assets/photos/couple-cooking.jpg" alt="A couple cooking together at home">
-        <div class="recipe-card">
-          <div class="ingredients">
-            <span class="ingr">chicken</span>
-            <span class="ingr">rice</span>
-            <span class="ingr">broccoli</span>
+      <div class="hero-visual">
+        <div class="hv-photo" role="img" aria-label="An open fridge full of groceries, with a text thread: &ldquo;what do u want for dinner&rdquo;, &ldquo;idk there&rsquo;s nothing to eat&rdquo;. Said in front of $200 in groceries.">
+          <img src="assets/photos/fridge-full.jpg" alt="" width="920" height="1150" fetchpriority="high">
+          <div class="hv-thread">
+            <span class="hv-time">Today 6:04 PM</span>
+            <p class="hv-bubble hv-them">what do u want for dinner</p>
+            <p class="hv-bubble hv-me">idk there&rsquo;s nothing to eat</p>
           </div>
-          <div class="rname">Honey-garlic chicken with charred broccoli</div>
-          <div class="meta">15 min · 480 cal</div>
+          <p class="hv-caption">Said in front of<br>$200 in groceries.</p>
         </div>
-        <div class="pill">
-          <span class="ind"></span>
-          7 ingredients imported
-        </div>
+        <a class="hv-card" href="https://onelink.to/2xynd2" data-store="auto" data-cta-position="hero-card" target="_blank" rel="noopener" aria-label="Crispy mushroom tacos with charred corn salsa, made from your fridge in 25 minutes. Get the app free to start cooking.">
+          <span class="hv-card-top"><span class="hv-tag"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"></path></svg>MADE FROM YOUR FRIDGE</span><span class="hv-mins">25 min</span></span>
+          <span class="hv-title">Crispy mushroom tacos with charred corn salsa</span>
+          <span class="hv-chips"><span><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#1F8B4C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>mushrooms</span><span><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#1F8B4C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>corn</span><span><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#1F8B4C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>avocado</span></span>
+          <span class="hv-macros"><span><b>520</b>kcal</span><span><b>24g</b>protein</span><span><b>58g</b>carbs</span><span><b>21g</b>fat</span></span>
+          <span class="hv-go">Start cooking<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span>
+        </a>
       </div>
     </div>
   </div>
@@ -2513,9 +2683,12 @@ pintrk('track', 'pagevisit', {
     </div>
 
     <div class="cta-row">
-      <a class="btn btn--lg" href="https://apps.apple.com/us/app/ai-recipe-generator-by-ieatz/id6475559706" data-cta-position="after-demo" target="_blank" rel="noopener">See what you can make tonight</a>
-      <a class="as-badge" href="https://apps.apple.com/us/app/ai-recipe-generator-by-ieatz/id6475559706" data-cta-position="after-demo" aria-label="Get the app free on the App Store" target="_blank" rel="noopener">
+      <a class="btn btn--lg" href="https://onelink.to/2xynd2" data-cta-position="after-demo" target="_blank" rel="noopener">See what you can make tonight</a>
+      <a class="as-badge" href="https://apps.apple.com/us/app/ai-recipe-generator-by-ieatz/id6475559706" data-store="ios" data-cta-position="after-demo" aria-label="Get the app free on the App Store" target="_blank" rel="noopener">
         <img src="assets/app-store-badge.png" alt="Download on the App Store" width="180" height="60" loading="lazy">
+      </a>
+      <a class="as-badge" href="https://play.google.com/store/apps/details?id=com.ieatzhealthy.fridgetotable&amp;utm_source=ieatzhealthy.com&amp;utm_campaign=landing_page" data-store="android" data-cta-position="after-demo" aria-label="Get the app free on Google Play" target="_blank" rel="noopener">
+        <img src="assets/google-play-badge.svg" alt="Get it on Google Play" width="202" height="60" loading="lazy">
       </a>
     </div>
   </div>
@@ -2601,8 +2774,11 @@ pintrk('track', 'pagevisit', {
     <div class="cta-strip on-dark">
       <div class="cta-strip-msg">Make Monday the day it changes.</div>
       <div class="cta-strip-side">
-        <a class="as-badge" href="https://apps.apple.com/us/app/ai-recipe-generator-by-ieatz/id6475559706" data-cta-position="after-proof" aria-label="Get the app free on the App Store" target="_blank" rel="noopener">
+        <a class="as-badge" href="https://apps.apple.com/us/app/ai-recipe-generator-by-ieatz/id6475559706" data-store="ios" data-cta-position="after-proof" aria-label="Get the app free on the App Store" target="_blank" rel="noopener">
           <img src="assets/app-store-badge.png" alt="Download on the App Store" width="180" height="60" loading="lazy">
+        </a>
+        <a class="as-badge" href="https://play.google.com/store/apps/details?id=com.ieatzhealthy.fridgetotable&amp;utm_source=ieatzhealthy.com&amp;utm_campaign=landing_page" data-store="android" data-cta-position="after-proof" aria-label="Get the app free on Google Play" target="_blank" rel="noopener">
+          <img src="assets/google-play-badge.svg" alt="Get it on Google Play" width="202" height="60" loading="lazy">
         </a>
       </div>
     </div>
@@ -2636,9 +2812,12 @@ pintrk('track', 'pagevisit', {
     <div class="cta-strip">
       <div class="cta-strip-msg">No subscription. <span class="em">No account to start.</span></div>
       <div class="cta-strip-side">
-        <a class="btn" href="https://apps.apple.com/us/app/ai-recipe-generator-by-ieatz/id6475559706" data-cta-position="after-objections" target="_blank" rel="noopener">Start with what's in your kitchen</a>
-        <a class="as-badge as-badge--sm" href="https://apps.apple.com/us/app/ai-recipe-generator-by-ieatz/id6475559706" data-cta-position="after-objections" aria-label="Get the app free on the App Store" target="_blank" rel="noopener">
+        <a class="btn" href="https://onelink.to/2xynd2" data-cta-position="after-objections" target="_blank" rel="noopener">Start with what's in your kitchen</a>
+        <a class="as-badge as-badge--sm" href="https://apps.apple.com/us/app/ai-recipe-generator-by-ieatz/id6475559706" data-store="ios" data-cta-position="after-objections" aria-label="Get the app free on the App Store" target="_blank" rel="noopener">
           <img src="assets/app-store-badge.png" alt="Download on the App Store" width="180" height="60" loading="lazy">
+        </a>
+        <a class="as-badge as-badge--sm" href="https://play.google.com/store/apps/details?id=com.ieatzhealthy.fridgetotable&amp;utm_source=ieatzhealthy.com&amp;utm_campaign=landing_page" data-store="android" data-cta-position="after-objections" aria-label="Get the app free on Google Play" target="_blank" rel="noopener">
+          <img src="assets/google-play-badge.svg" alt="Get it on Google Play" width="202" height="60" loading="lazy">
         </a>
       </div>
     </div>
@@ -2676,8 +2855,11 @@ pintrk('track', 'pagevisit', {
           </div>
         </div>
         <div class="how-cta-row">
-          <a class="as-badge" href="https://apps.apple.com/us/app/ai-recipe-generator-by-ieatz/id6475559706" data-cta-position="after-how" aria-label="Get the app free on the App Store" target="_blank" rel="noopener">
+          <a class="as-badge" href="https://apps.apple.com/us/app/ai-recipe-generator-by-ieatz/id6475559706" data-store="ios" data-cta-position="after-how" aria-label="Get the app free on the App Store" target="_blank" rel="noopener">
             <img src="assets/app-store-badge.png" alt="Download on the App Store" width="180" height="60" loading="lazy">
+          </a>
+          <a class="as-badge" href="https://play.google.com/store/apps/details?id=com.ieatzhealthy.fridgetotable&amp;utm_source=ieatzhealthy.com&amp;utm_campaign=landing_page" data-store="android" data-cta-position="after-how" aria-label="Get the app free on Google Play" target="_blank" rel="noopener">
+            <img src="assets/google-play-badge.svg" alt="Get it on Google Play" width="202" height="60" loading="lazy">
           </a>
           <span style="font-size: 14px; color: var(--ink-4);">No account needed to try.</span>
         </div>
@@ -2698,14 +2880,17 @@ pintrk('track', 'pagevisit', {
   <div class="finalcta-inner">
     <span class="eyebrow on-dark">Dinner, decided.</span>
     <h2>Dinner shouldn't take <span class="em">this much energy.</span></h2>
-    <p class="finalcta-sub">iEatz is free on the App Store. Open the fridge. We'll handle the rest.</p>
+    <p class="finalcta-sub">iEatz is free on the App Store and Google Play. Open the fridge. We'll handle the rest.</p>
     <div class="finalcta-ctas">
-      <a class="btn btn--paper btn--xl" href="https://apps.apple.com/us/app/ai-recipe-generator-by-ieatz/id6475559706" data-cta-position="close" target="_blank" rel="noopener">Get the app free</a>
-      <a class="as-badge as-badge--lg" href="https://apps.apple.com/us/app/ai-recipe-generator-by-ieatz/id6475559706" data-cta-position="close" aria-label="Get the app free on the App Store" target="_blank" rel="noopener">
+      <a class="btn btn--paper btn--xl" href="https://onelink.to/2xynd2" data-cta-position="close" target="_blank" rel="noopener">Get the app free</a>
+      <a class="as-badge as-badge--lg" href="https://apps.apple.com/us/app/ai-recipe-generator-by-ieatz/id6475559706" data-store="ios" data-cta-position="close" aria-label="Get the app free on the App Store" target="_blank" rel="noopener">
         <img src="assets/app-store-badge.png" alt="Download on the App Store" width="180" height="60" loading="lazy">
       </a>
+      <a class="as-badge as-badge--lg" href="https://play.google.com/store/apps/details?id=com.ieatzhealthy.fridgetotable&amp;utm_source=ieatzhealthy.com&amp;utm_campaign=landing_page" data-store="android" data-cta-position="close" aria-label="Get the app free on Google Play" target="_blank" rel="noopener">
+        <img src="assets/google-play-badge.svg" alt="Get it on Google Play" width="202" height="60" loading="lazy">
+      </a>
     </div>
-    <p class="finalcta-fine">iOS only · iPhone 11 and newer · Free every week</p>
+    <p class="finalcta-fine">iPhone 11 and newer · Android · Free every week</p>
   </div>
 </section>
 
@@ -2730,7 +2915,8 @@ pintrk('track', 'pagevisit', {
         <div class="foot-h">Product</div>
         <div class="foot-links">
           <a href="#s7-how">How it works</a>
-          <a href="https://apps.apple.com/us/app/ai-recipe-generator-by-ieatz/id6475559706" data-cta-position="close" target="_blank" rel="noopener">Get the app free</a>
+          <a href="https://apps.apple.com/us/app/ai-recipe-generator-by-ieatz/id6475559706" data-store="ios" data-cta-position="footer" target="_blank" rel="noopener">Get it on the App Store</a>
+          <a href="https://play.google.com/store/apps/details?id=com.ieatzhealthy.fridgetotable&amp;utm_source=ieatzhealthy.com&amp;utm_campaign=landing_page" data-store="android" data-cta-position="footer" target="_blank" rel="noopener">Get it on Google Play</a>
         </div>
       </div>
       <div>
@@ -2751,17 +2937,14 @@ pintrk('track', 'pagevisit', {
     </div>
     <div class="foot-base">
       <div>© 2026 iEatz Healthy · Made for people who already own a fridge.</div>
-      <div>App Store · iOS</div>
+      <div>App Store · Google Play</div>
     </div>
   </div>
 </footer>
 
 <!-- Sticky mobile CTA: appears once the hero scrolls out, persists to the close -->
 <div class="sticky-cta" id="stickyCta" data-screen-label="Sticky CTA">
-  <a class="as-badge" href="https://apps.apple.com/us/app/ai-recipe-generator-by-ieatz/id6475559706" data-cta-position="sticky" aria-label="Get the app free on the App Store" target="_blank" rel="noopener">
-    <img src="assets/app-store-badge.png" alt="Download on the App Store" width="180" height="60">
-  </a>
-  <a class="btn" href="https://apps.apple.com/us/app/ai-recipe-generator-by-ieatz/id6475559706" data-cta-position="sticky" target="_blank" rel="noopener">Get the app free</a>
+  <a class="btn" href="https://onelink.to/2xynd2" data-store="auto" data-cta-position="sticky" target="_blank" rel="noopener">Get the app free</a>
 </div>
 
 <script>
