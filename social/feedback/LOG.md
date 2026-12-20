@@ -245,3 +245,8 @@ One entry per note or idea, newest last. Format:
 - In Buffer as drafts: dg1 "Every meal here is 500 calories or less." (Sat Dec 19); dg4 "Sheet pan nachos count as dinner." (Travis's own photo, Sun Dec 20); dg2 "Each breakfast is 350 calories or less." (Mon Dec 21); dg5 "A burger bowl needs no bun." (own photo, Tue Dec 22); dg3 "Each is ready in 20 minutes or less." (Wed Dec 23). The three rejected drafts were edited in place into dg1, dg2 and dg3; df1 to df3 are marked cut in the ledger and their files stay hosted.
 - Caught by the gates: three list pins in a row (F-020), which is why two own-photo pins sit between them; a nine-word headline; the app's recipe photos counted as stock until renamed `app-recipe-*`. Caught in QA: "low carb" over a frame with a bowl of fries in it.
 - Open: every pin still links to the homepage.
+
+## 2026-12-20 · Sunday routine
+- Notes since Dec 13 (`buffer-api.js dump`): 14 posts in the window, none with notes.
+- Buffer already holds work through Jan 10 from the sessions working with Travis this week: pins Dec 20 to 23 (drafts), three ads scheduled (Dec 22, Dec 26, Dec 29 PT), three mashup reels drafted (Jan 2, Jan 5, Jan 9 PT). The week of Dec 28 has drafts; the week of Jan 4 has two.
+- Drafted nothing: both weeks the routine covers are already being planned in those sessions, and a second unattended set would compete with them. One stale draft: the bananas reel, still a draft at its passed slot (Dec 19 17:15 PT).
