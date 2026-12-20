@@ -33,10 +33,10 @@ what this repository makes best, so they carry the volume. Footage carries the g
 |---|---|---|---|
 | Instagram | `6a14b495c687a22dd4267bfc` | 1080x1350 feed, 1080x1920 reels | First comment on every post |
 | Pinterest | `6a7a4b64b2d9d577435279f6` | 1000x1500 | See section 6 before making another pin |
-| TikTok | not connected yet | 1080x1920 | See section 7 |
+| TikTok | `6b28063d01be4a856c8a41f8` | 1080x1920 | Connected Dec 20 2026. See section 7 |
 
 Buffer organisation: `6a138b7d82bb2ed009fed356`. It is shared with another client. Only the
-channels above are ours. The plan allows 2 channels today, so TikTok needs a third slot.
+channels above are ours. 
 
 Always read the current time from Buffer (`get_account`) before choosing dates. The session
 clock can be days off.
@@ -95,8 +95,9 @@ Buffer's API takes uploaded assets by id. It no longer takes an image URL, so th
 (push the PNG, link `raw.githubusercontent.com`) does not create posts any more.
 
 1. Upload each file with the Buffer connector's `upload_asset` (a file on disk works). It
-   returns an asset id. If it answers "requires additional permissions", the Buffer connector
-   has to be reconnected in the connector settings. That is a step only Travis can do.
+   returns an asset id. It returns an upload URL; PUT the file to it with curl. Confirmed working Dec 20 2026
+   after Travis reconnected the connector. If it answers "requires additional permissions", the
+   connector has to be reconnected again in the connector settings.
 2. Create the draft: `node social/feedback/buffer-api.js create <file.json>` with
    the asset id in `assets` (each image or video entry is `{ id: "<asset id>" }`; confirm the
    exact list shape against the API on the first upload, it was not testable on Dec 20).
@@ -144,8 +145,7 @@ Pin rules themselves are F-031.
 
 ## 7. TikTok
 
-Added Dec 20 2026. The channel is not in Buffer yet. When it is, run `list_channels` and write
-its id into the table in section 2.
+Added Dec 20 2026. The channel is connected in Buffer (id in section 2).
 
 - **What goes there:** every finished reel, the same week it goes to Instagram. Footage reels
   first. Founder-to-camera clips if/when Korian agrees to them.
