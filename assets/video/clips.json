@@ -2,7 +2,7 @@
  "description": "Every usable clip in the video library, with in and out points. Built 2026-12-20 from frames, not from listening. Grades: A = sharp, clear action, can carry a beat. B = usable as a fast cut or filler. Roles are slots in a reel: hook, problem, app, cook, bridge, payoff.",
  "rules": [
   "Files are in the Drive inbox, folder '2 video clips'. Ids are in assets/video/footage.json and assets/video/raw/list.tsv after a fetch.",
-  "S, C, W and P clips are our own footage and recordings. A clips are from the three ads made with outside talent: do not cut them into new reels until Travis confirms we hold the rights.",
+  "S, C, W and P clips are our own footage and recordings. A clips are from the three ads made with outside talent. Travis confirmed on 2026-12-20 that the rights are cleared, so they can be cut into new reels.",
   "App clips (P, A02 to A05, A10, A14) are real screens. Scale to fit, never redraw. They are 1206x2622, so letterbox on a brand color, do not crop the sides.",
   "Tik_Tok_melody.mp4 has no clips here. Every shot carries burned captions and the app section shows a photo of groceries being read (F-001).",
   "The three iEatz_Client_* tutorials have no clips here. They are landscape, for coaches, and show client details."
@@ -32,7 +32,7 @@
    "grade": "A",
    "role": "problem",
    "textFree": true,
-   "note": "first second is motion blur"
+   "note": "First second is motion blur"
   },
   {
    "id": "S03",
@@ -45,7 +45,7 @@
    "grade": "A",
    "role": "problem",
    "textFree": true,
-   "note": "brand name fills the frame"
+   "note": "Brand name fills the frame"
   },
   {
    "id": "S04",
@@ -58,7 +58,7 @@
    "grade": "B",
    "role": "problem",
    "textFree": true,
-   "note": "almost static"
+   "note": "Almost static"
   },
   {
    "id": "S05",
@@ -110,7 +110,7 @@
    "grade": "B",
    "role": "problem",
    "textFree": true,
-   "note": "no hand, no action"
+   "note": "No hand, no action"
   },
   {
    "id": "S09",
@@ -123,7 +123,7 @@
    "grade": "B",
    "role": "problem",
    "textFree": true,
-   "note": "ends out of focus"
+   "note": "Ends out of focus"
   },
   {
    "id": "S10",
@@ -149,7 +149,7 @@
    "grade": "A",
    "role": "problem",
    "textFree": true,
-   "note": "pairs with W02"
+   "note": "Pairs with W02"
   },
   {
    "id": "S12",
@@ -162,7 +162,7 @@
    "grade": "B",
    "role": "problem",
    "textFree": true,
-   "note": "last second blurs"
+   "note": "Last second blurs"
   },
   {
    "id": "S13",
@@ -175,7 +175,7 @@
    "grade": "A",
    "role": "problem",
    "textFree": true,
-   "note": "stop at 3.5 s, a shopper is visible down the aisle after that"
+   "note": "Stop at 3.5 s, a shopper is visible down the aisle after that"
   },
   {
    "id": "S14",
@@ -227,7 +227,7 @@
    "grade": "A",
    "role": "cook",
    "textFree": true,
-   "note": "take any 3 s"
+   "note": "Take any 3 s"
   },
   {
    "id": "C04",
@@ -279,7 +279,7 @@
    "grade": "A",
    "role": "cook",
    "textFree": true,
-   "note": "take any 3 s of the pour"
+   "note": "Take any 3 s of the pour"
   },
   {
    "id": "W01",
@@ -357,7 +357,7 @@
    "grade": "A",
    "role": "app",
    "textFree": false,
-   "note": "never use 3.5 to 5.5 s: the camera permission box shows an old app name"
+   "note": "Never use 3.5 to 5.5 s: the camera permission box shows an old app name"
   },
   {
    "id": "P03",
@@ -383,7 +383,7 @@
    "grade": "A",
    "role": "app",
    "textFree": false,
-   "note": "a different receipt, keep it out of the $86.63 story"
+   "note": "A different receipt, keep it out of the $86.63 story"
   },
   {
    "id": "P05",
@@ -422,7 +422,7 @@
    "grade": "B",
    "role": "app",
    "textFree": false,
-   "note": "the first card has no photo (F-029). Crop or start below it"
+   "note": "The first card has no photo (F-029). Crop or start below it"
   },
   {
    "id": "P08",
@@ -435,7 +435,7 @@
    "grade": "A",
    "role": "app",
    "textFree": false,
-   "note": "stop at 9 s, the snack tab opens on a blank card"
+   "note": "Stop at 9 s, the snack tab opens on a blank card"
   },
   {
    "id": "P09",
@@ -474,7 +474,7 @@
    "grade": "A",
    "role": "hook",
    "textFree": true,
-   "note": "rights"
+   "note": ""
   },
   {
    "id": "A02",
@@ -487,7 +487,7 @@
    "grade": "B",
    "role": "app",
    "textFree": false,
-   "note": "rights. Shows a version number, dates fast"
+   "note": "Shows a version number, dates fast"
   },
   {
    "id": "A03",
@@ -500,7 +500,7 @@
    "grade": "A",
    "role": "app",
    "textFree": false,
-   "note": "rights"
+   "note": ""
   },
   {
    "id": "A04",
@@ -513,7 +513,7 @@
    "grade": "B",
    "role": "app",
    "textFree": false,
-   "note": "rights. 10.1 to 13 s shows a grey loading card (F-029)"
+   "note": "10.1 to 13 s shows a grey loading card (F-029)"
   },
   {
    "id": "A05",
@@ -526,7 +526,7 @@
    "grade": "A",
    "role": "app",
    "textFree": false,
-   "note": "rights"
+   "note": ""
   },
   {
    "id": "A06",
@@ -539,7 +539,7 @@
    "grade": "A",
    "role": "cook",
    "textFree": true,
-   "note": "rights"
+   "note": ""
   },
   {
    "id": "A07",
@@ -552,7 +552,7 @@
    "grade": "A",
    "role": "payoff",
    "textFree": true,
-   "note": "rights. The only finished good-looking meal we have"
+   "note": "The only finished good-looking meal we have"
   },
   {
    "id": "A08",
@@ -565,7 +565,7 @@
    "grade": "A",
    "role": "hook",
    "textFree": true,
-   "note": "rights"
+   "note": ""
   },
   {
    "id": "A09",
@@ -578,7 +578,7 @@
    "grade": "B",
    "role": "app",
    "textFree": false,
-   "note": "rights. Only works with its own audio"
+   "note": "Only works with its own audio"
   },
   {
    "id": "A10",
@@ -591,7 +591,7 @@
    "grade": "B",
    "role": "app",
    "textFree": false,
-   "note": "rights"
+   "note": ""
   },
   {
    "id": "A11",
@@ -604,7 +604,7 @@
    "grade": "B",
    "role": "payoff",
    "textFree": false,
-   "note": "rights"
+   "note": ""
   },
   {
    "id": "A12",
@@ -617,7 +617,7 @@
    "grade": "B",
    "role": "hook",
    "textFree": false,
-   "note": "rights. Text burned in: it's normal to have no idea what to cook"
+   "note": "Text burned in: it's normal to have no idea what to cook"
   },
   {
    "id": "A13",
@@ -630,7 +630,7 @@
    "grade": "A",
    "role": "problem",
    "textFree": true,
-   "note": "rights"
+   "note": ""
   },
   {
    "id": "A14",
@@ -643,7 +643,7 @@
    "grade": "B",
    "role": "app",
    "textFree": false,
-   "note": "rights. Check the card photo has loaded on the frames used"
+   "note": "Check the card photo has loaded on the frames used"
   },
   {
    "id": "A15",
@@ -656,7 +656,7 @@
    "grade": "B",
    "role": "cook",
    "textFree": false,
-   "note": "rights. Text burned in: read caption"
+   "note": "Text burned in: read caption"
   },
   {
    "id": "A16",
@@ -669,7 +669,7 @@
    "grade": "B",
    "role": "payoff",
    "textFree": false,
-   "note": "rights. Text burned in"
+   "note": "Text burned in"
   },
   {
    "id": "X01",

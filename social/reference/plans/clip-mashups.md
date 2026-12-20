@@ -39,7 +39,7 @@ kitchen, the same cart and the same bin start to show. A 30 minute phone shoot f
 
 Keep, kill or fix each one before anything is cut. Own footage first.
 
-### Own footage only (no rights question)
+### Own footage only
 
 **M1. The life of a chocolate milk.**
 Hook: "bought it for a recipe." Clips: S05, C07, W04, then P02, P07.
@@ -73,12 +73,12 @@ Could miss: needs the real prices for the other three from the receipt ledger. N
 Hook: "same groceries. it found all three." Clips: S13, P05, P08 held for 6 seconds, C01.
 Could miss: P08 is one long screen. Add a tap highlight per tab so the eye has something to follow.
 
-### Needs the ad footage (wait for rights)
+### Uses the ad footage (rights cleared by Travis, 2026-12-20)
 
 **M8. Three people, one fridge.**
 Hook: A01, A08, A12 back to back, the same stare three times. Then P08, A06, A07.
 The strongest card here. It makes the feeling look universal and it uses the one good plate.
-Could miss: nothing creative. It is blocked only by the rights answer.
+Could miss: three different kitchens and color grades in three seconds. Match the grade or it looks stitched.
 
 **M9. Full fridge, nothing to eat.**
 Hook: A01. Clips: A01, A03, P08, A06, A07.
@@ -90,9 +90,9 @@ Could miss: the hook woman is not shown as a parent. The text must be about the 
 
 ## Order to make them
 
-1. M1, M3, M4 first. All own footage, three different shapes.
-2. M6 and M2 next.
-3. M8 the day the rights answer comes back. It is the best one.
+1. M8 first. It is the best one.
+2. M1, M3, M4 next. All own footage, three different shapes.
+3. M6 and M2 after that.
 4. M7, M10, M9 fill January.
 5. M5 only if the Dec 13 draft is dropped.
 
