@@ -156,6 +156,8 @@ Added Dec 20 2026. The channel is connected in Buffer (id in section 2).
 - **Sound:** Instagram's music library does not carry over. A TikTok reel uses the clip's own
   sound, a voice, or a track baked into the file that is cleared for business use. Buffer cannot
   pick a TikTok sound for us.
+  A reel with no sound of its own goes to TikTok as a Buffer reminder (`schedulingType:
+  notification`), so Travis publishes from the TikTok app and adds a sound there (Dec 20).
 - **Caption:** one line with the search phrase in it, then three to five plain hashtags. TikTok
   search reads the caption and the words on screen.
 - **Link:** the smart link goes in the bio. TikTok captions do not carry links.
