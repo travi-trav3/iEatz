@@ -118,3 +118,14 @@ reels to about 30.
 - The three `iEatz_Client_*` tutorials. Landscape, made for coaches, and they show client details.
   One useful fact in them: Korian is already on camera, talking, in a corner bubble.
 - `DinnerAd.mov`. Still only in Slack, too big for the connector. Not seen.
+
+## Status, 2026-12-20
+
+- M8, M3, M4 are cut and drafted in Buffer on Instagram and TikTok. Files in `assets/social/dec21/`.
+- M1 was cut and dropped. The review was right: a drink nobody finished is not a cooking problem,
+  and our only results screen (cheese balls, banana bites, salsa) does not answer it. M2 has the same flaw.
+- What the review taught us about this library: we hold one results screen. Any reel whose ending
+  promises a specific meal will not match it. Until new app recordings exist, endings either name
+  what that screen says or make no claim about the dish.
+- Add to the shoot list: one screen recording of adding foods and opening a recipe that is then
+  cooked on camera. That one clip pair fixes the ending of every future reel.

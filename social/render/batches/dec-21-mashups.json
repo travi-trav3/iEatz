@@ -1,0 +1,180 @@
+{
+ "name": "dec-21-mashups",
+ "createdAt": "2026-12-20",
+ "note": "Four mashup reels cut from the clip inventory (assets/video/clips.json). Concepts M8, M1, M3, M4 in social/reference/plans/clip-mashups.md, kept by Travis 2026-12-20. M1 (chocolate milk) was cut and then dropped after the creative review: the only real results screen we hold does not answer a wasted drink. The other three were recut on the reviewer's notes.",
+ "posts": [
+  {
+   "file": "m8-three-fridges",
+   "w": 1080,
+   "h": 1920,
+   "template": "footage",
+   "footer": "none",
+   "style": "center",
+   "video": "assets/video/raw/dec/three-fridges.mp4",
+   "stringout": "social/render/custom/stringouts/three-fridges.json",
+   "audioLevel": -20,
+   "cover": 0.8,
+   "footageClaim": "three shots from the finished ads in Slack #marketing (rights confirmed by Travis 2026-12-20): a woman in a purple top holding a fridge open and staring in, a woman in a striped shirt holding a grocery bag and looking at the camera, a woman with dark hair standing in a kitchen with her eyes closed (cropped so the ad's own caption is out of frame); then real iEatz screen recordings: the Add 5 foods you already have list and the Recipes screen on the Dinner tab with Spicy Chicken and Potato Skillet and Bacon-Wrapped Chicken with Spinach and Tomato Salad; then chicken stirred in a skillet and three plated bowls from the first ad",
+   "overlays": [
+    {
+     "head": "Full fridge. <br><span class=\"accent\">Nothing to make.</span>",
+     "from": 0,
+     "to": 1.85,
+     "at": "top"
+    },
+    {
+     "head": "Fresh groceries. <br>Still no idea.",
+     "from": 2.1,
+     "to": 3.85,
+     "at": "top"
+    },
+    {
+     "head": "It is normal.",
+     "from": 4.05,
+     "to": 4.9,
+     "at": "top"
+    },
+    {
+     "head": "Type in what <br>you have.",
+     "from": 5.1,
+     "to": 6.85,
+     "at": "top"
+    },
+    {
+     "head": "Get <span class=\"accent\">dinner ideas.</span>",
+     "from": 7.1,
+     "to": 9.0,
+     "at": "top"
+    },
+    {
+     "head": "Then cook.",
+     "sub": "Free on iOS and Android.",
+     "from": 9.35,
+     "at": "top"
+    }
+   ],
+   "hookType": "recognition",
+   "why": "Three different people in three kitchens with the same blank stare. It makes not knowing what to cook look normal, then shows the app and a real plate.",
+   "app": "Type in the foods you have and iEatz lists recipes, including a Dinner tab.",
+   "scrim": "strong"
+  },
+  {
+   "file": "m3-zero-plan",
+   "w": 1080,
+   "h": 1920,
+   "template": "footage",
+   "footer": "none",
+   "style": "center",
+   "video": "assets/video/raw/dec/zero-plan.mp4",
+   "stringout": "social/render/custom/stringouts/zero-plan.json",
+   "audioLevel": -20,
+   "cover": 0.5,
+   "footageClaim": "the team's phone clips from the Nov 1 Harris Teeter run, about a second each: a hand on a bag of sweet potato chips, a bottle of chocolate milk held up, a bag of frozen broccoli, a bag of shredded cheese, a pack of yogurt cups, then the full cart from the handle (the receipt for that trip totals $86.63); then a real iEatz screen recording: the Add 5 foods you already have list and the Ready now list with Spicy Herb Cheese Balls, Banana Energy Bites and Avocado and Tomato Salsa",
+   "overlays": [
+    {
+     "head": "Things I bought <br>with zero plan:",
+     "from": 0,
+     "to": 1.2,
+     "at": "top"
+    },
+    {
+     "head": "Chocolate milk.",
+     "from": 1.35,
+     "to": 2.3,
+     "at": "top"
+    },
+    {
+     "head": "Broccoli, for balance.",
+     "from": 2.45,
+     "to": 3.4,
+     "at": "top"
+    },
+    {
+     "head": "A bag of cheese.",
+     "from": 3.55,
+     "to": 4.5,
+     "at": "top"
+    },
+    {
+     "head": "Yogurt, to feel better.",
+     "from": 4.65,
+     "to": 5.6,
+     "at": "top"
+    },
+    {
+     "head": "All of it: <span class=\"accent\">$86.63.</span>",
+     "from": 5.8,
+     "to": 7.1,
+     "at": "top"
+    },
+    {
+     "head": "Told iEatz <br>what I bought.",
+     "from": 7.4,
+     "to": 9.5,
+     "at": "top"
+    },
+    {
+     "eyebrow": "iEatz said",
+     "head": "Cheese balls. <br><span class=\"accent\">Banana bites.</span>",
+     "sub": "Free on iOS and Android.",
+     "from": 9.8,
+     "at": "top"
+    }
+   ],
+   "hookType": "list",
+   "why": "A fast list of things bought with no plan, then the same items typed into the app and real recipes back.",
+   "app": "Add the foods you bought and iEatz lists recipes that are ready to cook now from them.",
+   "scrim": "strong"
+  },
+  {
+   "file": "m4-after-unpack",
+   "w": 1080,
+   "h": 1920,
+   "template": "footage",
+   "footer": "none",
+   "style": "center",
+   "video": "assets/video/raw/dec/after-unpack.mp4",
+   "stringout": "social/render/custom/stringouts/after-unpack.json",
+   "audioLevel": -20,
+   "cover": 0.8,
+   "footageClaim": "the team's phone clip of the bagged cart rolling out of the store on Nov 1; a real iEatz screen recording: the Add food to your kitchen screen, the receipt scan (personal details blurred), the Adding food to your kitchen screen, the Ready now list with Spicy Herb Cheese Balls, Banana Energy Bites and Avocado and Tomato Salsa",
+   "overlays": [
+    {
+     "head": "Before you put the <br>groceries away:",
+     "from": 0,
+     "to": 1.5,
+     "at": "top"
+    },
+    {
+     "head": "Open iEatz.",
+     "from": 1.7,
+     "to": 2.7,
+     "at": "top"
+    },
+    {
+     "head": "Scan the receipt.",
+     "from": 2.85,
+     "to": 5.15,
+     "at": "top"
+    },
+    {
+     "head": "About ten seconds.",
+     "from": 5.3,
+     "to": 6.6,
+     "at": "top"
+    },
+    {
+     "eyebrow": "Ready now",
+     "head": "What you can <br><span class=\"accent\">make tonight.</span>",
+     "sub": "Free on iOS and Android.",
+     "from": 6.85,
+     "at": "top"
+    }
+   ],
+   "hookType": "how-to",
+   "why": "The whole receipt scan from the first screen to the list of meals. The one reel that shows how it works.",
+   "app": "Import a receipt, iEatz adds what you bought (it says this usually takes about 10 seconds) and lists what is ready to cook now.",
+   "scrim": "strong"
+  }
+ ]
+}

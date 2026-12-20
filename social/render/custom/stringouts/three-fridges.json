@@ -1,0 +1,48 @@
+{
+ "out": "assets/video/raw/dec/three-fridges.mp4",
+ "segments": [
+  {
+   "clip": "assets/video/raw/lib/TikTok_Ad1.mov",
+   "in": 1.0,
+   "out": 3.0,
+   "mute": true
+  },
+  {
+   "clip": "assets/video/raw/lib/TikTok_Ad_2.1.mov",
+   "in": 0.2,
+   "out": 2.2,
+   "mute": true
+  },
+  {
+   "clip": "assets/video/raw/lib/Brooke_stare_crop.mp4",
+   "in": 0.0,
+   "out": 0.95,
+   "mute": true
+  },
+  {
+   "app": "assets/video/raw/drive/ScreenRecording_11-02-2026_07-08-19_1.mp4",
+   "in": 0.2,
+   "out": 2.2,
+   "y": 380
+  },
+  {
+   "app": "assets/video/raw/drive/ScreenRecording_11-02-2026_07-10-47_1.mp4",
+   "in": 7.8,
+   "out": 9.2,
+   "y": 300,
+   "hold": 0.8
+  },
+  {
+   "clip": "assets/video/raw/lib/TikTok_Ad1.mov",
+   "in": 18.65,
+   "out": 20.35,
+   "mute": true
+  },
+  {
+   "clip": "assets/video/raw/lib/TikTok_Ad1.mov",
+   "in": 20.5,
+   "out": 21.85,
+   "mute": true
+  }
+ ]
+}

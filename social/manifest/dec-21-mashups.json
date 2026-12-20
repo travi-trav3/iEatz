@@ -1,0 +1,83 @@
+{
+ "batch": "dec-21-mashups",
+ "createdAt": "2026-12-20",
+ "organization": {
+  "name": "Applied Intelligence Co.",
+  "id": "6a138b7d82bb2ed009fed356"
+ },
+ "channels": {
+  "instagram": {
+   "id": "6a14b495c687a22dd4267bfc"
+  },
+  "tiktok": {
+   "id": "6b28063d01be4a856c8a41f8"
+  }
+ },
+ "renderBatch": "social/render/batches/dec-21-mashups.json",
+ "note": "Three mashup reels from the clip inventory, drafted on Instagram and TikTok. Concepts M8, M3, M4 kept by Travis 2026-12-20. M1 was cut and dropped after review. The creative reviewer returned FIX on all four first cuts; M8, M3 and M4 were recut on its notes and not sent back a second time. M3 is close to the Dec 17 draft dc2r (same haul, same punchline): schedule one of the two.",
+ "posts": [
+  {
+   "id": "m8-three-fridges",
+   "file": "assets/social/dec21/m8-three-fridges.mp4",
+   "bufferAssetId": "6b2810b280bc9dc34314bfd8",
+   "channel": "instagram",
+   "type": "reel",
+   "status": "draft",
+   "dueAt": "2027-01-02T17:15:00-08:00",
+   "bufferPostId": "6b2810e5cdca2b4c2a9e9492",
+   "sound": "Sweet Tooth, Lightbox Music (from Buffer's trending list, picked by title, not heard)"
+  },
+  {
+   "id": "m8-three-fridges-tt",
+   "file": "assets/social/dec21/m8-three-fridges.mp4",
+   "bufferAssetId": "6b2810b280bc9dc34314bfd8",
+   "channel": "tiktok",
+   "status": "draft",
+   "dueAt": "2027-01-02T17:15:00-08:00",
+   "bufferPostId": "6b2810e60a2e7b2b428453b7",
+   "sound": "none. The file carries only quiet room sound. TikTok needs a sound added before it posts."
+  },
+  {
+   "id": "m3-zero-plan",
+   "file": "assets/social/dec21/m3-zero-plan.mp4",
+   "bufferAssetId": "6b2810b24068b6b35bd41386",
+   "channel": "instagram",
+   "type": "reel",
+   "status": "draft",
+   "dueAt": "2027-01-05T17:15:00-08:00",
+   "bufferPostId": "6b2810e7c7a6e541bd50b546",
+   "sound": "Delicato Pizzicato, Global Genius (from Buffer's trending list, picked by title, not heard)"
+  },
+  {
+   "id": "m3-zero-plan-tt",
+   "file": "assets/social/dec21/m3-zero-plan.mp4",
+   "bufferAssetId": "6b2810b24068b6b35bd41386",
+   "channel": "tiktok",
+   "status": "draft",
+   "dueAt": "2027-01-05T17:15:00-08:00",
+   "bufferPostId": "6b2810e8544619e16025ce40",
+   "sound": "none. The file carries only quiet room sound. TikTok needs a sound added before it posts."
+  },
+  {
+   "id": "m4-after-unpack",
+   "file": "assets/social/dec21/m4-after-unpack.mp4",
+   "bufferAssetId": "6b2810b3cbd8112721684ea5",
+   "channel": "instagram",
+   "type": "reel",
+   "status": "draft",
+   "dueAt": "2027-01-09T17:15:00-08:00",
+   "bufferPostId": "6b2810e91ade8fa540af4acd",
+   "sound": "Good Times Tonight, Fellow Travelers (from Buffer's trending list, picked by title, not heard)"
+  },
+  {
+   "id": "m4-after-unpack-tt",
+   "file": "assets/social/dec21/m4-after-unpack.mp4",
+   "bufferAssetId": "6b2810b3cbd8112721684ea5",
+   "channel": "tiktok",
+   "status": "draft",
+   "dueAt": "2027-01-09T17:15:00-08:00",
+   "bufferPostId": "6b2810e978d95f3ab2043b4a",
+   "sound": "none. The file carries only quiet room sound. TikTok needs a sound added before it posts."
+  }
+ ]
+}

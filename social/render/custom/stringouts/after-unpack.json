@@ -1,0 +1,49 @@
+{
+ "out": "assets/video/raw/dec/after-unpack.mp4",
+ "segments": [
+  {
+   "clip": "assets/video/raw/drive/IMG_2108.MOV",
+   "in": 0.2,
+   "out": 1.8
+  },
+  {
+   "app": "assets/video/raw/drive/ScreenRecording_11-02-2026_07-05-10_1.mp4",
+   "in": 1.2,
+   "out": 2.4,
+   "y": 300
+  },
+  {
+   "app": "assets/video/raw/drive/ScreenRecording_11-02-2026_07-05-10_1.mp4",
+   "in": 7,
+   "out": 9.4,
+   "y": 170,
+   "blur": [
+    [
+     200,
+     700,
+     810,
+     240
+    ],
+    [
+     200,
+     1260,
+     810,
+     270
+    ]
+   ]
+  },
+  {
+   "app": "assets/video/raw/drive/ScreenRecording_11-02-2026_07-05-10_1.mp4",
+   "in": 12.4,
+   "out": 13.9,
+   "y": 300
+  },
+  {
+   "app": "assets/video/raw/drive/ScreenRecording_11-02-2026_07-08-19_1.mp4",
+   "in": 11.38,
+   "out": 11.42,
+   "y": 812,
+   "hold": 3.6
+  }
+ ]
+}

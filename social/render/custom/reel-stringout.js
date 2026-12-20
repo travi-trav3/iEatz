@@ -6,7 +6,8 @@
 //
 // Spec: { "out": "assets/video/raw/dec/<name>.mp4", "bg": "0E4A2A"?, "segments": [ ... ] }
 // A segment is one of:
-//   { "clip": "<file>", "in": s, "out": s, "speed": 1? }            phone footage, filled to 1080x1920, own sound kept
+//   { "clip": "<file>", "in": s, "out": s, "speed": 1?, "mute": true? }  phone footage, filled to 1080x1920, own sound kept
+//                                                                   (mute: silence it, for a cut out of an ad with a voiceover)
 //   { "app":  "<file>", "in": s, "out": s, "speed": 1?, "y": 300?,  an app screen recording shown as a card on the brand
 //     "blur": [[x, y, w, h], ...]?, "hold": s? }                 green, top at 690 px so the type sits above it.
 //                                                                   y = first source row shown (crops the status bar);
@@ -36,7 +37,7 @@ spec.segments.forEach((s, i) => {
     const dur = (s.out - s.in) / sp;
     const at = []; let x = sp; while (x > 2) { at.push('atempo=2'); x /= 2; } while (x < 0.5) { at.push('atempo=0.5'); x *= 2; } at.push(`atempo=${x}`);
     ff(['-ss', String(s.in), '-t', String(s.out - s.in), '-i', path.join(REPO, s.clip), '-f', 'lavfi', '-t', String(dur), '-i', 'anullsrc=r=48000:cl=stereo',
-      '-filter_complex', `[0:v]setpts=PTS/${sp},scale=${W}:${H}:force_original_aspect_ratio=increase,crop=${W}:${H},setsar=1,fps=30[v];[0:a]${at.join(',')},aresample=48000[a0];[a0][1:a]amix=inputs=2:duration=longest:normalize=0[a]`,
+      '-filter_complex', `[0:v]setpts=PTS/${sp},scale=${W}:${H}:force_original_aspect_ratio=increase,crop=${W}:${H},setsar=1,fps=30[v];[0:a]${at.join(',')}${s.mute ? ',volume=0' : ''},aresample=48000[a0];[a0][1:a]amix=inputs=2:duration=longest:normalize=0[a]`,
       '-map', '[v]', '-map', '[a]', '-t', String(dur), ...ENC, out]);
   } else if (s.app) {
     const hold = s.hold || 0, dur = (s.out - s.in) / sp + hold, y = s.y == null ? 300 : s.y;
