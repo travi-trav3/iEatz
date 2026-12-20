@@ -14,8 +14,9 @@ Buffer: Instagram's API cannot attach library music, and it posts audio inside t
   Instagram business account, and business accounts are only cleared for that library, not for
   the trending songs a personal account sees. The license covers Meta platforms, so a reel with a
   bed goes to Instagram and Facebook only: never reuse that MP4 on Pinterest, TikTok or YouTube.
-- **Voiceovers:** your own voice, recorded as a phone voice memo (`.m4a` is fine). One take of
-  the reel's headline and one line after it, 3 to 6 seconds. No AI voices.
+- **Voiceovers:** your own voice, recorded as a phone voice memo (`.m4a` is fine), or an AI
+  voice that sounds human (F-032, Dec 20 2026). One take of the reel's headline and one line
+  after it, 3 to 6 seconds.
 - `fixtures/` holds generated test signals for `batches/v2-audio-smoke.json`. Never publish them.
 
 Name files for what they are: `bed-<mood>-<source-id>.mp3`, `vo-<post-file>.m4a`.

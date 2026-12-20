@@ -133,4 +133,11 @@ See `../concepts/approved.md`.
 
 ## New since the rewrite
 
-_Add the next rule here as F-032._
+- **F-032 (Dec 20 2026)** AI voices are allowed if they are human-like. Travis: "Yes, allow Ai
+  voices if they are human like". This replaces "No AI voices" in `assets/audio/README.md`.
+  How we apply it (Claude's reading, not Travis's words): a clone of a real person's voice with
+  that person's consent, never a stock narrator. Travis listens to every draft before it is
+  scheduled, because Claude cannot hear the result. A post with an AI voice sets the AI-generated
+  flag in Buffer, which TikTok requires for realistic synthetic audio.
+
+_Add the next rule here as F-033._
