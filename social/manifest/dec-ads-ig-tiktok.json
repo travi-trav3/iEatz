@@ -1,0 +1,88 @@
+{
+ "batch": "dec-ads-ig-tiktok",
+ "createdAt": "2026-12-20",
+ "organization": {
+  "name": "Applied Intelligence Co.",
+  "id": "6a138b7d82bb2ed009fed356"
+ },
+ "channels": {
+  "instagram": {
+   "id": "6a14b495c687a22dd4267bfc"
+  },
+  "tiktok": {
+   "id": "6b28063d01be4a856c8a41f8"
+  }
+ },
+ "note": "The three finished ads from Slack #marketing, posted as they were made, to Instagram (reel, shared to feed) and TikTok. Scheduled, not drafted, because Travis asked for that on 2026-12-20. Video went up by Buffer asset id. Tik_Tok_melody.mp4 was held: it shows a photo of groceries being read (F-001). Open when scheduled: rights for the three women on camera, whether these already ran on TikTok, and the audio was not listened to. The fridge ad and the Brooke ad each show a recipe card before its photo loads (F-029); left in because the ads are finished cuts.",
+ "posts": [
+  {
+   "file": "Brooke_ad.MOV",
+   "driveId": "1HCfjC1hWderlxwJF2HuBEzhsESRMV3g1",
+   "bufferAssetId": "6b2807f0be1551a467d442eb",
+   "channel": "instagram",
+   "type": "reel",
+   "status": "scheduled",
+   "dueAt": "2026-12-22T17:15:00-08:00",
+   "bufferPostId": "6b280a0dcdca2b4c2a9bb325",
+   "firstComment": "what's the one thing in your fridge you never know what to do with?"
+  },
+  {
+   "file": "Brooke_ad.MOV",
+   "driveId": "1HCfjC1hWderlxwJF2HuBEzhsESRMV3g1",
+   "bufferAssetId": "6b2807f0be1551a467d442eb",
+   "channel": "tiktok",
+   "status": "scheduled",
+   "dueAt": "2026-12-22T17:15:00-08:00",
+   "bufferPostId": "6b280a0e0a2e7b2b42816f2c",
+   "tiktok": {
+    "isBrandOrganic": true
+   }
+  },
+  {
+   "file": "TikTok2.2.mov",
+   "driveId": "1-uAYfP5cVZYKhg9E-CIyb-xQNm3niBpH",
+   "bufferAssetId": "6b280983437a3cfb8ff90eda",
+   "channel": "instagram",
+   "type": "reel",
+   "status": "scheduled",
+   "dueAt": "2026-12-26T17:15:00-08:00",
+   "bufferPostId": "6b280a0f78d95f3ab2018dd2",
+   "firstComment": "be honest, how long do you stare at the fridge before giving up?"
+  },
+  {
+   "file": "TikTok2.2.mov",
+   "driveId": "1-uAYfP5cVZYKhg9E-CIyb-xQNm3niBpH",
+   "bufferAssetId": "6b280983437a3cfb8ff90eda",
+   "channel": "tiktok",
+   "status": "scheduled",
+   "dueAt": "2026-12-26T17:15:00-08:00",
+   "bufferPostId": "6b280a101ade8fa540ac7a48",
+   "tiktok": {
+    "isBrandOrganic": true
+   }
+  },
+  {
+   "file": "TikTok_Ad2.mov",
+   "driveId": "1OqRQCXlrS6LVxejW2ZZeYyr9qF88icuI",
+   "bufferAssetId": "6b28098380bc9dc34314b827",
+   "channel": "instagram",
+   "type": "reel",
+   "status": "scheduled",
+   "dueAt": "2026-12-29T17:15:00-08:00",
+   "bufferPostId": "6b280a1178d95f3ab2018dda",
+   "firstComment": "what did you buy this week with zero plan for it?"
+  },
+  {
+   "file": "TikTok_Ad2.mov",
+   "driveId": "1OqRQCXlrS6LVxejW2ZZeYyr9qF88icuI",
+   "bufferAssetId": "6b28098380bc9dc34314b827",
+   "channel": "tiktok",
+   "status": "scheduled",
+   "dueAt": "2026-12-29T17:15:00-08:00",
+   "bufferPostId": "6b280a12cdca2b4c2a9bb8d7",
+   "tiktok": {
+    "isBrandOrganic": true
+   }
+  }
+ ]
+}
