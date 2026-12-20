@@ -1,0 +1,43 @@
+{
+  "description": "Index of video that exists for iEatz and where each file lives. Raw video is never committed (assets/video/raw/ is ignored), so this file is how a session knows what footage there is. Add an entry the day a clip is first seen. 'reviewed' means someone watched it and wrote what it literally shows; never plan a post from an entry that is not reviewed.",
+  "howToFetch": {
+    "drive": "Files in the Drive inbox are link-shared: curl -sL \"https://drive.google.com/uc?export=download&id=<file id>\" -o assets/video/raw/lib/<name>. List them with a Drive search: '1blKSlrZMasGCS2YIqQFo2c1F8enCpBWf' in ancestors and mimeType contains 'video/'.",
+    "slack": "The Slack connector reads files up to 10 MB by file id. Anything larger has to be moved to the Drive inbox (folder '2 video clips') by a person."
+  },
+  "beforeUse": [
+    "Watch it and fill in 'shows' and 'reviewed'.",
+    "Check every claim in it against the truth rules. Older material may say 'scan your pantry' or show a camera reading food, which the app does not do (F-001).",
+    "Check the app screens in it are the current app and every recipe card has its photo (F-029).",
+    "A face or a voice needs that person's OK for organic and for paid use. Record who said yes in 'rights'.",
+    "Check whether it already ran on the iEatz TikTok or Instagram. A straight repost of an old video is a repeat; a re-cut with a new hook is not."
+  ],
+  "slack": [
+    { "id": "sl-ios-aisle", "file": "Image from iOS.mp4", "slackFileId": "F0C9LPT38UX", "channel": "#marketing", "postedBy": "Korian", "posted": "2026-10-17", "sizeMB": 2.5, "status": "pulled", "reviewed": "2026-12-20",
+      "format": "720x1280, 5.7 s, with sound",
+      "shows": "Walking down a grocery store aisle, phone held over a green cart. The cart holds a bag of green beans, a rice pouch, a carton of organic pasture-raised eggs, a red juice bottle, a four-pack with green lids and bananas. No faces close up; shoppers far down the aisle.",
+      "use": "B-roll for a shop or haul reel. Low resolution (720 wide), so use it small or as a quick cut, never as a held hero shot.",
+      "rights": "Korian's own footage." },
+    { "id": "sl-tiktok-melody", "file": "Tik_Tok_melody.mp4", "slackFileId": "F0APGPHTN3C", "channel": "#marketing", "postedBy": "Korian", "posted": "2026-03-28", "sizeMB": 18.5, "status": "blocked-over-10MB", "reviewed": null, "shows": null },
+    { "id": "sl-tiktok-2-2", "file": "TikTok2.2.mov", "slackFileId": "F0AP1ADUR8F", "channel": "#marketing", "postedBy": "Korian", "posted": "2026-03-28", "sizeMB": 26.9, "status": "blocked-over-10MB", "reviewed": null, "shows": null },
+    { "id": "sl-tiktok-ad-2-1", "file": "TikTok_Ad_2.1.mov", "slackFileId": "F0APEMJD1SS", "channel": "#marketing", "postedBy": "Korian", "posted": "2026-03-28", "sizeMB": 29.4, "status": "blocked-over-10MB", "reviewed": null, "shows": null },
+    { "id": "sl-tiktok-ad-2", "file": "TikTok_Ad2.mov", "slackFileId": "F0APVLQ56AV", "channel": "#marketing", "postedBy": "Korian", "posted": "2026-03-28", "sizeMB": 29.5, "status": "blocked-over-10MB", "reviewed": null, "shows": null },
+    { "id": "sl-tiktok-ad-1", "file": "TikTok_Ad1.mov", "slackFileId": "F0APGPK1674", "channel": "#marketing", "postedBy": "Korian", "posted": "2026-03-28", "sizeMB": 26.9, "status": "blocked-over-10MB", "reviewed": null, "shows": null },
+    { "id": "sl-brooke-ad", "file": "Brooke_ad.MOV", "slackFileId": "F0APGTT7YEN", "channel": "#marketing", "postedBy": "Korian", "posted": "2026-03-28", "sizeMB": 14.1, "status": "blocked-over-10MB", "reviewed": null, "shows": null,
+      "rights": "The file name suggests a named person on camera. Confirm with Korian that she agreed to organic and paid use before anything is cut from it." },
+    { "id": "sl-dinner-ad", "file": "DinnerAd.mov", "slackFileId": "F0C5Q98L2B1", "channel": "#marketing", "postedBy": "Korian", "posted": "2026-10-01", "sizeMB": 26.2, "status": "blocked-over-10MB", "reviewed": null, "shows": null }
+  ],
+  "slackNote": "Posted by Korian on 2026-03-28 as 'marketing material in production' he planned to put paid spend behind, plus one more ad on 2026-10-01. A teammate called them 'SOLID'. None of the seven large files has been seen by a session yet.",
+  "drive": {
+    "folder": "1blKSlrZMasGCS2YIqQFo2c1F8enCpBWf",
+    "checked": "2026-12-20",
+    "count": "38 video files, about 31 unique",
+    "groups": [
+      { "files": "IMG_2090 to IMG_2108 (.MOV)", "uploaded": "2026-11-02", "shows": "The Nov 1 Harris Teeter store run and haul. Cut into the haul reel and the $86.63 reel." },
+      { "files": "IMG_2119 to IMG_2126 (.MOV)", "uploaded": "2026-11-02", "shows": "Cooking and plate footage from the same weekend, including Monday's breakfast plate." },
+      { "files": "ScreenRecording_11-02-2026 (four files), Rec_Scan.mp4", "uploaded": "2026-11-01 to 11-02", "shows": "Real app recordings: receipt scan of the $86.63 receipt, onboarding, the goal screen, the 'Ready now' recipes screen." },
+      { "files": "IMG_2144 to IMG_2147 (.MOV)", "uploaded": "2026-11-09", "shows": "The waste videos (food going in the bin). Source of the bin reel." },
+      { "files": "iEatz_Client_Setup_Tutorial.mp4, iEatz_Invite_A_Client.mp4, iEatz_Client_App_Experience.mp4", "uploaded": "2026-12-08", "shows": "Not reviewed. Names suggest tutorials for a client or coach feature. Sitting in the inbox root, not in a subfolder." }
+    ],
+    "note": "Per-clip descriptions for the November files are in social/feedback/LOG.md and the batch ledgers that cut them (footageClaim). They have not been re-watched for this index."
+  }
+}

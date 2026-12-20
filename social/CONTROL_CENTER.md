@@ -74,6 +74,8 @@ Changes from the old playbook, agreed Dec 20 2026:
    `feedback/README.md`. Travis's notes on Buffer posts are the feedback channel.
 2. **Concepts.** Write the week's concept cards (`concepts/README.md`). Travis keeps or kills
    each one. Nothing is rendered before this.
+   Before writing cards, read `assets/video/footage.json` (what video exists and where it
+   lives) and run `photo-usage.js`. Concepts come from the footage and photos we have.
 3. **Build** only the kept concepts. Ledger row first (`manifest/<batch>.json`) with `why`,
    `app`, `hook`, photo and copy. Photos: `node social/render/photo-usage.js`, own photos first.
 4. **Render.** `render-batch.js`, `render-motion.js`, `render-footage.js`. Layouts and props are
