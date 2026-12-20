@@ -1,0 +1,1231 @@
+{
+  "name": "oct-26-nov-1",
+  "createdAt": "2026-10-22",
+  "note": "Bridge batch, Mon Oct 26 to Sun Nov 1, both channels, planned Oct 22 under the round-one composition rules (steps interiors, one badge home per surface, underline never wraps, flagged photos refused). Instagram: a Monday board reel, a Tuesday three-dinner carousel from the same board, the Wednesday COOKBOOK receipt reel (the week's comment-COOKBOOK post, a reel because the ask has to be earned by content), the Thursday send-this (series ledger), a Friday herbs-to-pesto split and a Sunday text thread. Pinterest: two pins a weekday; five to the two live recipe pages, one to the cookbook with the password in the URL and description, four to the App Store. Every photo opened before use: fridge-stocked, fridge-real-mess, fridge-organized, fridge-full-produce, mother-child-cooking, mother-child-meal, couple-cooking and woman-grocery-shopping are now flagged brand-in-frame (the fridge category is down to two anti-fridge shots: the photo brief needs clean fridge shelves first). Receipt math: 6.49 + 2.29 + 5.99 + 3.49 + 1.98 + 0.99 + 2.99 + 7.99 + 1.79 = 34.00. All four receipt dishes are real cookbook recipes. Reels are silent until a Meta Sound Collection bed arrives in the Drive inbox; they can be re-rendered and swapped in Buffer by URL.",
+  "posts": [
+    {
+      "file": "o26-ig-reel",
+      "w": 1080,
+      "h": 1920,
+      "template": "bleed",
+      "footer": "badge-br",
+      "motion": {
+        "duration": 7,
+        "fps": 24
+      },
+      "photo": "food/prep-spread-greens.jpg",
+      "objPos": "50% 42%",
+      "photoClaim": "an outdoor prep table seen from above: hands chopping red peppers and lettuce on a long wooden board, avocado halves, plates of cucumber and cherry tomatoes, a bowl of dressing and a pan of toasted pine nuts",
+      "head": "Peppers, lettuce, an avocado, a bowl of tomatoes. That is dinner.",
+      "sub": "Add what is on the board to iEatz and it writes the recipe, calories and protein worked out.",
+      "why": "A prep table is a recipe nobody has written yet; the hook names four things and calls it dinner.",
+      "app": "Add what is on the board to iEatz and it writes the recipe with calories and protein."
+    },
+    {
+      "file": "o27-ig-carousel",
+      "w": 1080,
+      "h": 1350,
+      "slides": [
+        {
+          "template": "poster",
+          "footer": "badge-bl",
+          "head": "What is on the board, <span class=\"u\">three ways</span>",
+          "body": "One cutting board, eight things on it, three dinners. Steps on the slides.",
+          "readout": [
+            {
+              "label": "on the board",
+              "value": "8"
+            },
+            {
+              "label": "dinners",
+              "value": "3"
+            },
+            {
+              "label": "longest",
+              "value": "20 min"
+            }
+          ]
+        },
+        {
+          "template": "bleed",
+          "photo": "food/cutting-board-veg.jpg",
+          "objPos": "50% 55%",
+          "photoClaim": "a wooden cutting board with half an avocado, cherry tomatoes, two eggs, three mushrooms, a sliced jalapeno, spinach, arugula and scallions, with a frying pan above it",
+          "head": "Avocado, eggs, tomatoes, mushrooms, <span class=\"accent\">greens</span>",
+          "sub": "The board. Three dinners follow."
+        },
+        {
+          "template": "steps",
+          "photo": "food/veggie-bowl-eggs.jpg",
+          "objPos": "50% 40%",
+          "photoClaim": "a blue bowl of dressed greens with sesame, half an avocado topped with grated carrot, tomatoes, cucumber ribbons, jammy egg halves and watermelon radish, on a wooden table",
+          "eyebrow": "Dinner one, 15 minutes",
+          "head": "Greens, egg and avocado bowl",
+          "steps": [
+            "Jammy <b>eggs</b>: 7 minutes in boiling water, then straight into cold.",
+            "Dress the <b>greens</b> with lemon, oil and sesame; add the tomatoes and cucumber.",
+            "Egg halves on top, <b>avocado</b> on the side with a little salt."
+          ],
+          "readout": [
+            {
+              "label": "protein",
+              "value": "20 g"
+            },
+            {
+              "label": "time",
+              "value": "15 min"
+            },
+            {
+              "label": "serves",
+              "value": "1"
+            }
+          ]
+        },
+        {
+          "template": "steps",
+          "photo": "food/tomato-toast.jpg",
+          "objPos": "50% 82%",
+          "photoClaim": "roasted cherry tomatoes with sesame and parsley on a thick slice of toast spread with ricotta, on a grey plate with a fork and knife",
+          "eyebrow": "Dinner two, 20 minutes",
+          "head": "Roasted tomato ricotta toast",
+          "steps": [
+            "Roast the <b>tomatoes</b> with oil, salt and a pinch of chilli, 15 minutes at 425.",
+            "Toast thick bread, spread it with <b>ricotta</b>.",
+            "Tomatoes on top, sesame and parsley over."
+          ],
+          "readout": [
+            {
+              "label": "protein",
+              "value": "16 g"
+            },
+            {
+              "label": "time",
+              "value": "20 min"
+            },
+            {
+              "label": "serves",
+              "value": "2"
+            }
+          ]
+        },
+        {
+          "template": "list",
+          "eyebrow": "Dinner three, 10 minutes",
+          "head": "Mushroom, scallion and <span class=\"accent\">spinach eggs</span>",
+          "items": [
+            {
+              "t": "Mushrooms first",
+              "s": "sliced, hot pan with oil, 4 minutes"
+            },
+            {
+              "t": "Scallions and spinach",
+              "s": "in for one minute"
+            },
+            {
+              "t": "Eggs over the top",
+              "s": "lid on, 3 minutes, jalapeno if you want it"
+            }
+          ],
+          "readout": [
+            {
+              "label": "protein",
+              "value": "22 g"
+            },
+            {
+              "label": "pans",
+              "value": "1"
+            }
+          ]
+        }
+      ],
+      "why": "One board, three different dinners: the same eight things are not one meal, they are a week.",
+      "app": "Add the board to iEatz and it writes the version for what you actually have, protein counted."
+    },
+    {
+      "file": "o28-ig-reel",
+      "w": 1080,
+      "h": 1920,
+      "template": "receipt",
+      "footer": "badge-bl",
+      "motion": {
+        "duration": 8,
+        "fps": 24
+      },
+      "store": "Market",
+      "meta": "Wednesday · 5:40 PM · 9 items",
+      "lines": [
+        {
+          "item": "Chicken breast 1 lb",
+          "price": "6.49"
+        },
+        {
+          "item": "Broccoli crowns",
+          "price": "2.29"
+        },
+        {
+          "item": "Ground beef 1 lb",
+          "price": "5.99"
+        },
+        {
+          "item": "Sweet potatoes 3 lb",
+          "price": "3.49"
+        },
+        {
+          "item": "Black beans, 2 cans",
+          "price": "1.98"
+        },
+        {
+          "item": "Corn, can",
+          "price": "0.99"
+        }
+      ],
+      "total": "$34.00",
+      "dishes": [
+        {
+          "name": "One-pan garlic chicken & broccoli",
+          "when": "Mon · 25m"
+        },
+        {
+          "name": "Ground beef & sweet potato skillet",
+          "when": "Tue · 25m"
+        },
+        {
+          "name": "Black bean & corn quesadillas",
+          "when": "Wed · 15m"
+        },
+        {
+          "name": "Shrimp & zucchini stir-fry",
+          "when": "Thu · 15m"
+        }
+      ],
+      "sticker": "4 dinners",
+      "head": "$34. <em>Four cookbook dinners.</em>",
+      "moreCount": 3,
+      "why": "A $34 receipt read as four named cookbook dinners, with the week printed under the total.",
+      "app": "Receipt-to-meals plus the cookbook: every recipe has an Instacart list, comment COOKBOOK to get it.",
+      "status": "retracted",
+      "note": "2026-10-28: Korian (Slack #marketing, Oct 26): the comment-COOKBOOK intent was too buried in the last cookbook post; Travis: the next one is cookbook-first and obvious. Replaced by o28-ig-reel-v2 before it published"
+    },
+    {
+      "file": "o30-ig-split",
+      "w": 1080,
+      "h": 1350,
+      "template": "split",
+      "footer": "badge-br",
+      "top": {
+        "photo": "lifestyle/chop-cilantro.jpg",
+        "objPos": "50% 62%",
+        "label": "6:05 PM, the last of the cilantro"
+      },
+      "bottom": {
+        "photo": "food/pasta-dark-fork.jpg",
+        "objPos": "50% 50%"
+      },
+      "photoClaim": "hands chopping a bunch of cilantro on a wooden board with a glass jar beside it; below, a fork lifting linguine coated in green herb pesto against a dark background",
+      "seam": "Herbs to <em>pesto</em>",
+      "cap": "The wilting bunch, the parmesan end, olive oil, a lemon, a bag of linguine. Add the five to iEatz. <b>15 min</b>",
+      "why": "Before and after on one frame: the bunch going soft becomes the dinner.",
+      "app": "Add the five to iEatz and it writes the pesto pasta, with the protein estimated."
+    },
+    {
+      "file": "o01-ig-poster",
+      "w": 1080,
+      "h": 1350,
+      "template": "poster",
+      "footer": "badge-bl",
+      "head": "Sunday: every green <span class=\"u\">gets a job</span>",
+      "body": "Kale is soup. Spinach is the eggs. Lemons are the dressing. Cucumber is lunch. Add the week's produce to iEatz on Sunday and it writes the dinners around it before anything goes soft.",
+      "readout": [
+        {
+          "label": "produce",
+          "value": "5 things"
+        },
+        {
+          "label": "dinners",
+          "value": "4"
+        },
+        {
+          "label": "wasted",
+          "value": "0"
+        }
+      ],
+      "why": "Deciding on Sunday is the whole trick; the app does the deciding.",
+      "app": "Add the week's produce and iEatz writes the dinners around it."
+    },
+    {
+      "file": "p26a-pin-poster",
+      "w": 1000,
+      "h": 1500,
+      "template": "poster",
+      "footer": "badge-bl",
+      "head": "Five breakfasts, <span class=\"u\">ten minutes</span>",
+      "body": "Cottage cheese toast, savory oats with a jammy egg, a freezer berry yogurt bowl, a black bean and egg skillet, a peanut banana shake.",
+      "readout": [
+        {
+          "label": "recipes",
+          "value": "5"
+        },
+        {
+          "label": "minutes",
+          "value": "10 or less"
+        },
+        {
+          "label": "protein",
+          "value": "15 g plus"
+        }
+      ],
+      "why": "Five named breakfasts, each under ten minutes and over 15 g: the numbers are the pitch.",
+      "app": "Recipes on the breakfasts page, protein per serving on every one."
+    },
+    {
+      "file": "p26b-pin-bleed",
+      "w": 1000,
+      "h": 1500,
+      "template": "bleed",
+      "footer": "badge-br",
+      "photo": "food/cutting-board-veg.jpg",
+      "objPos": "50% 55%",
+      "photoClaim": "a wooden cutting board with half an avocado, cherry tomatoes, two eggs, three mushrooms, a sliced jalapeno, spinach, arugula and scallions, with a frying pan above it",
+      "head": "<span class=\"accent\">Add the board,</span> get the recipe",
+      "sub": "Avocado, eggs, tomatoes, mushrooms, greens. Tell iEatz what is on the board and it writes dinner, calories and protein included.",
+      "why": "The board is the input; naming what is on it is the whole workflow.",
+      "app": "Tell iEatz what is on the board and it writes dinner with calories and protein, missing items to Instacart."
+    },
+    {
+      "file": "p27a-pin-steps",
+      "w": 1000,
+      "h": 1500,
+      "template": "steps",
+      "footer": "badge-bl",
+      "photo": "food/tomato-toast.jpg",
+      "objPos": "50% 82%",
+      "photoClaim": "roasted cherry tomatoes with sesame and parsley on a thick slice of toast spread with ricotta, on a grey plate with a fork and knife",
+      "eyebrow": "Dinner, 20 minutes",
+      "head": "Roasted tomato ricotta toast",
+      "steps": [
+        "Roast the <b>tomatoes</b> with oil, salt and a pinch of chilli, 15 minutes at 425.",
+        "Toast thick bread, spread it with <b>ricotta</b>.",
+        "Tomatoes on top, sesame and parsley over."
+      ],
+      "readout": [
+        {
+          "label": "protein",
+          "value": "16 g"
+        },
+        {
+          "label": "time",
+          "value": "20 min"
+        },
+        {
+          "label": "serves",
+          "value": "2"
+        }
+      ],
+      "why": "A 20-minute dinner that is mostly roasting tomatoes; the photo is the proof.",
+      "app": "iEatz writes dinners like this from what is in the fridge, protein estimated.",
+      "status": "retracted",
+      "note": "2026-10-26: recipe-name headline (F-005); replaced by p27a-pin-steps-v2 before it published"
+    },
+    {
+      "file": "p27b-pin-list",
+      "w": 1000,
+      "h": 1500,
+      "template": "list",
+      "footer": "badge-bl",
+      "eyebrow": "Kids dinner, 12 minutes",
+      "head": "Cheesy egg and black bean <span class=\"accent\">quesadillas</span>",
+      "items": [
+        {
+          "t": "Mash half a can of black beans",
+          "s": "scramble into four eggs"
+        },
+        {
+          "t": "Cheddar in a tortilla, eggs on top, fold",
+          "s": "3 minutes a side"
+        },
+        {
+          "t": "Triangles for small hands",
+          "s": "spinach and jalapeno in the grown-up one"
+        }
+      ],
+      "readout": [
+        {
+          "label": "protein",
+          "value": "24 g"
+        },
+        {
+          "label": "time",
+          "value": "12 min"
+        },
+        {
+          "label": "pans",
+          "value": "1"
+        }
+      ],
+      "why": "The highest-protein dinner on the page that kids ask for again, in three moves.",
+      "app": "Recipe on the kids dinners page; iEatz counts the protein on versions built from what you have."
+    },
+    {
+      "file": "p28a-pin-poster",
+      "w": 1000,
+      "h": 1500,
+      "template": "poster",
+      "footer": "badge-bl",
+      "head": "30 dinners. Every one <span class=\"u\">shops itself.</span>",
+      "body": "The Real Food Cookbook: 30 healthy meals under 30 minutes, each with a tap-to-shop Instacart list. Free.",
+      "readout": [
+        {
+          "label": "recipes",
+          "value": "30"
+        },
+        {
+          "label": "each under",
+          "value": "30 min"
+        },
+        {
+          "label": "instacart lists",
+          "value": "30"
+        }
+      ],
+      "strip": true,
+      "why": "Thirty dinners that each shop themselves: the Instacart list is the feature.",
+      "app": "The cookbook: 30 recipes, each with a tap-to-shop Instacart list."
+    },
+    {
+      "file": "p28b-pin-bleed",
+      "w": 1000,
+      "h": 1500,
+      "template": "bleed",
+      "footer": "badge-br",
+      "photo": "lifestyle/cooking-roast-at-stove-carve.jpg",
+      "objPos": "45% 50%",
+      "photoClaim": "hands carving a roast chicken on a sheet pan at the stove, a pot of corn and a small saucepan beside it",
+      "head": "One roast chicken, four dinners",
+      "sub": "Carve it, add the meat to iEatz with whatever else is in the fridge, and it writes the rest of the week.",
+      "why": "One roast becomes four dinners when something plans the leftovers.",
+      "app": "Add the carved meat to iEatz with the rest of the fridge and it writes the week."
+    },
+    {
+      "file": "p29a-pin-list",
+      "w": 1000,
+      "h": 1500,
+      "template": "list",
+      "footer": "badge-bl",
+      "eyebrow": "Breakfast, 10 minutes",
+      "head": "Savory oats with a <span class=\"accent\">jammy egg</span>",
+      "items": [
+        {
+          "t": "Oats like risotto",
+          "s": "rolled oats, broth, a knob of butter, 6 minutes"
+        },
+        {
+          "t": "Parmesan and pepper",
+          "s": "stirred in off the heat"
+        },
+        {
+          "t": "The egg",
+          "s": "7 minutes boiled, halved on top"
+        }
+      ],
+      "readout": [
+        {
+          "label": "protein",
+          "value": "18 g"
+        },
+        {
+          "label": "time",
+          "value": "10 min"
+        }
+      ],
+      "why": "Oats cooked like risotto with an egg on top is breakfast with 18 g in ten minutes.",
+      "app": "Recipe on the breakfasts page with protein per serving."
+    },
+    {
+      "file": "p29b-pin-bleed",
+      "w": 1000,
+      "h": 1500,
+      "template": "bleed",
+      "footer": "badge-br",
+      "photo": "food/prep-spread-greens.jpg",
+      "objPos": "50% 40%",
+      "photoClaim": "an outdoor prep table seen from above: hands chopping red peppers and lettuce on a long wooden board, avocado halves, plates of cucumber and cherry tomatoes, a bowl of dressing and a pan of toasted pine nuts",
+      "head": "Peppers, lettuce, avocado, tomatoes. Name them, get dinner.",
+      "sub": "Tell iEatz what is out on the board and it writes the recipe from exactly those, calories and protein included.",
+      "why": "Four named ingredients and the instruction to name them: the app in one line.",
+      "app": "Tell iEatz what is on the board and it writes the recipe, calories and protein included, Instacart for the rest."
+    },
+    {
+      "file": "p30a-pin-poster",
+      "w": 1000,
+      "h": 1500,
+      "template": "poster",
+      "footer": "badge-bl",
+      "head": "Mac and cheese, <span class=\"u\">22 g protein</span>",
+      "body": "Cottage cheese blended into the sauce. Nobody at the table can tell. Free recipe, with three more picky eater dinners.",
+      "readout": [
+        {
+          "label": "protein",
+          "value": "22 g"
+        },
+        {
+          "label": "minutes",
+          "value": "20"
+        },
+        {
+          "label": "serves",
+          "value": "4"
+        }
+      ],
+      "why": "Cottage cheese hidden in the sauce turns mac and cheese into 22 g of protein.",
+      "app": "Recipe on the kids dinners page with the protein counted."
+    },
+    {
+      "file": "p30b-pin-collage",
+      "w": 1000,
+      "h": 1500,
+      "template": "collage",
+      "footer": "badge-bl",
+      "photoClaim": "a card of hands chopping cilantro on a board beside a glass jar, and a card of a fork lifting linguine coated in green herb pesto against a dark background, taped to deep paper",
+      "head": "The herbs went in before they went off",
+      "cards": [
+        {
+          "photo": "lifestyle/chop-cilantro.jpg",
+          "x": 60,
+          "y": 100,
+          "w": 470,
+          "h": 400,
+          "rot": -3,
+          "tape": true,
+          "objPos": "50% 60%"
+        },
+        {
+          "photo": "food/pasta-dark-fork.jpg",
+          "x": 560,
+          "y": 160,
+          "w": 450,
+          "h": 600,
+          "rot": 2.5,
+          "tape": "right",
+          "objPos": "50% 50%"
+        }
+      ],
+      "notes": [
+        {
+          "text": "the last of the bunch",
+          "x": 60,
+          "y": 540
+        },
+        {
+          "text": "blitzed, tossed, done",
+          "x": 600,
+          "y": 800
+        }
+      ],
+      "headSize": 84,
+      "why": "The herbs went in before they went off: the fridge-first habit in two photos.",
+      "app": "Add what is going soft to iEatz and it writes the recipe that uses it first.",
+      "status": "retracted",
+      "note": "2026-10-26: a slogan over two photos that o30-ig-split already uses on the same day; replaced by p30c-pin-bleed (tacos) before it published"
+    },
+    {
+      "file": "o26-ig-footage",
+      "w": 1080,
+      "h": 1920,
+      "template": "footage",
+      "footer": "badge-br",
+      "video": "assets/video/raw/2026-10-25-grocery-aisle-cart.mp4",
+      "hold": 1.6,
+      "footageClaim": "Travis's phone clip, Oct 25: walking down a grocery aisle behind a green cart, then tilting down into the cart: a bag of green beans, a pouch of jasmine rice, a carton of eggs, bananas and a bottle of strawberry lemonade",
+      "overlays": [
+        {
+          "head": "This isn't dinner <span class=\"accent\">yet.</span>",
+          "from": 0,
+          "to": 3
+        },
+        {
+          "head": "Green beans, rice, eggs. <span class=\"accent\">Fried rice, tonight.</span>",
+          "sub": "Snap the receipt at the register, or add the five to iEatz, and it writes the recipe.",
+          "from": 3
+        }
+      ],
+      "why": "A real cart with no plan is the moment the app exists for; the second line turns the cart into dinner before the checkout.",
+      "app": "Receipt import or add what you bought; iEatz writes the recipe with calories and protein.",
+      "status": "retracted",
+      "note": "2026-10-26: recut as o26-ig-footage-v2 before it published (hook over an empty aisle for 3 s, type in the Instagram caption zone, frozen ending, ambience gained to hiss)"
+    },
+    {
+      "file": "p26b-pin-bleed-v2",
+      "w": 1000,
+      "h": 1500,
+      "template": "bleed",
+      "footer": "badge-br",
+      "photo": "food/cutting-board-veg.jpg",
+      "objPos": "50% 55%",
+      "photoClaim": "a wooden cutting board with half an avocado, cherry tomatoes, two eggs, three mushrooms, a sliced jalapeno, spinach, arugula and scallions, with a frying pan above it",
+      "head": "This is a <span class=\"accent\">12-minute dinner.</span> You just can't see it yet.",
+      "sub": "Type the eight things on the board into iEatz. It writes the recipe, counts the protein, and Instacarts anything missing.",
+      "why": "The problem in four words (nothing to make?) over the exact proof that it is not true: eight random things that are already a dinner.",
+      "app": "Type what you have into iEatz; it writes the recipe with protein counted and sends missing items to Instacart.",
+      "eyebrow": "Nothing to make?"
+    },
+    {
+      "file": "p29b-pin-bleed-v2",
+      "w": 1000,
+      "h": 1500,
+      "template": "bleed",
+      "footer": "badge-br",
+      "photo": "food/prep-spread-greens.jpg",
+      "objPos": "50% 40%",
+      "photoClaim": "an outdoor prep table seen from above: hands chopping red peppers and lettuce on a long wooden board, avocado halves, plates of cucumber and cherry tomatoes, a bowl of dressing and a pan of toasted pine nuts",
+      "head": "Four things on the board. <span class=\"accent\">Dinner in 15.</span>",
+      "sub": "Peppers, lettuce, avocado, tomatoes: type them into iEatz and it writes the recipe from exactly those. Missing something? It goes to Instacart.",
+      "why": "The anxiety (no recipe, no plan) answered by a number (dinner in 15) over the real board.",
+      "app": "Type the four into iEatz; it writes the recipe and sends the missing items to Instacart.",
+      "eyebrow": "No recipe, no plan"
+    },
+    {
+      "file": "p27a-pin-steps-v2",
+      "w": 1000,
+      "h": 1500,
+      "template": "steps",
+      "footer": "badge-bl",
+      "photo": "food/tomato-toast.jpg",
+      "objPos": "50% 82%",
+      "photoClaim": "roasted cherry tomatoes with sesame and parsley on a thick slice of toast spread with ricotta, on a grey plate with a fork and knife",
+      "eyebrow": "Nothing planned tonight?",
+      "head": "Tomatoes, bread, ricotta. <span class=\"accent\">Dinner in 20.</span>",
+      "steps": [
+        "Roast the <b>tomatoes</b> with oil, salt and a pinch of chilli, 15 minutes at 425.",
+        "Toast thick bread, spread it with <b>ricotta</b>.",
+        "Tomatoes on top, sesame and parsley over."
+      ],
+      "readout": [
+        {
+          "label": "protein",
+          "value": "16 g"
+        },
+        {
+          "label": "time",
+          "value": "20 min"
+        },
+        {
+          "label": "serves",
+          "value": "2"
+        }
+      ],
+      "why": "The problem (nothing planned) answered by three things most kitchens have and a number; the toast photo is the proof it is a real dinner, not a snack.",
+      "app": "Type the three into iEatz and it writes this with the protein counted; missing the ricotta, it goes to Instacart."
+    },
+    {
+      "file": "p30c-pin-bleed",
+      "w": 1000,
+      "h": 1500,
+      "template": "bleed",
+      "footer": "badge-br",
+      "photo": "food/tacos-lime.jpg",
+      "objPos": "50% 60%",
+      "photoClaim": "a hand squeezing a lime over a row of soft tacos filled with roasted sweet potato, chickpeas, avocado, tomato, red onion and jalapeno on a wooden board",
+      "eyebrow": "No plan for tonight?",
+      "head": "A can of chickpeas is <span class=\"accent\">taco night.</span>",
+      "sub": "Chickpeas, a sweet potato, tortillas. Type the three into iEatz and it writes these tacos in 25 minutes, protein counted. No avocado in the house? It goes to Instacart.",
+      "why": "The surprise is the pantry can: a tin most people already own, reframed as the dinner they would order out, over a photo that looks like the order.",
+      "app": "Type what you have into iEatz; it writes the recipe with calories and protein and sends the missing items to Instacart."
+    },
+    {
+      "file": "o26-ig-footage-v2",
+      "w": 1080,
+      "h": 1920,
+      "template": "footage",
+      "footer": "badge-br",
+      "style": "center",
+      "video": "assets/video/raw/2026-10-25-grocery-aisle-cart.mp4",
+      "segments": [
+        {
+          "trim": [
+            0,
+            2.9
+          ],
+          "speed": 3
+        },
+        {
+          "trim": [
+            2.9,
+            4.3
+          ],
+          "speed": 1.1
+        },
+        {
+          "trim": [
+            4.3,
+            5.7
+          ],
+          "speed": 0.55
+        }
+      ],
+      "hold": 2.0,
+      "audioLevel": -20,
+      "cover": 3.4,
+      "footageClaim": "Travis's phone clip, Oct 25: walking down a grocery aisle behind a green cart, then tilting down into the cart: a bag of green beans, a pouch of jasmine rice, a carton of eggs, bananas and a bottle of strawberry lemonade",
+      "overlays": [
+        {
+          "head": "No list. <span class=\"accent\">No plan.</span>",
+          "from": 0,
+          "to": 1.0
+        },
+        {
+          "head": "This isn't dinner <span class=\"accent\">yet.</span>",
+          "from": 1.0,
+          "to": 2.6
+        },
+        {
+          "head": "Fried rice.<br><span class=\"accent\">15 minutes.</span>",
+          "sub": "Green beans, rice, eggs. Snap the receipt at the register and iEatz writes it, protein counted.",
+          "from": 2.6,
+          "at": "top"
+        }
+      ],
+      "why": "Three beats in seven seconds: the problem (no list, no plan) over the aisle at speed, the surprise (this isn't dinner yet) as the camera tilts into the cart, the promise with a number (fried rice, 15 minutes) over the cart in slow motion.",
+      "app": "Receipt import or add what you bought; iEatz writes the recipe with calories and protein.",
+      "status": "retracted",
+      "note": "2026-10-26 17:00 PT, Travis: \"sped up and shaky in the opening frames, 3x is too fast\"; recut as v3 with his beats"
+    },
+    {
+      "file": "o26-ig-footage-v3",
+      "w": 1080,
+      "h": 1920,
+      "template": "footage",
+      "footer": "badge-br",
+      "style": "center",
+      "video": "assets/video/raw/2026-10-25-grocery-aisle-cart.mp4",
+      "segments": [
+        {
+          "trim": [
+            0,
+            2.9
+          ],
+          "speed": 1.5
+        },
+        {
+          "trim": [
+            2.9,
+            4.3
+          ],
+          "speed": 1.0
+        },
+        {
+          "trim": [
+            4.3,
+            5.7
+          ],
+          "speed": 0.6
+        }
+      ],
+      "hold": 3.2,
+      "audioLevel": -20,
+      "cover": 5.0,
+      "footageClaim": "Travis's phone clip, Oct 25: walking down a grocery aisle behind a green cart, then tilting down into the cart: a bag of green beans, a pouch of jasmine rice, a carton of eggs, bananas and a bottle of strawberry lemonade",
+      "overlays": [
+        {
+          "head": "No list.<br>No plan.<br><span class=\"accent\">Just ingredients.</span>",
+          "from": 0,
+          "to": 1.9
+        },
+        {
+          "head": "This isn't dinner...",
+          "from": 1.9,
+          "to": 3.1
+        },
+        {
+          "head": "<span class=\"accent\">yet.</span>",
+          "from": 3.4,
+          "to": 4.4,
+          "at": "top"
+        },
+        {
+          "head": "Your cart is <span class=\"accent\">tonight's dinner.</span>",
+          "sub": "Tell iEatz what you've got, or snap the receipt, and it writes a recipe you can cook tonight. No more what's-for-dinner merry-go-round.",
+          "eyebrow": "Fried rice, 15 minutes",
+          "from": 4.6,
+          "at": "top"
+        }
+      ],
+      "why": "Travis's beats: the problem stacked in three lines over the aisle, the sentence left hanging as the camera tilts into the cart, \"yet.\" alone over the groceries, then the promise: what is in the cart is tonight's dinner, and the what's-for-dinner merry-go-round stops.",
+      "app": "Receipt import or add what you bought; iEatz writes the recipe with calories and protein.",
+      "stabilize": true,
+      "status": "retracted",
+      "note": "2026-10-29, Travis: \"still isn't quite there; an end card from an existing template; hard hitting and engaging\". Recut as v4 with a device end card"
+    },
+    {
+      "file": "o28-ig-reel-v2",
+      "w": 1080,
+      "h": 1920,
+      "template": "bleed",
+      "footer": "badge-br",
+      "motion": {
+        "duration": 7,
+        "fps": 24
+      },
+      "photo": "food/mezze-dips-spread.jpg",
+      "objPos": "50% 40%",
+      "photoClaim": "an overhead spread on a wooden table: a black bowl of brown rice, zucchini noodles, chilli, kale, corn salsa and guacamole in the middle, ringed by small steel bowls of guacamole, tortilla chips, yogurt, cherry tomatoes, kale, zucchini noodles, corn salsa, rice and bean chilli",
+      "eyebrow": "Free cookbook",
+      "head": "30 dinners, 30 minutes each. <span class=\"accent\">Comment COOKBOOK.</span>",
+      "sub": "Every recipe has a tap-to-shop Instacart list. One word in the comments and the link lands in your DMs.",
+      "why": "The ask is the headline. Korian read the last cookbook post and could not find the comment-COOKBOOK intent; this one says it in the first three seconds, over a table full of food, with the number that makes it worth a comment.",
+      "app": "The cookbook: 30 recipes, each with a tap-to-shop Instacart list, delivered by DM when someone comments COOKBOOK."
+    },
+    {
+      "file": "o26-ig-footage-v4",
+      "w": 1080,
+      "h": 1920,
+      "template": "footage",
+      "footer": "badge-br",
+      "style": "center",
+      "video": "assets/video/raw/2026-10-25-grocery-aisle-cart.mp4",
+      "segments": [
+        {
+          "trim": [
+            0,
+            2.9
+          ],
+          "speed": 1.5
+        },
+        {
+          "trim": [
+            2.9,
+            4.3
+          ],
+          "speed": 1.0
+        },
+        {
+          "trim": [
+            4.3,
+            5.7
+          ],
+          "speed": 0.6
+        }
+      ],
+      "hold": 1.2,
+      "audioLevel": -20,
+      "cover": 4.6,
+      "footageClaim": "Travis's phone clip, Oct 25: walking down a grocery aisle behind a green cart, then tilting down into the cart: a bag of green beans, a pouch of jasmine rice, a carton of eggs, bananas and a bottle of strawberry lemonade",
+      "overlays": [
+        {
+          "head": "No list.<br>No plan.<br><span class=\"accent\">Just ingredients.</span>",
+          "from": 0,
+          "to": 1.9
+        },
+        {
+          "head": "This isn't dinner...",
+          "from": 1.9,
+          "to": 3.1
+        },
+        {
+          "head": "<span class=\"accent\">yet.</span>",
+          "from": 3.4,
+          "to": 4.3,
+          "at": "top"
+        },
+        {
+          "head": "Dinner. <span class=\"accent\">Decided.</span>",
+          "from": 4.5,
+          "at": "top"
+        }
+      ],
+      "why": "Travis's beats, then the proof: the cart becomes a real recipe screen on a phone, which is the moment the viewer understands what the app does. The end card is a shell the reel has not shown (mint device), so the cut lands.",
+      "app": "Receipt import or add what you bought; iEatz writes the recipe with calories and protein.",
+      "stabilize": true,
+      "endCard": {
+        "template": "device",
+        "footer": "badge-br",
+        "duration": 3.2,
+        "photo": "app-recipe-macros.jpg",
+        "phoneW": 560,
+        "photoClaim": "iEatz app screen: pan-seared chicken with asparagus and spinach, 30 minutes, 450 calories, with carbs, protein and fat per serving and a Shop with Instacart button",
+        "eyebrow": "Real app screen",
+        "head": "Tell it what you bought. <span class=\"accent\">It writes dinner.</span>",
+        "cap": "Snap the receipt or type the five in. A recipe with calories and protein, and the missing items sent to Instacart. No more what's-for-dinner merry-go-round."
+      },
+      "status": "retracted",
+      "note": "2026-10-29 14:40 PT, Travis: \"different end card; the Your cart is tonight's dinner line is weak, more hard hitting, Dinner, Decided; not redundant\". Recut as v5"
+    },
+    {
+      "file": "o26-ig-footage-v5",
+      "w": 1080,
+      "h": 1920,
+      "template": "footage",
+      "footer": "badge-br",
+      "style": "center",
+      "video": "assets/video/raw/2026-10-25-grocery-aisle-cart.mp4",
+      "segments": [
+        {
+          "trim": [
+            0,
+            2.9
+          ],
+          "speed": 1.5
+        },
+        {
+          "trim": [
+            2.9,
+            4.3
+          ],
+          "speed": 1.0
+        },
+        {
+          "trim": [
+            4.3,
+            5.7
+          ],
+          "speed": 0.6
+        }
+      ],
+      "hold": 1.2,
+      "audioLevel": -20,
+      "cover": 4.6,
+      "footageClaim": "Travis's phone clip, Oct 25: walking down a grocery aisle behind a green cart, then tilting down into the cart: a bag of green beans, a pouch of jasmine rice, a carton of eggs, bananas and a bottle of strawberry lemonade",
+      "overlays": [
+        {
+          "head": "No list.<br>No plan.<br><span class=\"accent\">Just ingredients.</span>",
+          "from": 0,
+          "to": 1.9
+        },
+        {
+          "head": "This isn't dinner...",
+          "from": 1.9,
+          "to": 3.1
+        },
+        {
+          "head": "<span class=\"accent\">yet.</span>",
+          "from": 3.4,
+          "to": 4.3,
+          "at": "top"
+        },
+        {
+          "head": "Dinner. <span class=\"accent\">Decided.</span>",
+          "from": 4.5,
+          "at": "top"
+        }
+      ],
+      "why": "Travis's beats, the payoff cut to two words (Dinner. Decided.), then the mechanic as the end card: the same five things as a receipt, read as tonight's dinner. A different shell from the footage, and the one capability the whole reel points at.",
+      "app": "Receipt import or add what you bought; iEatz writes the recipe with calories and protein.",
+      "stabilize": true,
+      "endCard": {
+        "template": "receipt",
+        "footer": "badge-bl",
+        "duration": 3.4,
+        "store": "GROCERY",
+        "meta": "SATURDAY · 5:52 PM · 5 ITEMS",
+        "lines": [
+          {
+            "item": "Green beans",
+            "price": "3.49"
+          },
+          {
+            "item": "Jasmine rice, pouch",
+            "price": "2.99"
+          },
+          {
+            "item": "Eggs, dozen",
+            "price": "5.99"
+          },
+          {
+            "item": "Bananas",
+            "price": "1.49"
+          },
+          {
+            "item": "Strawberry lemonade",
+            "price": "3.99"
+          }
+        ],
+        "total": "$17.95",
+        "dishes": [
+          {
+            "name": "Green bean & egg fried rice",
+            "when": "Tonight · 15m"
+          }
+        ],
+        "sticker": "1 photo",
+        "head": "Snap the receipt. <em>That is the whole plan.</em>",
+        "photoClaim": "a rendered receipt: the five items from the cart in the clip, with prices as illustration, and the one dinner iEatz writes from them"
+      },
+      "status": "retracted",
+      "note": "2026-10-29 15:05 PT, Travis: \"end card is not good; it should clearly explain the value prop with a CTA; the video is blurry in parts\". Recut as v6"
+    },
+    {
+      "file": "o31-ig-cookbook-split",
+      "w": 1080,
+      "h": 1350,
+      "template": "split",
+      "footer": "badge-br",
+      "top": {
+        "photo": "food/healthy-bowls-table.jpg",
+        "objPos": "62% 40%",
+        "label": "30 dinners, 30 minutes each"
+      },
+      "bottom": {
+        "photo": "food/tomato-pasta-skillet.jpg",
+        "objPos": "50% 55%"
+      },
+      "photoClaim": "an overhead table of four plated dinners (grilled chicken over wild rice, a salmon salad, roasted cauliflower with cashews, crudites with hummus and flatbread); below, a cast-iron skillet of spaghetti with blistered tomatoes, peas and basil, tomatoes on the vine and a bowl of olives beside it",
+      "seam": "Comment <em>COOKBOOK</em>",
+      "cap": "A month of real dinners, every one under 30 minutes, every one with a tap-to-shop Instacart list. One word in the comments and the book lands in your DMs. <b>Free</b>",
+      "why": "For a cold audience the offer has to be the whole post: what you get (a month of dinners), the proof (two plates of it), the mechanic (one word in the comments), the price (free). The keyword sits in the seam pill, the one place on the frame a thumb stops.",
+      "app": "The cookbook: 30 recipes, each with a tap-to-shop Instacart list, delivered by DM when someone comments COOKBOOK.",
+      "status": "retracted",
+      "note": "2026-10-29, Travis: the pasta skillet is played out. Replaced by v2 with a photo no batch has used"
+    },
+    {
+      "file": "o26-ig-footage-v6",
+      "w": 1080,
+      "h": 1920,
+      "template": "footage",
+      "footer": "badge-br",
+      "style": "center",
+      "video": "assets/video/raw/2026-10-25-grocery-aisle-cart.mp4",
+      "segments": [
+        {
+          "trim": [
+            0,
+            2.9
+          ],
+          "speed": 1.5
+        },
+        {
+          "trim": [
+            2.9,
+            4.3
+          ],
+          "speed": 1.4
+        },
+        {
+          "trim": [
+            4.3,
+            5.7
+          ],
+          "speed": 0.6
+        }
+      ],
+      "hold": 1.0,
+      "audioLevel": -20,
+      "cover": 4.6,
+      "footageClaim": "Travis's phone clip, Oct 25: walking down a grocery aisle behind a green cart, then tilting down into the cart: a bag of green beans, a pouch of jasmine rice, a carton of eggs, bananas and a bottle of strawberry lemonade",
+      "overlays": [
+        {
+          "head": "No list.<br>No plan.<br><span class=\"accent\">Just ingredients.</span>",
+          "from": 0,
+          "to": 1.9
+        },
+        {
+          "head": "This isn't dinner...",
+          "from": 1.9,
+          "to": 2.8
+        },
+        {
+          "head": "<span class=\"accent\">yet.</span>",
+          "from": 3.0,
+          "to": 3.9,
+          "at": "top"
+        },
+        {
+          "head": "Dinner. <span class=\"accent\">Decided.</span>",
+          "from": 4.0,
+          "at": "top"
+        }
+      ],
+      "why": "Travis's beats, the two-word payoff, then the value proposition stated plainly with the proof under it and the CTA in the last line: what it does, what you get, where to get it.",
+      "app": "Receipt import or add what you bought; iEatz writes the recipe with calories and protein.",
+      "stabilize": true,
+      "endCard": {
+        "template": "device",
+        "footer": "badge-br",
+        "duration": 3.6,
+        "photo": "app-recipe-macros.jpg",
+        "phoneW": 540,
+        "photoClaim": "iEatz app screen: pan-seared chicken with asparagus and spinach, 30 minutes, 450 calories, with carbs, protein and fat per serving and a Shop with Instacart button",
+        "eyebrow": "iEatz",
+        "head": "Dinner from what you <span class=\"accent\">already have.</span>",
+        "cap": "Tell it what is in the kitchen. It writes the recipe, counts the calories and protein, and sends anything missing to Instacart. Free on iOS and Android."
+      },
+      "status": "retracted",
+      "note": "2026-10-29 15:20 PT, Travis: \"change the end card!\" (the device card, second time). Recut as v7 with a poster end card"
+    },
+    {
+      "file": "o31-ig-cookbook-split-v2",
+      "w": 1080,
+      "h": 1350,
+      "template": "split",
+      "footer": "badge-br",
+      "top": {
+        "photo": "food/healthy-bowls-table.jpg",
+        "objPos": "62% 40%",
+        "label": "30 dinners, 30 minutes each"
+      },
+      "bottom": {
+        "photo": "food/cobb-salad-plate.jpg",
+        "objPos": "50% 42%"
+      },
+      "photoClaim": "an overhead table of four plated dinners (grilled chicken over wild rice, a salmon salad, roasted cauliflower with cashews, crudites with hummus and flatbread); below, a white plate of open sandwiches on toasted bread: ham with pear and greens, a poached egg, grilled peach with arugula, and an avocado toast with tomatoes and mozzarella beside it",
+      "seam": "Comment <em>COOKBOOK</em>",
+      "cap": "A month of real dinners, every one under 30 minutes, every one with a tap-to-shop Instacart list. One word in the comments and the book lands in your DMs. <b>Free</b>",
+      "why": "For a cold audience the offer has to be the whole post: what you get (a month of dinners), the proof (two plates of it), the mechanic (one word in the comments), the price (free). The keyword sits in the seam pill, the one place on the frame a thumb stops.",
+      "app": "The cookbook: 30 recipes, each with a tap-to-shop Instacart list, delivered by DM when someone comments COOKBOOK."
+    },
+    {
+      "file": "o26-ig-footage-v7",
+      "w": 1080,
+      "h": 1920,
+      "template": "footage",
+      "footer": "badge-br",
+      "style": "center",
+      "video": "assets/video/raw/2026-10-25-grocery-aisle-cart.mp4",
+      "segments": [
+        {
+          "trim": [
+            0,
+            2.9
+          ],
+          "speed": 1.5
+        },
+        {
+          "trim": [
+            2.9,
+            4.3
+          ],
+          "speed": 1.4
+        },
+        {
+          "trim": [
+            4.3,
+            5.7
+          ],
+          "speed": 0.6
+        }
+      ],
+      "hold": 1.0,
+      "audioLevel": -20,
+      "cover": 4.6,
+      "footageClaim": "Travis's phone clip, Oct 25: walking down a grocery aisle behind a green cart, then tilting down into the cart: a bag of green beans, a pouch of jasmine rice, a carton of eggs, bananas and a bottle of strawberry lemonade",
+      "overlays": [
+        {
+          "head": "No list.<br>No plan.<br><span class=\"accent\">Just ingredients.</span>",
+          "from": 0,
+          "to": 1.9
+        },
+        {
+          "head": "This isn't dinner...",
+          "from": 1.9,
+          "to": 2.8
+        },
+        {
+          "head": "<span class=\"accent\">yet.</span>",
+          "from": 3.0,
+          "to": 3.9,
+          "at": "top"
+        },
+        {
+          "head": "Dinner. <span class=\"accent\">Decided.</span>",
+          "from": 4.0,
+          "at": "top"
+        }
+      ],
+      "why": "Travis's beats, the two-word payoff, then the value proposition as type on paper: what it does in one line, the three things you get in the readout, the CTA in the last sentence and the site in the footer.",
+      "app": "Receipt import or add what you bought; iEatz writes the recipe with calories and protein.",
+      "stabilize": true,
+      "endCard": {
+        "template": "poster",
+        "footer": "badge-url",
+        "duration": 3.6,
+        "strip": true,
+        "head": "Dinner from what you <span class=\"u\">already have.</span>",
+        "body": "Tell iEatz what is in the kitchen. It writes the recipe, counts the calories and protein, and sends what is missing to Instacart. Free on iOS and Android.",
+        "readout": [
+          {
+            "label": "recipe",
+            "value": "written"
+          },
+          {
+            "label": "protein",
+            "value": "counted"
+          },
+          {
+            "label": "missing",
+            "value": "to instacart"
+          }
+        ]
+      },
+      "status": "retracted",
+      "note": "2026-11-05, Travis: \"cart sound is louder than the music; new end card that explains the value prop more clearly and succinctly\". Recut as v8"
+    },
+    {
+      "file": "o26-ig-footage-v8",
+      "w": 1080,
+      "h": 1920,
+      "template": "footage",
+      "footer": "badge-br",
+      "style": "center",
+      "video": "assets/video/raw/2026-10-25-grocery-aisle-cart.mp4",
+      "segments": [
+        {
+          "trim": [
+            0,
+            2.9
+          ],
+          "speed": 1.5
+        },
+        {
+          "trim": [
+            2.9,
+            4.3
+          ],
+          "speed": 1.4
+        },
+        {
+          "trim": [
+            4.3,
+            5.7
+          ],
+          "speed": 0.6
+        }
+      ],
+      "hold": 1.0,
+      "audioLevel": -34,
+      "cover": 4.6,
+      "footageClaim": "Travis's phone clip, Oct 25: walking down a grocery aisle behind a green cart, then tilting down into the cart: a bag of green beans, a pouch of jasmine rice, a carton of eggs, bananas and a bottle of strawberry lemonade",
+      "overlays": [
+        {
+          "head": "No list.<br>No plan.<br><span class=\"accent\">Just ingredients.</span>",
+          "from": 0,
+          "to": 1.9
+        },
+        {
+          "head": "This isn't dinner...",
+          "from": 1.9,
+          "to": 2.8
+        },
+        {
+          "head": "<span class=\"accent\">yet.</span>",
+          "from": 3.0,
+          "to": 3.9,
+          "at": "top"
+        },
+        {
+          "head": "Dinner. <span class=\"accent\">Decided.</span>",
+          "from": 4.0,
+          "at": "top"
+        }
+      ],
+      "why": "Travis's beats, the two-word payoff, then the value proposition in one line on the dark green card the send-this series made familiar: you tell it what you have, it writes dinner, free.",
+      "app": "Receipt import or add what you bought; iEatz writes the recipe with calories and protein.",
+      "stabilize": true,
+      "endCard": {
+        "template": "sendthis",
+        "variant": "green",
+        "duration": 3.4,
+        "showRule": true,
+        "hook": "you tell it what is in the fridge. it writes dinner.",
+        "payoff": "iEatz. free on iOS and Android."
+      }
+    }
+  ]
+}

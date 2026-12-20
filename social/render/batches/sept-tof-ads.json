@@ -1,0 +1,138 @@
+{
+  "name": "sept-tof-ads",
+  "note": "Meta TOF ad set, Sept 2026. 3 concepts x 2 feed sizes (1:1, 4:5). C2 photo cropped to remove Jimmy Dean package (bottom of frame).",
+  "posts": [
+    {
+      "file": "tof-c1-fridge-hook-sq",
+      "w": 1080,
+      "h": 1080,
+      "template": "adtype",
+      "head": "You keep opening the fridge like something new is going to <span class=\"accent\">appear.</span>",
+      "sub": "With iEatz, something does — a healthy dinner made from what's already in there."
+    },
+    {
+      "file": "tof-c1-fridge-hook-45",
+      "w": 1080,
+      "h": 1350,
+      "template": "adtype",
+      "head": "You keep opening the fridge like something new is going to <span class=\"accent\">appear.</span>",
+      "sub": "With iEatz, something does — a healthy dinner made from what's already in there."
+    },
+    {
+      "file": "tof-c3-hidden-dinners-sq",
+      "w": 1080,
+      "h": 1080,
+      "template": "adphoto",
+      "photo": "food/healthy-bowls-table.jpg",
+      "head": "Your fridge is hiding <span class=\"accent\">a week of dinners.</span>",
+      "sub": "iEatz finds them — healthy, fast, made from what you already bought."
+    },
+    {
+      "file": "tof-c3-hidden-dinners-45",
+      "w": 1080,
+      "h": 1350,
+      "template": "adphoto",
+      "photo": "food/healthy-bowls-table.jpg",
+      "head": "Your fridge is hiding <span class=\"accent\">a week of dinners.</span>",
+      "sub": "iEatz finds them — healthy, fast, made from what you already bought."
+    },
+    {
+      "file": "tof-c2b-phone-knows-sq",
+      "w": 1080,
+      "h": 1080,
+      "template": "addevice",
+      "photo": "app-recipe.jpg",
+      "head": "Your phone already knows <span class=\"accent\">what's for dinner.</span>",
+      "sub": "iEatz reads your groceries and picks tonight's recipe — before you've even thought about it."
+    },
+    {
+      "file": "tof-c2b-phone-knows-45",
+      "w": 1080,
+      "h": 1350,
+      "template": "addevice",
+      "photo": "app-recipe.jpg",
+      "head": "Your phone already knows <span class=\"accent\">what's for dinner.</span>",
+      "sub": "iEatz reads your groceries and picks tonight's recipe — before you've even thought about it."
+    },
+    {
+      "file": "tof-c2c-six-pm-sq",
+      "w": 1080,
+      "h": 1080,
+      "template": "adphoto",
+      "photo": "lifestyle/pan-steam.jpg",
+      "objPos": "center 42%",
+      "head": "It's 6 p.m. and nobody's asking <span class=\"accent\">what's for dinner.</span>",
+      "sub": "By the time you'd normally start wondering, iEatz has already picked tonight's recipe from what you bought."
+    },
+    {
+      "file": "tof-c2c-six-pm-45",
+      "w": 1080,
+      "h": 1350,
+      "template": "adphoto",
+      "photo": "lifestyle/pan-steam.jpg",
+      "objPos": "center 42%",
+      "head": "It's 6 p.m. and nobody's asking <span class=\"accent\">what's for dinner.</span>",
+      "sub": "By the time you'd normally start wondering, iEatz has already picked tonight's recipe from what you bought."
+    },
+    {
+      "file": "tof-c4-shop-shelves-sq",
+      "template": "adbleed",
+      "photo": "pantry/pantry-open-spice.jpg",
+      "eyebrow": "Pantry-first cooking",
+      "head": "Shop your <span class=\"accent\">shelves</span> first.",
+      "sub": "Half of tonight's dinner is already behind this door — iEatz finds it and builds the recipe around it.",
+      "w": 1080,
+      "h": 1080
+    },
+    {
+      "file": "tof-c4-shop-shelves-45",
+      "template": "adbleed",
+      "photo": "pantry/pantry-open-spice.jpg",
+      "eyebrow": "Pantry-first cooking",
+      "head": "Shop your <span class=\"accent\">shelves</span> first.",
+      "sub": "Half of tonight's dinner is already behind this door — iEatz finds it and builds the recipe around it.",
+      "w": 1080,
+      "h": 1350
+    },
+    {
+      "file": "tof-c5-taco-night-sq",
+      "template": "adbleed",
+      "photo": "food/tacos-lime.jpg",
+      "eyebrow": "Zero-shopping dinners",
+      "head": "Taco night, <span class=\"accent\">zero shopping.</span>",
+      "sub": "Chickpeas, sweet potato, slaw — it was all on the receipt. iEatz just spotted it first.",
+      "w": 1080,
+      "h": 1080
+    },
+    {
+      "file": "tof-c5-taco-night-45",
+      "template": "adbleed",
+      "photo": "food/tacos-lime.jpg",
+      "eyebrow": "Zero-shopping dinners",
+      "head": "Taco night, <span class=\"accent\">zero shopping.</span>",
+      "sub": "Chickpeas, sweet potato, slaw — it was all on the receipt. iEatz just spotted it first.",
+      "w": 1080,
+      "h": 1350
+    },
+    {
+      "file": "tof-c6-grocery-math-sq",
+      "template": "adstatdark",
+      "stat": "$1,500",
+      "eyebrow": "The grocery math",
+      "sub": "of groceries per household, tossed every year.",
+      "body": "iEatz turns what you already bought into the week’s dinners — before any of it becomes waste.",
+      "w": 1080,
+      "h": 1080
+    },
+    {
+      "file": "tof-c6-grocery-math-45",
+      "template": "adstatdark",
+      "stat": "$1,500",
+      "eyebrow": "The grocery math",
+      "sub": "of groceries per household, tossed every year.",
+      "body": "iEatz turns what you already bought into the week’s dinners — before any of it becomes waste.",
+      "w": 1080,
+      "h": 1350
+    }
+  ]
+}

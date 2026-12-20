@@ -1,0 +1,9 @@
+{ "out": "assets/video/raw/dec/sad-plate.mp4",
+  "segments": [
+    { "clip": "assets/video/raw/lib/2123.mov", "in": 1.6, "out": 4.0 },
+    { "clip": "assets/video/raw/lib/2124.mov", "in": 1.4, "out": 3.6 },
+    { "clip": "assets/video/raw/lib/2121.mov", "in": 3.0, "out": 4.3 },
+    { "clip": "assets/video/raw/lib/2104.mov", "in": 0.2, "out": 1.6 },
+    { "app": "assets/video/raw/lib/sr-0710.mp4", "in": 1.0, "out": 12.0, "speed": 2.2, "y": 380 },
+    { "clip": "assets/video/raw/lib/2123.mov", "in": 0.2, "out": 1.6 }
+  ] }

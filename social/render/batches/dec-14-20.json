@@ -1,0 +1,469 @@
+{
+ "name": "dec-14-20",
+ "createdAt": "2026-12-15",
+ "note": "Week of Dec 14: footage-free Instagram posts Travis asked for on Dec 15 (animated graphic reels and a story carousel), because new dinner footage is the bottleneck.",
+ "posts": [
+  {
+   "file": "de1r-ig-thread-dinner",
+   "w": 1080,
+   "h": 1920,
+   "template": "thread",
+   "footer": "badge-bl",
+   "bg": "mint",
+   "grade": false,
+   "head": "You have had this <br>exact conversation.",
+   "msgs": [
+    {
+     "time": "Tue 6:14 PM"
+    },
+    {
+     "who": "them",
+     "text": "what do you want for dinner"
+    },
+    {
+     "who": "me",
+     "text": "idk what do you want"
+    },
+    {
+     "who": "them",
+     "text": "we do this every night"
+    },
+    {
+     "who": "me",
+     "text": "asking iEatz"
+    },
+    {
+     "who": "me",
+     "photo": "app-recipe-card-skillet.jpg"
+    },
+    {
+     "who": "them",
+     "text": "35 minutes?? getting the pan"
+    }
+   ],
+   "foot": "Add what's in your kitchen. iEatz answers the question.",
+   "motion": {
+    "duration": 12.5,
+    "fps": 30,
+    "start": 1,
+    "maxMb": 8
+   },
+   "photoClaim": "a real iEatz recipe card from the Recipes screen, Dinner filter: Spicy Chicken and Potato Skillet, 35 mins, 500 calories, with the app's 100% badge",
+   "hookType": "problem",
+   "why": "Every couple and every household has the 'what do you want / idk, what do you want' exchange, nightly. A chat that types itself out is the native way to tell it, needs no footage, and the answer arrives the way it would in life: someone sends a screenshot.",
+   "app": "Add what is in your kitchen and iEatz shows recipes you can make, each with minutes and calories."
+  },
+  {
+   "file": "de2r-ig-banana-week",
+   "w": 1080,
+   "h": 1920,
+   "template": "week",
+   "footer": "none",
+   "grade": false,
+   "eyebrow": "The life of a bunch of bananas",
+   "days": [
+    {
+     "day": "Sunday",
+     "line": "Bought with a plan.",
+     "fresh": 100,
+     "photo": "own/2026-11-01-team-bananas-shelf-frame.jpg",
+     "objPos": "50% 72%"
+    },
+    {
+     "day": "Monday",
+     "line": "One eaten. Strong start.",
+     "fresh": 86
+    },
+    {
+     "day": "Tuesday",
+     "line": "Tomorrow.",
+     "fresh": 68
+    },
+    {
+     "day": "Wednesday",
+     "line": "Takeout.",
+     "fresh": 48
+    },
+    {
+     "day": "Thursday",
+     "line": "Banana bread, soon.",
+     "fresh": 24
+    },
+    {
+     "day": "Friday",
+     "line": "Bin.",
+     "fresh": 0,
+     "photo": "own/2026-11-09-team-bananas-bin-frame.jpg",
+     "objPos": "50% 78%"
+    }
+   ],
+   "barFrom": "fresh",
+   "barTo": "bin",
+   "end": {
+    "head": "Give them a plan <br><span class=\"accent\">on Sunday.</span>",
+    "cap": "Add what you buy to iEatz. It shows what's ready to cook while it's still yellow.",
+    "photo": "app-ready-now-r2.jpg",
+    "foot": "Free on iOS and Android."
+   },
+   "motion": {
+    "duration": 13.5,
+    "fps": 30,
+    "day": 1.45,
+    "maxMb": 8
+   },
+   "photoClaim": "the team's own frames: a hand taking a bunch of yellow Chiquita bananas off the shelf (Nov 1), and a hand dropping a bunch of brown-spotted bananas into a kitchen bin (uploaded Nov 9); the end panel is the real iEatz Ready now list: Spicy Herb Cheese Balls, Banana Energy Bites, Avocado and Tomato Salsa",
+   "hookType": "problem",
+   "why": "Everyone has watched a bunch of bananas go from a plan on Sunday to the bin on Friday. Counting the week down day by day makes the waste funny before it stings; both photos are our own, and the end is the real app list from a kitchen with bananas in it.",
+   "app": "Add what you buy and iEatz lists recipes that are ready to cook now, with the minutes on each (the list shown includes Banana Energy Bites, 15 mins)."
+  },
+  {
+   "file": "de3-ig-five-stages",
+   "w": 1080,
+   "h": 1350,
+   "grade": false,
+   "slides": [
+    {
+     "template": "bleed",
+     "footer": "badge-br",
+     "photo": "own/2026-11-01-team-img2089.jpg",
+     "objPos": "50% 50%",
+     "eyebrow": "Swipe",
+     "head": "Every grocery run <br>has <span class=\"accent\">five stages.</span>",
+     "photoClaim": "the produce aisle of a grocery store (Harris Teeter) at night with the front of an empty cart at the bottom edge, at the start of the Nov 1 grocery run"
+    },
+    {
+     "template": "bleed",
+     "photo": "own/2026-11-01-team-cart-frame.jpg",
+     "objPos": "50% 35%",
+     "eyebrow": "Stage 1: denial",
+     "head": "“I don’t need <br>a list.”",
+     "photoClaim": "the full Harris Teeter cart from the handle on Nov 1: chips, cheese, frozen vegetables, chocolate milk, yogurt, potatoes, beef"
+    },
+    {
+     "template": "bleed",
+     "photo": "own/2026-11-01-team-img2111.jpg",
+     "objPos": "50% 100%",
+     "eyebrow": "Stage 2: anger",
+     "head": "$86.63 and there is <br><span class=\"accent\">nothing to eat.</span>",
+     "photoClaim": "the Nov 1 grocery haul on the stove top from the side: chips, frozen vegetables, cheese, bananas and a carton of eggs, the oven clock at 9:30, the receipt at the right edge; the receipt for that trip totals $86.63"
+    },
+    {
+     "template": "bleed",
+     "photo": "own/2026-11-01-team-plate-frame.jpg",
+     "objPos": "50% 62%",
+     "eyebrow": "Stage 3: bargaining",
+     "head": "“Eggs are <br>a dinner.”",
+     "sub": "With a banana. And a yogurt. On a paper plate.",
+     "photoClaim": "a paper plate on the stove top with scrambled eggs, a banana and a strawberry yogurt cup, from the team clip of Nov 1"
+    },
+    {
+     "template": "bleed",
+     "photo": "own/2026-11-09-team-beef-bin-frame.jpg",
+     "objPos": "50% 72%",
+     "eyebrow": "Stage 4: depression",
+     "head": "The $12.59 beef, <br><span class=\"accent\">one week later.</span>",
+     "photoClaim": "a hand holding a sealed tray of diced beef with a $12.59 label over an open kitchen bin with bananas and a paper plate inside, a frame of the team clip uploaded Nov 9"
+    },
+    {
+     "template": "device",
+     "footer": "badge-bl",
+     "photo": "app-ready-now-r2.jpg",
+     "phoneW": 620,
+     "eyebrow": "Stage 5: acceptance",
+     "head": "Fine. <span class=\"accent\">Ask iEatz.</span>",
+     "cap": "Add what you bought. It shows what you can cook right now, before stage four.",
+     "photoClaim": "a real iEatz screen, the Ready now list: Spicy Herb Cheese Balls, Banana Energy Bites, Avocado and Tomato Salsa, each with a photo and a Start cooking button"
+    }
+   ],
+   "hookType": "surprise",
+   "why": "One real grocery run told as the five stages of grief: no list, $86.63, a paper plate dinner, the beef in the bin, and the fix. Every photo is from the same trip, so the story is true, and the swipe pays off on a real app screen.",
+   "app": "Add what you bought and iEatz shows what you can cook right now, with the minutes on each."
+  },
+  {
+   "file": "df1-pin-bananas-sharpie",
+   "w": 1000,
+   "h": 1500,
+   "template": "sharpie",
+   "footer": "badge-br",
+   "photo": "own/2026-11-09-team-bananas-plate-frame.jpg",
+   "objPos": "50% 85%",
+   "grade": false,
+   "shade": true,
+   "ink": "#0A0F0C",
+   "head": "Banana bread never came.",
+   "marks": [
+    {
+     "x": 400,
+     "y": 900,
+     "rx": 240,
+     "ry": 270,
+     "label": "bought with a plan",
+     "labelSide": "below"
+    }
+   ],
+   "photoClaim": "a hand holding a bunch of brown-spotted bananas over a paper plate inside an open kitchen bin, a frame of the team clip uploaded Nov 9",
+   "hookType": "problem",
+   "why": "Everyone has binned bananas they meant to bake with. The pen says what the person would: bought with a plan, banana bread never came. People search what to do with ripe bananas every week of the year.",
+   "app": "Add what you buy and iEatz lists recipes that are ready to cook now, with the minutes on each (the list from a kitchen with bananas in it included Banana Energy Bites, 15 mins).",
+   "markClaim": "the ring surrounds the bunch of brown-spotted bananas in the hand"
+  },
+  {
+   "file": "df2-pin-nachos-collage",
+   "w": 1000,
+   "h": 1500,
+   "template": "collage",
+   "footer": "badge-bl",
+   "headAt": "top",
+   "headSize": 80,
+   "grain": false,
+   "grade": false,
+   "head": "Dinner was already<br>in the kitchen.",
+   "sub": "Tell the iEatz app what you have. It writes the dinner.",
+   "cards": [
+    {
+     "photo": "own/2026-10-29-travis-img6201.jpg",
+     "x": 56,
+     "y": 470,
+     "w": 560,
+     "h": 640,
+     "rot": -3,
+     "tape": true,
+     "objPos": "50% 55%"
+    },
+    {
+     "photo": "own/2026-10-29-travis-img4952.jpg",
+     "x": 580,
+     "y": 600,
+     "w": 440,
+     "h": 500,
+     "rot": 3,
+     "tape": "right",
+     "objPos": "50% 70%"
+    }
+   ],
+   "notes": [
+    {
+     "text": "nachos count as dinner",
+     "x": 70,
+     "y": 1160
+    },
+    {
+     "text": "one can of coconut milk",
+     "x": 590,
+     "y": 1150
+    }
+   ],
+   "photoClaim": "sheet-pan nachos with black beans, jalapeno, cherry tomatoes and guacamole on a baking tray; a stove from above with a pan of red coconut curry, a tray of browned tofu and a bowl of grain",
+   "hookType": "promise",
+   "why": "Two real dinners from our own kitchen that did not need a shop: the food is the proof, and the handwritten notes say the thing people tell themselves (nachos count as dinner).",
+   "app": "Tell iEatz what is in your kitchen and it writes the dinner, with calories and protein estimated; anything missing goes to Instacart."
+  },
+  {
+   "file": "df3-pin-plate-sharpie",
+   "w": 1000,
+   "h": 1500,
+   "template": "sharpie",
+   "footer": "badge-br",
+   "photo": "own/2026-11-01-team-plate-frame.jpg",
+   "objPos": "50% 62%",
+   "grade": false,
+   "shade": true,
+   "ink": "#0A0F0C",
+   "head": "$86 of food. <br>Ate this.",
+   "marks": [
+    {
+     "x": 640,
+     "y": 985,
+     "rx": 275,
+     "ry": 235,
+     "label": "the main course",
+     "labelSide": "above"
+    },
+    {
+     "x": 255,
+     "y": 790,
+     "rx": 150,
+     "ry": 180,
+     "label": "dessert",
+     "labelSide": "above"
+    }
+   ],
+   "photoClaim": "a paper plate on a stove top with scrambled eggs, a banana and a strawberry yogurt cup, a frame of the team clip of Nov 1; the receipt for that trip totals $86.63",
+   "hookType": "problem",
+   "why": "The only pin of ours that has travelled was the Nov 27 grocery haul with pen marks on it (135 impressions, 12 clicks). This is the next frame of the same true story: $86 of groceries and dinner was eggs, a banana and a yogurt.",
+   "app": "Add what you bought, or import the receipt, and iEatz shows what you can cook from it with calories and protein estimated.",
+   "markClaim": "the large ring surrounds the scrambled eggs (noted the main course); the small ring surrounds the strawberry yogurt cup (noted dessert)"
+  },
+  {
+   "file": "dg1-pin-500-calories-menu",
+   "w": 1000,
+   "h": 1500,
+   "template": "menu",
+   "footer": "badge-bl",
+   "grade": false,
+   "eyebrow": "5 low calorie meal ideas",
+   "head": "Every meal here is <br><span class=\"accent\">500 calories or less.</span>",
+   "fine": "Recipes, minutes and calories as shown in the iEatz app.",
+   "rows": [
+    {
+     "photo": "app-recipe-stuffed-bell-peppers.jpg",
+     "name": "Spinach & Cheese Stuffed Bell Peppers",
+     "min": 35,
+     "cal": 320
+    },
+    {
+     "photo": "app-recipe-vegetable-frittata.jpg",
+     "name": "Cheesy Vegetable Frittata",
+     "min": 30,
+     "cal": 320
+    },
+    {
+     "photo": "app-recipe-bacon-wrapped-chicken.jpg",
+     "name": "Bacon-Wrapped Chicken with Spinach & Tomato Salad",
+     "min": 30,
+     "cal": 420
+    },
+    {
+     "photo": "app-recipe-lemon-herb-chicken-quinoa.jpg",
+     "name": "Lemon Herb Grilled Chicken with Quinoa and Spinach Salad",
+     "min": 30,
+     "cal": 480
+    },
+    {
+     "photo": "app-recipe-chicken-potato-skillet.jpg",
+     "name": "Spicy Chicken and Potato Skillet",
+     "min": 35,
+     "cal": 500
+    }
+   ],
+   "photoClaim": "five recipe photos from the iEatz app: stuffed bell peppers, a vegetable frittata, bacon-wrapped chicken with a spinach and tomato salad, grilled chicken on quinoa and spinach, and a chicken and potato skillet",
+   "hookType": "promise",
+   "why": "In late December people start pinning January: lower-calorie meals they can actually picture eating. The pin answers the search on the image itself (five dishes, minutes, calories), so there is something to save, and every number is the app's own.",
+   "app": "Every recipe in iEatz shows its minutes and calories before you start, and the app builds meals from what is already in your kitchen."
+  },
+  {
+   "file": "dg2-pin-breakfast-menu",
+   "w": 1000,
+   "h": 1500,
+   "template": "menu",
+   "footer": "badge-bl",
+   "grade": false,
+   "eyebrow": "3 healthy breakfast ideas",
+   "head": "Each breakfast is <br><span class=\"accent\">350 calories or less.</span>",
+   "fine": "Recipes, minutes and calories as shown in the iEatz app.",
+   "rows": [
+    {
+     "photo": "app-recipe-garden-omelette.jpg",
+     "name": "Garden Omelette with Feta and Tomato",
+     "min": 15,
+     "cal": 320
+    },
+    {
+     "photo": "app-recipe-egg-muffins.jpg",
+     "name": "Savory Breakfast Egg Muffins with Spinach and Cheese",
+     "min": 30,
+     "cal": 265
+    },
+    {
+     "photo": "app-recipe-grapefruit-chicken-bowl.jpg",
+     "name": "Grapefruit Chicken Breakfast Bowl",
+     "min": 20,
+     "cal": 350
+    }
+   ],
+   "photoClaim": "three recipe photos from the iEatz app: an omelette with tomato and feta, spinach and cheese egg muffins, and a breakfast bowl of sliced chicken, grapefruit, potatoes and spinach",
+   "hookType": "promise",
+   "why": "Healthy breakfast ideas with the calories on them are a year-round search that peaks in January. Three real dishes with big photos and their numbers give the pinner the answer in one look.",
+   "app": "Every recipe in iEatz shows its minutes and calories before you start, and the app builds meals from what is already in your kitchen."
+  },
+  {
+   "file": "dg3-pin-20-minutes-menu",
+   "w": 1000,
+   "h": 1500,
+   "template": "menu",
+   "footer": "badge-bl",
+   "grade": false,
+   "eyebrow": "5 quick healthy recipes",
+   "head": "Each is ready in <br><span class=\"accent\">20 minutes or less.</span>",
+   "fine": "Recipes, minutes and calories as shown in the iEatz app.",
+   "rows": [
+    {
+     "photo": "app-recipe-turkey-wrap.jpg",
+     "name": "Spinach and Turkey Wrap with Yogurt Dressing",
+     "min": 20,
+     "cal": 320
+    },
+    {
+     "photo": "app-recipe-spinach-quesadilla.jpg",
+     "name": "Cheesy Spinach and Tomato Quesadilla",
+     "min": 20,
+     "cal": 410
+    },
+    {
+     "photo": "app-recipe-garden-omelette.jpg",
+     "name": "Garden Omelette with Feta and Tomato",
+     "min": 15,
+     "cal": 320
+    },
+    {
+     "photo": "app-recipe-herb-cheese-balls.jpg",
+     "name": "Spicy Herb Cheese Balls",
+     "min": 15,
+     "cal": 150
+    },
+    {
+     "photo": "app-recipe-banana-energy-bites.jpg",
+     "name": "Banana Energy Bites",
+     "min": 15,
+     "cal": 150
+    }
+   ],
+   "photoClaim": "five recipe photos from the iEatz app: a spinach and turkey wrap, a spinach and tomato quesadilla, an omelette with tomato and feta, herb cheese balls and banana energy bites",
+   "hookType": "promise",
+   "why": "Quick meals is the other half of every January plan: people give up on the ones that take an hour. Five dishes, none over 20 minutes, with the calories, is a list worth saving.",
+   "app": "Every recipe in iEatz shows its minutes and calories before you start, and the app builds meals from what is already in your kitchen."
+  },
+  {
+   "file": "dg4-pin-nachos-photo",
+   "w": 1000,
+   "h": 1500,
+   "template": "photo",
+   "footer": "badge-bl",
+   "grade": false,
+   "photo": "own/2026-10-29-travis-img6201.jpg",
+   "objPos": "50% 55%",
+   "eyebrow": "Easy dinner ideas",
+   "head": "Sheet pan nachos <br><span class=\"accent\">count as dinner.</span>",
+   "chips": [
+    "black beans",
+    "jalapenos",
+    "guacamole"
+   ],
+   "photoClaim": "sheet-pan nachos on a baking tray: tortilla chips with cheese sauce, black beans, mushrooms, cherry tomatoes, jalapeno slices, salsa and guacamole, a bowl of guacamole beside them",
+   "hookType": "promise",
+   "why": "Sheet pan nachos is a dinner people actually search for and save, and this is one of our own, shot on a phone. The chips name what is on the tray, so the pin answers what goes on it.",
+   "app": "Tell iEatz what is in your kitchen and it writes the dinner, with calories and protein estimated; anything missing goes to Instacart."
+  },
+  {
+   "file": "dg5-pin-burger-bowl-photo",
+   "w": 1000,
+   "h": 1500,
+   "template": "photo",
+   "footer": "badge-bl",
+   "grade": false,
+   "photo": "own/2026-10-29-travis-img6315.jpg",
+   "objPos": "50% 80%",
+   "eyebrow": "Weeknight dinner ideas",
+   "head": "A burger bowl <br><span class=\"accent\">needs no bun.</span>",
+   "chips": [
+    "beef patty",
+    "avocado",
+    "tomato"
+   ],
+   "photoClaim": "a bunless burger bowl on a wooden table: a beef patty under lettuce, tomato, avocado and a pickle in a white bowl, a bowl of fries and a burger behind it",
+   "hookType": "promise",
+   "why": "Burger bowls are a dinner people search for and save, and this is a real one from our own table. The chips say what is in the bowl.",
+   "app": "Tell iEatz what is in your kitchen and it writes the dinner, with calories and protein estimated; anything missing goes to Instacart."
+  }
+ ]
+}

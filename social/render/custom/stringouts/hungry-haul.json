@@ -1,0 +1,10 @@
+{ "out": "assets/video/raw/dec/hungry-haul.mp4",
+  "segments": [
+    { "clip": "assets/video/raw/lib/2104.mov", "in": 0.2, "out": 1.8 },
+    { "clip": "assets/video/raw/lib/2092.mov", "in": 1.5, "out": 2.6 },
+    { "clip": "assets/video/raw/lib/2091.mov", "in": 2.1, "out": 3.2 },
+    { "clip": "assets/video/raw/lib/2102.mov", "in": 2.5, "out": 3.6 },
+    { "clip": "assets/video/raw/lib/2108.mov", "in": 0.0, "out": 1.4 },
+    { "app": "assets/video/raw/lib/sr-0708.mp4", "in": 0.2, "out": 3.0, "y": 380 },
+    { "app": "assets/video/raw/lib/sr-0708.mp4", "in": 10.4, "out": 12.4, "y": 300 }
+  ] }

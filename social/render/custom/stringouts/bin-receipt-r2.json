@@ -1,0 +1,53 @@
+{
+ "out": "assets/video/raw/dec/bin-receipt-r2.mp4",
+ "segments": [
+  {
+   "clip": "assets/video/raw/lib/2145.mov",
+   "in": 0.3,
+   "out": 2.7
+  },
+  {
+   "clip": "assets/video/raw/lib/2147.mov",
+   "in": 0.5,
+   "out": 2
+  },
+  {
+   "clip": "assets/video/raw/lib/2144.mov",
+   "in": 0.6,
+   "out": 2
+  },
+  {
+   "app": "assets/video/raw/lib/sr-0705.mp4",
+   "in": 7,
+   "out": 9.4,
+   "y": 170,
+   "blur": [
+    [
+     200,
+     700,
+     810,
+     240
+    ],
+    [
+     200,
+     1260,
+     810,
+     270
+    ]
+   ]
+  },
+  {
+   "app": "assets/video/raw/lib/sr-0705.mp4",
+   "in": 12.4,
+   "out": 13.9,
+   "y": 300
+  },
+  {
+   "app": "assets/video/raw/lib/sr-0708.mp4",
+   "in": 11.38,
+   "out": 11.42,
+   "y": 812,
+   "hold": 4.56
+  }
+ ]
+}

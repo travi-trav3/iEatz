@@ -1,0 +1,600 @@
+{
+  "name": "nov-2-8",
+  "createdAt": "2026-10-30",
+  "note": "First batch under the reboot (RULES.md, The voice; F-007 to F-009). Planned Oct 30 from the footage that exists: none. The Drive inbox was empty in all five folders, so the week is the thin week the reboot doc names: the Wednesday comment-COOKBOOK post, the Thursday send-this (st03, series ledger, already scheduled) and one pin a day at 12:10 PT from the unused stock photos (the last week stock is allowed: F-008 cuts it off Nov 15). Every photo opened before use; descriptions in photos.json. Shell from the post's job: bleed where the food fills the frame and the type needs a scrim, the paper photo shell where the picture is an object on a flat colour and the headline wants clean paper. Captions are text messages: lowercase, the pain first, the dish and the number, what iEatz did in one line, no method (F-006). Pins link to the breakfasts page where the pin is a breakfast, else the App Store (no other page exists; ieatzhealthy.com is not reachable from this session so the page contents were not re-read). [2026-10-30 14:00 PT: seven of Travis's own photos landed in the Drive inbox the same afternoon; every frame except the receipt pin (no own receipt photo yet) was rebuilt on them as v2. Own phone photos render ungraded (grade false): nothing styled.]",
+  "posts": [
+    {
+      "file": "p02-pin-avocado-photo",
+      "w": 1000,
+      "h": 1500,
+      "template": "photo",
+      "footer": "badge-bl",
+      "photo": "food/avocado-pink.jpg",
+      "objPos": "50% 50%",
+      "photoClaim": "one avocado half with the stone, centred on a pink background",
+      "eyebrow": "It happens once",
+      "head": "The avocado is ripe today. <span class=\"accent\">Only today.</span>",
+      "chips": [
+        "eggs, bread, done",
+        "10 minutes",
+        "about 14 g protein"
+      ],
+      "hookType": "problem",
+      "why": "The ripe window is a joke everyone who has bought an avocado has lived: a 24-hour countdown sitting on the counter. The fix is the eggs next to it.",
+      "app": "Tell iEatz what is on the counter (an avocado, eggs, bread) and it writes the breakfast with calories and protein estimated; anything missing goes to Instacart.",
+      "status": "retracted",
+      "note": "2026-10-30 14:00 PT: replaced by the v2 frame on one of Travis's own photos (Drive inbox, Oct 29); the stock frame never scheduled"
+    },
+    {
+      "file": "p03-pin-greens-bleed",
+      "w": 1000,
+      "h": 1500,
+      "template": "bleed",
+      "footer": "badge-br",
+      "photo": "food/greens-flatlay-mint.jpg",
+      "objPos": "50% 50%",
+      "photoClaim": "cucumber slices, kale, spinach, lime, celery and herbs arranged in a grid on a mint green background",
+      "eyebrow": "The drawer, Tuesday",
+      "head": "Wilting greens are three dinners, <span class=\"accent\">not trash.</span>",
+      "sub": "Kale, spinach, cucumber, a lime. Tell iEatz what is going soft and it writes tonight from exactly that, protein counted.",
+      "hookType": "surprise",
+      "why": "The surprise is the reframe: the sad drawer reads as a loss and is three dinners nobody has picked yet. Everyone has thrown out this exact bag.",
+      "app": "Add what is going soft to iEatz and it writes the recipe from those items with calories and protein estimated; missing items to Instacart.",
+      "status": "retracted",
+      "note": "2026-10-30 14:00 PT: replaced by the v2 frame on one of Travis's own photos (Drive inbox, Oct 29); the stock frame never scheduled"
+    },
+    {
+      "file": "p04-pin-aisle-bleed",
+      "w": 1000,
+      "h": 1500,
+      "template": "bleed",
+      "footer": "badge-br",
+      "photo": "grocery/grocery-store-aisle.jpg",
+      "objPos": "50% 40%",
+      "photoClaim": "a shopper in a brown coat walking away down a supermarket aisle with a blue basket, wine shelves on the left and empty shelves on the right",
+      "eyebrow": "No list, no plan",
+      "head": "One receipt. Five dinners. <span class=\"accent\">Zero planning.</span>",
+      "sub": "Shop on vibes. Snap the receipt at the register and iEatz writes the week from what is actually in the basket, protein counted.",
+      "hookType": "promise",
+      "why": "The promise with numbers: the thing you already walk out with (a receipt) is the meal plan you never make. The shopper with no list is every one of us on a Wednesday.",
+      "app": "Receipt import: snap the receipt and iEatz writes the week's dinners from the items on it, calories and protein estimated, the missing items handed to Instacart."
+    },
+    {
+      "file": "p04-pin-receipt-v3",
+      "w": 1000,
+      "h": 1500,
+      "template": "photo",
+      "footer": "badge-bl",
+      "photo": "own/2026-11-01-team-img2111.jpg",
+      "objPos": "100% 55%",
+      "grade": false,
+      "photoClaim": "the Nov 1 Harris Teeter haul on a stove top (chips, Birds Eye bags, too good yogurt, chocolate milk, gold potatoes, cubed beef, shredded cheese, bananas, a dozen eggs) with the receipt curling on the counter at the right edge, oven clock 9:30",
+      "eyebrow": "Sunday, 7:23 PM. $86.63.",
+      "head": "One receipt. Five dinners. <span class=\"accent\">Zero planning.</span>",
+      "chips": [
+        "13 items, no list",
+        "snap the receipt",
+        "the week, written"
+      ],
+      "hookType": "promise",
+      "why": "Same promise as the stock version, now on the team's real Sunday haul with the real receipt: $86.63, 13 items, no list. The receipt in frame is the proof the feature starts from something everyone already has.",
+      "app": "Receipt import: snap the receipt and iEatz writes the week's dinners from the items on it, calories and protein estimated, the missing items handed to Instacart."
+    },
+    {
+      "file": "o04-ig-cookbook-igphoto",
+      "w": 1080,
+      "h": 1350,
+      "template": "igphoto",
+      "footer": "badge-bl",
+      "photo": "food/gourmet-burger.jpg",
+      "objPos": "50% 40%",
+      "photoClaim": "a tall beef burger with lettuce, tomato and onion on a seeded bun, a pick through the top, on a slate with potato wedges, a red leather booth behind",
+      "eyebrow": "Free cookbook",
+      "head": "30 dinners you'd actually eat.<br><span class=\"accent\">Comment COOKBOOK.</span>",
+      "hookType": "promise",
+      "why": "The weekly ask with the offer as the whole frame. A free cookbook has one thing to prove to a stranger: that the food is food you want. The burger says it before the headline does, so it sits in the light, not under a scrim.",
+      "app": "The cookbook: 30 recipes, each with a tap-to-shop Instacart list, delivered by DM when someone comments COOKBOOK.",
+      "chips": [
+        "every one under 30 minutes",
+        "an Instacart list per recipe",
+        "free, in your DMs"
+      ],
+      "status": "retracted",
+      "note": "2026-10-30 14:00 PT: replaced by the v2 frame on one of Travis's own photos (Drive inbox, Oct 29); the stock frame never scheduled"
+    },
+    {
+      "file": "p05-pin-breakfast-bleed",
+      "w": 1000,
+      "h": 1500,
+      "template": "bleed",
+      "footer": "badge-br",
+      "photo": "food/breakfast-plate-eggs.jpg",
+      "objPos": "64% 50%",
+      "photoClaim": "a breakfast plate close up: halved hard boiled eggs, cherry tomatoes, mozzarella balls, grilled sausage and toast on a dark wooden table",
+      "eyebrow": "7:40 AM",
+      "head": "Eggs, tomatoes, toast. <span class=\"accent\">Breakfast in 10.</span>",
+      "sub": "Tell iEatz the three and it writes it. About 22 g protein, estimated.",
+      "hookType": "promise",
+      "why": "Three things most fridges hold, a time and a protein number: the promise is that breakfast is already decided, you just have to say the words.",
+      "app": "Add the three to iEatz and it writes the breakfast with calories and protein estimated.",
+      "status": "retracted",
+      "note": "2026-10-30 14:00 PT: replaced by the v2 frame on one of Travis's own photos (Drive inbox, Oct 29); the stock frame never scheduled"
+    },
+    {
+      "file": "p06-pin-brunch-bleed",
+      "w": 1000,
+      "h": 1500,
+      "template": "bleed",
+      "footer": "badge-br",
+      "photo": "food/restaurant-plated-dish.jpg",
+      "objPos": "50% 50%",
+      "photoClaim": "a cafe plate on a yellow dish: avocado toast topped with a soft egg and pickled onion, a pile of scrambled eggs, beet slaw and greens, on a mosaic table",
+      "eyebrow": "Saturday, 11 AM",
+      "head": "Brunch line: 40 minutes. <span class=\"accent\">Your kitchen: 10.</span>",
+      "sub": "An avocado, two eggs, bread. Tell iEatz what is there and it writes this plate, protein counted.",
+      "hookType": "promise",
+      "why": "The number everyone standing outside a brunch place has done in their head. The plate in the photo is the plate you waited for, made from three things you own.",
+      "app": "Tell iEatz what is in the kitchen (avocado, eggs, bread) and it writes the plate with calories and protein estimated; out of bread, it goes to Instacart.",
+      "status": "retracted",
+      "note": "2026-10-30 14:00 PT: replaced by the v2 frame on one of Travis's own photos (Drive inbox, Oct 29); the stock frame never scheduled"
+    },
+    {
+      "file": "p07-pin-spices-photo",
+      "w": 1000,
+      "h": 1500,
+      "template": "photo",
+      "footer": "badge-bl",
+      "photo": "food/spices-spoons.jpg",
+      "objPos": "50% 50%",
+      "photoClaim": "ground spices and seeds in antique spoons laid out on white marble with chillies, bay leaves and lemongrass",
+      "eyebrow": "Chicken, again",
+      "head": "Bland chicken again? Your spice drawer <span class=\"accent\">disagrees.</span>",
+      "chips": [
+        "the jars you already own",
+        "15 minutes",
+        "Instacart for the rest"
+      ],
+      "hookType": "problem",
+      "why": "The same chicken three nights running is the real weeknight problem; the fix was in the drawer the whole time. The spoons show the ingredient nobody counts as one.",
+      "app": "Tell iEatz the chicken and the three jars you can reach and it writes a new dinner with calories and protein estimated; the missing item goes to Instacart.",
+      "status": "retracted",
+      "note": "2026-10-30 14:00 PT: replaced by the v2 frame on one of Travis's own photos (Drive inbox, Oct 29); the stock frame never scheduled"
+    },
+    {
+      "file": "p08-pin-fruit-bleed",
+      "w": 1000,
+      "h": 1500,
+      "template": "bleed",
+      "footer": "badge-br",
+      "photo": "food/berries-negative-space.jpg",
+      "objPos": "12% 50%",
+      "photoClaim": "a bowl of berries, rhubarb stalks, blood orange and grapefruit halves along the left edge of a white surface, the rest of the frame empty",
+      "eyebrow": "The Sunday haul",
+      "head": "Bought Sunday. Trash by Thursday. <span class=\"accent\">Not this week.</span>",
+      "sub": "Berries, rhubarb, citrus. Tell iEatz what is in the bowl and it writes the breakfasts that use it up before anything turns.",
+      "hookType": "problem",
+      "why": "The Sunday fruit haul that dies by Thursday is a weekly ritual of guilt; the post names the cycle and ends it in three words.",
+      "app": "Tell iEatz what is in the fruit bowl and it writes the breakfasts and snacks from it, calories and protein estimated; the yogurt you are out of goes to Instacart.",
+      "status": "retracted",
+      "note": "2026-10-30 14:00 PT: replaced by the v2 frame on one of Travis's own photos (Drive inbox, Oct 29); the stock frame never scheduled"
+    },
+    {
+      "file": "p02-pin-burgerbowl-v2",
+      "w": 1000,
+      "h": 1500,
+      "template": "photo",
+      "footer": "badge-bl",
+      "photo": "own/2026-10-29-travis-img6315.jpg",
+      "objPos": "50% 88%",
+      "grade": false,
+      "photoClaim": "a bunless burger bowl on a wooden table: a beef patty under lettuce, tomato, avocado and a pickle in a white bowl, a bowl of fries and a stacked burger behind it",
+      "eyebrow": "Monday, 6:40 PM",
+      "head": "Forgot the buns.<br><span class=\"accent\">Didn't go back.</span>",
+      "hookType": "surprise",
+      "why": "The brand in one frame: a real burger night in a real kitchen, no bun, no store run, still dinner. The surprise is that it got better, not worse.",
+      "app": "Add the four ingredients to iEatz and it writes the burger bowl with calories and protein estimated; the bun goes to Instacart if you want it.",
+      "chips": [
+        "ground beef, lettuce, avocado",
+        "20 minutes",
+        "buns to Instacart, if you must"
+      ]
+    },
+    {
+      "file": "p03-pin-curry-v2",
+      "w": 1000,
+      "h": 1500,
+      "template": "photo",
+      "footer": "badge-bl",
+      "photo": "own/2026-10-29-travis-img4952.jpg",
+      "objPos": "50% 75%",
+      "grade": false,
+      "photoClaim": "a stove from above: a pan of red coconut curry with peppers and a wooden spoon, a tray of browned tofu cubes, a bowl of cooked grain, a cast iron pan on the back burner",
+      "eyebrow": "The tofu from Sunday",
+      "head": "One can of coconut milk. <span class=\"accent\">Dinner, decided.</span>",
+      "hookType": "promise",
+      "why": "The stove mid-mess is the proof: this is a Tuesday, not a shoot. The promise is one pantry can turning the leftovers into a real dinner.",
+      "app": "Add what is in the fridge and the can to iEatz and it writes the curry with calories and protein estimated; missing items to Instacart.",
+      "chips": [
+        "tofu, coconut milk, peppers",
+        "25 minutes",
+        "about 18 g protein"
+      ]
+    },
+    {
+      "file": "o04-ig-cookbook-nachos-v2",
+      "w": 1080,
+      "h": 1350,
+      "template": "igphoto",
+      "footer": "badge-bl",
+      "photo": "own/2026-10-29-travis-img6201.jpg",
+      "objPos": "50% 55%",
+      "grade": false,
+      "photoClaim": "sheet-pan nachos on a baking tray: tortilla chips under melted cheese, mushrooms, cherry tomatoes, jalapeno slices and dollops of guacamole, a bowl of guacamole beside it",
+      "eyebrow": "Free cookbook",
+      "head": "30 dinners you'd actually eat.<br><span class=\"accent\">Comment COOKBOOK.</span>",
+      "chips": [
+        "every one under 30 minutes",
+        "an Instacart list per recipe",
+        "free, in your DMs"
+      ],
+      "hookType": "promise",
+      "why": "The weekly ask with the offer as the whole frame, on our own food for the first time: a tray of nachos from a real kitchen says \"you would eat this\" better than any stock plate did.",
+      "app": "The cookbook: 30 recipes, each with a tap-to-shop Instacart list, delivered by DM when someone comments COOKBOOK."
+    },
+    {
+      "file": "p05-pin-pancakes-v3",
+      "w": 1000,
+      "h": 1500,
+      "template": "photo",
+      "footer": "badge-bl",
+      "photo": "own/2026-10-29-travis-img5625.jpg",
+      "objPos": "50% 60%",
+      "grade": false,
+      "photoClaim": "a stack of five pancakes on a white plate on a wooden table, a bottle of maple syrup behind it, flowers and a living room out of focus",
+      "eyebrow": "Flour, eggs, milk. That's it.",
+      "head": "No pancake mix?<br><span class=\"accent\">iEatz said: pancakes.</span>",
+      "chips": [
+        "no store run",
+        "20 minutes",
+        "about 12 g protein"
+      ],
+      "hookType": "surprise",
+      "why": "The box is the thing people think they need; the stack says the pantry had it the whole time. Weekend breakfast is the most-saved pin category we post into.",
+      "app": "Tell iEatz flour, eggs and milk and it writes the pancakes with calories and protein estimated; out of syrup, it goes to Instacart.",
+      "status": "retracted",
+      "note": "2026-11-04 21:00 PT: replaced by v4 (thread), Travis: still not clear enough."
+    },
+    {
+      "file": "p05-pin-pancakes-v4",
+      "w": 1000,
+      "h": 1500,
+      "template": "thread",
+      "footer": "badge-bl",
+      "bg": "mint",
+      "head": "You don't need pancake mix<br>to make pancakes.",
+      "msgs": [
+        {
+          "time": "Sat 9:02 AM"
+        },
+        {
+          "who": "them",
+          "text": "we're out of pancake mix"
+        },
+        {
+          "who": "me",
+          "text": "we have flour, eggs and milk"
+        },
+        {
+          "who": "me",
+          "text": "iEatz says that's enough for pancakes"
+        },
+        {
+          "who": "me",
+          "photo": "own/2026-10-29-travis-img5625.jpg",
+          "objPos": "50% 70%"
+        },
+        {
+          "who": "them",
+          "text": "ok I'm coming downstairs"
+        }
+      ],
+      "photoClaim": "a stack of five pancakes on a white plate on a wooden table, a bottle of maple syrup behind it",
+      "hookType": "surprise",
+      "why": "Everyone thinks pancakes need the box; the text thread shows the moment iEatz says flour, eggs and milk are enough, and ends on the stack.",
+      "app": "Tell iEatz flour, eggs and milk and it writes the pancakes, calories and protein estimated.",
+      "grade": false,
+      "sub": "We told the iEatz app we had flour, eggs and milk.<br>It wrote the recipe."
+    },
+    {
+      "file": "p06-pin-datenight-v2",
+      "w": 1000,
+      "h": 1500,
+      "template": "bleed",
+      "footer": "badge-br",
+      "photo": "own/2026-10-29-travis-img6825.jpg",
+      "objPos": "50% 60%",
+      "grade": false,
+      "photoClaim": "a set table from above: a cutting board with sliced steak, a bowl of ravioli with herbs and parmesan, a bowl of broccoli, candles, pink napkins, a hand reaching in at the top",
+      "eyebrow": "Friday, no reservation",
+      "head": "Date night at home. <span class=\"accent\">25 minutes.</span>",
+      "sub": "A steak, a bag of ravioli, a head of broccoli. Tell iEatz the three and it writes the whole table, protein counted.",
+      "hookType": "promise",
+      "why": "A hand, candles, a real table: the first frame with a person in it. The promise is the restaurant night for the price of three things already in the fridge.",
+      "app": "Add the three to iEatz and it writes the steak, the ravioli and the side with calories and protein estimated; missing items to Instacart."
+    },
+    {
+      "file": "p07-pin-sheetpan-v2",
+      "w": 1000,
+      "h": 1500,
+      "template": "bleed",
+      "footer": "badge-br",
+      "photo": "own/2026-10-29-travis-img6358.jpg",
+      "objPos": "50% 50%",
+      "grade": false,
+      "photoClaim": "a sheet pan of roasted purple sweet potato chunks and slabs of squash, some charred, on a wooden table",
+      "eyebrow": "The half squash, day four",
+      "head": "Half a squash, two potatoes. <span class=\"accent\">One tray.</span>",
+      "sub": "The half squash and the sweet potatoes rolling around the drawer. Tell iEatz and it writes the tray, protein counted.",
+      "hookType": "promise",
+      "why": "The sad half squash everyone has in the drawer, shown as what it becomes: one tray, charred edges, a real kitchen. The number is one, and that is the point.",
+      "app": "Add the squash and the potatoes to iEatz and it writes the sheet-pan dinner with calories and protein estimated; the missing protein goes to Instacart."
+    },
+    {
+      "file": "p08-pin-roast-v2",
+      "w": 1000,
+      "h": 1500,
+      "template": "photo",
+      "footer": "badge-bl",
+      "photo": "own/2025-12-09-travis-502bcfab.jpg",
+      "objPos": "50% 90%",
+      "grade": false,
+      "photoClaim": "a holiday plate on an orange plaid runner: sliced turkey, mashed potatoes, salad greens and stuffing, mini pumpkins and a paper towel roll behind it",
+      "eyebrow": "Sunday roast",
+      "head": "One roast. <span class=\"accent\">Three more dinners hiding in it.</span>",
+      "hookType": "surprise",
+      "why": "The Sunday plate everyone photographs, reframed as Monday, Tuesday and Wednesday. The paper towel roll stays in frame: nothing styled.",
+      "app": "Add the leftovers to iEatz and it writes the next dinners from them with calories and protein estimated; the missing items go to Instacart.",
+      "chips": [
+        "turkey, potatoes, greens",
+        "3 dinners",
+        "leftovers in, week out"
+      ]
+    },
+    {
+      "file": "o03r-ig-haul-problem",
+      "w": 1080,
+      "h": 1920,
+      "template": "footage",
+      "footer": "badge-br",
+      "style": "center",
+      "video": "assets/video/raw/nov2/haul-problem.mp4",
+      "stringout": [
+        "IMG_2104:0.0:1.2",
+        "IMG_2091:3.0:3.6",
+        "IMG_2092:2.6:3.2",
+        "IMG_2096:2.5:3.1",
+        "IMG_2104:2.9:3.5",
+        "IMG_2123:1.6:3.8",
+        "IMG_2124:0.9:3.766"
+      ],
+      "hold": 0.4,
+      "audioLevel": -20,
+      "cover": 0.6,
+      "footageClaim": "the team's phone clips: the Nov 1 Harris Teeter run (bananas, Jackson's chips, gold potatoes, too good yogurt, the full cart) and the Nov 2 7:24 AM paper plate of scrambled eggs on the stove where a banana and a yogurt cup are set down",
+      "overlays": [
+        {
+          "head": "$86.63 of groceries.<br><span class=\"accent\">Zero plan.</span>",
+          "from": 0,
+          "to": 2.4,
+          "at": "top"
+        },
+        {
+          "head": "Monday, <span class=\"accent\">7:24 AM.</span>",
+          "from": 3.6,
+          "to": 5.6,
+          "at": "top"
+        },
+        {
+          "head": "Snap the receipt.<br><span class=\"accent\">iEatz writes<br>the week.</span>",
+          "from": 5.8,
+          "at": "top"
+        }
+      ],
+      "hookType": "problem",
+      "why": "Three-hook trial-reel test on the team's first clip set: same 8 s body, only the opener and its line change, so the 72-hour read says which opening earns the push.",
+      "app": "Receipt import: snap the receipt and iEatz writes the week from what you bought, calories and protein estimated, the missing items to Instacart.",
+      "status": "pending"
+    },
+    {
+      "file": "o04r-ig-haul-promise",
+      "w": 1080,
+      "h": 1920,
+      "template": "footage",
+      "footer": "badge-br",
+      "style": "center",
+      "video": "assets/video/raw/nov2/haul-promise.mp4",
+      "stringout": [
+        "IMG_2123:0.0:1.2",
+        "IMG_2091:3.0:3.6",
+        "IMG_2092:2.6:3.2",
+        "IMG_2096:2.5:3.1",
+        "IMG_2104:2.9:3.5",
+        "IMG_2123:1.6:3.8",
+        "IMG_2124:0.9:3.766"
+      ],
+      "hold": 0.4,
+      "audioLevel": -20,
+      "cover": 0.6,
+      "footageClaim": "the team's phone clips: the Nov 1 Harris Teeter run (bananas, Jackson's chips, gold potatoes, too good yogurt, the full cart) and the Nov 2 7:24 AM paper plate of scrambled eggs on the stove where a banana and a yogurt cup are set down",
+      "overlays": [
+        {
+          "head": "One receipt.<br>4 breakfasts.<br><span class=\"accent\">Zero planning.</span>",
+          "from": 0,
+          "to": 2.4,
+          "at": "top"
+        },
+        {
+          "head": "Monday, <span class=\"accent\">7:24 AM.</span>",
+          "from": 3.6,
+          "to": 5.6,
+          "at": "top"
+        },
+        {
+          "head": "Snap the receipt.<br><span class=\"accent\">iEatz writes<br>the week.</span>",
+          "from": 5.8,
+          "at": "top"
+        }
+      ],
+      "hookType": "promise",
+      "why": "Three-hook trial-reel test on the team's first clip set: same 8 s body, only the opener and its line change, so the 72-hour read says which opening earns the push.",
+      "app": "Receipt import: snap the receipt and iEatz writes the week from what you bought, calories and protein estimated, the missing items to Instacart.",
+      "status": "pending"
+    },
+    {
+      "file": "o05r-ig-haul-surprise",
+      "w": 1080,
+      "h": 1920,
+      "template": "footage",
+      "footer": "badge-br",
+      "style": "center",
+      "video": "assets/video/raw/nov2/haul-surprise.mp4",
+      "stringout": [
+        "IMG_2092:2.1:3.3",
+        "IMG_2091:3.0:3.6",
+        "IMG_2094:2.4:3.0",
+        "IMG_2096:2.5:3.1",
+        "IMG_2104:2.9:3.5",
+        "IMG_2123:1.6:3.8",
+        "IMG_2124:0.9:3.766"
+      ],
+      "hold": 0.4,
+      "audioLevel": -20,
+      "cover": 0.6,
+      "footageClaim": "the team's phone clips: the Nov 1 Harris Teeter run (bananas, Jackson's chips, gold potatoes, too good yogurt, the full cart) and the Nov 2 7:24 AM paper plate of scrambled eggs on the stove where a banana and a yogurt cup are set down",
+      "overlays": [
+        {
+          "head": "The chips were <span class=\"accent\">not breakfast.</span>",
+          "from": 0,
+          "to": 2.4
+        },
+        {
+          "head": "Monday, <span class=\"accent\">7:24 AM.</span>",
+          "from": 3.6,
+          "to": 5.6,
+          "at": "top"
+        },
+        {
+          "head": "Snap the receipt.<br><span class=\"accent\">iEatz writes<br>the week.</span>",
+          "from": 5.8,
+          "at": "top"
+        }
+      ],
+      "hookType": "surprise",
+      "why": "Three-hook trial-reel test on the team's first clip set: same 8 s body, only the opener and its line change, so the 72-hour read says which opening earns the push.",
+      "app": "Receipt import: snap the receipt and iEatz writes the week from what you bought, calories and protein estimated, the missing items to Instacart.",
+      "status": "pending"
+    },
+    {
+      "file": "o06-ig-cookbook-collage",
+      "w": 1080,
+      "h": 1350,
+      "template": "collage",
+      "footer": "badge-br",
+      "headAt": "top",
+      "grain": false,
+      "head": "Takeout again tonight?<br><span class=\"accent\">Comment COOKBOOK instead.</span>",
+      "sub": "We'll DM you 30 dinners that cook in under 30 minutes, about as long as delivery takes. It's free.",
+      "cards": [
+        {
+          "photo": "own/2026-10-29-travis-img6201.jpg",
+          "x": 56,
+          "y": 450,
+          "w": 540,
+          "h": 540,
+          "rot": -3,
+          "tape": true,
+          "objPos": "45% 55%"
+        },
+        {
+          "photo": "own/2026-10-29-travis-img6315.jpg",
+          "x": 610,
+          "y": 430,
+          "w": 410,
+          "h": 390,
+          "rot": 3,
+          "tape": "right",
+          "objPos": "50% 62%"
+        },
+        {
+          "photo": "own/2026-10-29-travis-img6825.jpg",
+          "x": 570,
+          "y": 790,
+          "w": 440,
+          "h": 360,
+          "rot": -2,
+          "tape": "left",
+          "objPos": "45% 62%"
+        }
+      ],
+      "price": {
+        "text": "FREE",
+        "x": 70,
+        "y": 430
+      },
+      "notes": [
+        {
+          "text": "real user, real kitchen*",
+          "x": 76,
+          "y": 1030
+        }
+      ],
+      "photoClaim": "sheet-pan nachos with jalapeno and guacamole; a bunless burger bowl with avocado, tomato and a pickle; sliced steak with a bowl of ravioli",
+      "hookType": "problem",
+      "why": "A boost-worthy lead magnet: the ask and the value read first, then three real dinners from our own kitchen so it feels like food, not an ad.",
+      "app": "The cookbook's recipes each come with a tap-to-shop Instacart list; the DM flow hands out the free book.",
+      "grade": false,
+      "fine": "*Real dinners a real iEatz user made from the app,<br>shot on a phone. No food stylist, no stock photos.",
+      "headSize": 84
+    },
+    {
+      "file": "o08-ig-cookbook-shoe",
+      "w": 1080,
+      "h": 1350,
+      "template": "punchline",
+      "footer": "none",
+      "grain": false,
+      "photo": "fridge/ai-fridge-shoe-night.jpg",
+      "objPos": "37% 50%",
+      "head": "Tired of cooking that<br>tastes like a <em>shoe?</em>",
+      "mark": {
+        "x": 545,
+        "y": 735,
+        "rx": 275,
+        "ry": 145
+      },
+      "arrows": [
+        {
+          "x1": 860,
+          "y1": 545,
+          "x2": 760,
+          "y2": 610
+        }
+      ],
+      "label": {
+        "text": "tonight’s dinner",
+        "x": 600,
+        "y": 470,
+        "rot": -4
+      },
+      "card": {
+        "tag": "FREE",
+        "head": "Comment <span class=\"accent\">COOKBOOK</span>. We’ll DM you 30 dinners that taste like actual food.",
+        "body": "Each one takes under 30 minutes and comes with its own Instacart list."
+      },
+      "photoClaim": "an open fridge at night with a worn gray sneaker on the middle shelf between cheddar and an egg carton (AI-generated; shown as a gag, not as a real kitchen)",
+      "why": "Everyone has eaten a dinner that tasted like nothing: a sneaker on the shelf circled as tonight's dinner turns that pain into a laugh, and the card answers it straight away with 30 dinners that taste like actual food.",
+      "app": "The free cookbook arrives by DM: 30 dinners under 30 minutes, each with a tap-to-shop Instacart list.",
+      "hookType": "problem"
+    }
+  ]
+}
