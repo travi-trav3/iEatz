@@ -1,0 +1,40 @@
+# Approved - what Travis scheduled, sent or said yes to
+
+Evidence only. Each line says what the proof is. "Sent with no note" is weaker than "he said he
+liked it", and reach is separate from both. Add a line whenever he schedules a draft.
+
+## Strong (his words, or real reach)
+
+- **The bin reel** (d30r, sent Nov 30). Footage of food going in the bin, the price on the
+  label, "about a week". 1,161 reach, average watch 8.7 s. The only post in two months that
+  reached strangers. Why it worked, as far as we can tell: real footage, a loss everyone
+  recognises, the money shown, nothing staged.
+- **The lineup quiz, version 2** (Nov 27). Four labeled photos, "What do these four have in
+  common?", answer "I have no clue. iEatz does." Travis liked v2 and asked for the "I have no
+  clue" line himself: "the thing that gets them to laugh a little and keep reading". Now capped
+  at once in 28 days (F-024). The lesson that lasts: a small admitted-ignorance joke, then the
+  value prop.
+- **The reboot "after" lines** (approved Oct 30):
+  - this is what dinner looks like when you refuse to go to the store
+  - bought one rotisserie chicken on sunday. ate like a different person every night. here's how
+  - the cilantro was 2 days from the trash. it's pesto now. 15 min, 17 g protein, zero guilt
+  - no list. no plan. just vibes and a cart. dinner got decided anyway
+- **Food-first pins** (dg1 to dg5, Dec 18). Built after he rejected the marker pins and said
+  "proceed with what youd build instead". One of our own dinners, large, clean type, what is in
+  it named. Accepted as a direction. Not yet proven by numbers.
+
+## Sent or scheduled by him, no comment
+
+- The $12.59 beef pin (dw09, Dec 9), a frame from the bin reel.
+- The spinach send-this card (st08, Dec 10).
+- The pancake pin (dp30), the quiz pin (dp01), the receipt pin (dp02), Nov 30 week.
+- The haul pin (p16), which he moved and scheduled himself.
+- The 155-impression pin, the only pin with real distribution. Check which one it was before
+  drawing a lesson from it. An earlier rule guessed from one pin and had to be withdrawn.
+
+## Patterns worth repeating
+
+- Real footage of a real loss or a real win, with the number on screen.
+- A person's problem at a specific moment, named in their words.
+- A light joke at the person's expense, then one plain line about what the app does.
+- Food large and wanted on Pinterest, with the facts on the image.

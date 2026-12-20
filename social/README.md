@@ -2,7 +2,7 @@
 
 Durable home for the iEatz social graphics pipeline (Instagram + Pinterest).
 Everything a future session needs to design, render, QA, host, and schedule posts.
-`CONTROL_CENTER.md` is the master prompt for a new session; read it first.
+`CONTROL_CENTER.md` is the playbook for a new session; read it first, then `feedback/RULES.md`.
 
 ## Layout
 ```

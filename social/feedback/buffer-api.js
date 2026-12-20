@@ -10,7 +10,7 @@
 //   node buffer-api.js edit <file.json>                  editPost with the input in the file
 //                                                        ({ id, text?, assets?, metadata?, tagIds? };
 //                                                        never send mode or dueAt unless rescheduling)
-//   node buffer-api.js create <file.json>                createPost: { channelId, text, assets, metadata?, dueAt?, tagIds? };
+//   node buffer-api.js create <file.json>                createPost: { channelId, text, assets (uploaded asset ids, never urls), metadata?, dueAt?, tagIds? };
 //                                                        saved as a draft at dueAt unless the file sets saveToDraft false
 //   node buffer-api.js audio <search words> | --trending   Instagram's music library for our channel, as JSON lines
 //   node buffer-api.js reply <postId> <text>             add a note to a post's thread
@@ -68,6 +68,9 @@ if (cmd === 'notes') {
   // A new post, as a draft unless the file says otherwise (F-010: new creative lands as a draft).
   const input = { mode: 'customScheduled', schedulingType: 'automatic', needsApproval: false, saveToDraft: true, ...JSON.parse(fs.readFileSync(args[0], 'utf8')) };
   if (!input.channelId || !input.assets) throw new Error('create: the input needs channelId and assets');
+  // Buffer's API takes uploaded assets by id only (checked Dec 20 2026: ImageAssetInput and VideoAssetInput
+  // have id and metadata, no url). Upload first with the Buffer connector's upload_asset, then pass the id.
+  if (/"url"\s*:/.test(JSON.stringify(input.assets))) throw new Error('create: assets take an uploaded asset id, not a url. Upload the file with the Buffer connector (upload_asset) and pass { id }. See social/CONTROL_CENTER.md section 5.');
   const r = gql(CREATE, { input }).createPost;
   console.log(JSON.stringify(r));
   if (r.__typename !== 'PostActionSuccess') process.exit(2);
