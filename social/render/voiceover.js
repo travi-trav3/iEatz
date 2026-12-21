@@ -7,6 +7,7 @@
 //                                    how to say it; the direction is acted, never spoken
 //   node voiceover.js <post-file> "The line." --preset d        Travis's second choice (Eleven v3)
 //
+// Write the app name as Eye-Eats, followed by a word that does not start with "s".
 // Delivery was picked by ear by Travis on Dec 21 2026: preset e first, d second. The defaults
 // sounded robotic. A pause is written into the line itself: "away... scan the receipt."
 //

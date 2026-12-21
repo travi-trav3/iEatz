@@ -28,6 +28,11 @@ Add `--direction "deadpan, tired"` to steer how a line is said, and write a paus
 with `...`. Travis picked the delivery by ear on Dec 21 2026: the script's default first,
 `--preset d` second. Always read the printed duration, a direction can add a second or more.
 
+Write the app name as `Eye-Eats` in a line, and follow it with a word that does not start with
+"s" ("Eye-Eats told me"), or the model says "I'd" or drops the last sound (Travis, Dec 21).
+After a render, transcribe the finished reel with word timings and check every line starts where
+the batch says. A level check alone missed lines landing on top of each other on Dec 21.
+
 In a footage batch (`render-footage.js`) add
 `"voice": { "file": "vo-<post-file>.mp3", "at": 0.3, "aiGenerated": true }` to the post. The clip's
 own sound ducks under the line. The key is a network secret on the cloud environment and is never in this repo. Travis listens

@@ -118,7 +118,11 @@ const probe = (f) => {
       const prev = vos[vos.length - 1];
       if (prev && at < prev.at + prev.dur + 0.15) issues.push(`voice: ${v.file} starts at ${at}s, before ${path.basename(prev.file)} ends at ${(prev.at + prev.dur).toFixed(1)}s`);
       if (v.aiGenerated == null) issues.push(`voice: ${v.file} needs "aiGenerated": true or false (true sets the AI label on the post, F-032)`);
-      vos.push({ file: vf, at, dur, ai: !!v.aiGenerated });
+      // measured here and set with a plain gain: loudnorm holds back a clip shorter than its 3 s window, which moved every line late
+      const m = String(require('child_process').spawnSync('ffmpeg', ['-hide_banner', '-nostats', '-i', vf, '-af', 'ebur128', '-f', 'null', '-']).stderr).match(/I:\s+(-?[\d.]+) LUFS(?![\s\S]*I:\s)/);
+      if (!m) issues.push(`voice: could not measure the loudness of ${v.file}`);
+      const gain = m ? Math.max(-12, Math.min(12, -16 - +m[1])) : 0;
+      vos.push({ file: vf, at, dur, gain, ai: !!v.aiGenerated });
     }
     const vo = vos.length ? vos : null;
     if (issues.length) { console.error(`!! ${p.file}: ${issues.join('; ')}`); bad++; continue; }
@@ -150,7 +154,7 @@ const probe = (f) => {
     fc.push(`[cv]scale=${p.w}:${p.h}:force_original_aspect_ratio=increase,crop=${p.w}:${p.h},setsar=1,fps=30${hold ? `,tpad=stop_mode=clone:stop_duration=${hold}` : ''}[v0]`);
     if (withAudio) fc.push(`[ca]apad,atrim=0:${total},highpass=f=110,loudnorm=I=${p.audioLevel || -14}:TP=-1.5:LRA=11[${vo ? 'bed' : 'aout'}]`);
     if (vo) {
-      vos.forEach((v, k) => fc.push(`[${voIn + k}:a]aformat=channel_layouts=stereo,aresample=48000,loudnorm=I=-16:TP=-1.5:LRA=7,adelay=${Math.round(v.at * 1000)}:all=1,apad,atrim=0:${total}[vl${k}]`));
+      vos.forEach((v, k) => fc.push(`[${voIn + k}:a]aformat=channel_layouts=stereo,aresample=48000,volume=${v.gain.toFixed(2)}dB,adelay=${Math.round(v.at * 1000)}:all=1,apad,atrim=0:${total}[vl${k}]`));
       const said = vos.length > 1 ? (fc.push(`${vos.map((v, k) => `[vl${k}]`).join('')}amix=inputs=${vos.length}:normalize=0[vall]`), 'vall') : 'vl0';
       if (withAudio) {
         fc.push(`[${said}]asplit[vo1][vo2]`);
