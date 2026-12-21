@@ -24,6 +24,10 @@ the cloned "Travis" voice on ElevenLabs:
 ```
 ELEVENLABS_API_KEY=proxy-injected node voiceover.js o04-ig-reel "New year, same fridge."
 ```
+Add `--direction "deadpan, tired"` to steer how a line is said, and write a pause into the line
+with `...`. Travis picked the delivery by ear on Dec 21 2026: the script's default first,
+`--preset d` second. Always read the printed duration, a direction can add a second or more.
+
 In a footage batch (`render-footage.js`) add
 `"voice": { "file": "vo-<post-file>.mp3", "at": 0.3, "aiGenerated": true }` to the post. The clip's
 own sound ducks under the line. The key is a network secret on the cloud environment and is never in this repo. Travis listens
