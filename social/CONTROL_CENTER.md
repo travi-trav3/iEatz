@@ -160,12 +160,15 @@ Added Dec 20 2026. The channel is connected in Buffer (id in section 2).
   notification`), so Travis publishes from the TikTok app and adds a sound there (Dec 20).
 - **Caption:** one line with the search phrase in it, then three to five plain hashtags. TikTok
   search reads the caption and the words on screen.
-- **Link:** the smart link goes in the bio. TikTok captions do not carry links.
+- **Link:** the smart link goes in a first comment, and the caption ends "link in the comments"
+  (Travis, Dec 21: the link is not in the TikTok bio). Buffer cannot post a TikTok comment, so
+  Travis adds and pins it by hand: `Get iEatz free on iOS and Android: https://onelink.to/2xynd2`.
+  For an auto-published post, schedule a reminder to his own Slack DM five minutes after it.
+  Never write "link in bio" on TikTok.
 - **Photo carousels** (our Instagram carousels, re-cut to 1080x1920) are worth a test once video
   is running. Check that Buffer accepts image posts for the channel before planning them.
 - **Do not post animated cuts first.** A new TikTok account is judged on its first few videos.
   Lead with the bin reel and the other footage reels.
-- First comment does not apply on TikTok.
 
 ## 8. Brand and render facts
 

@@ -77,8 +77,11 @@
    "driveId": "1OqRQCXlrS6LVxejW2ZZeYyr9qF88icuI",
    "bufferAssetId": "6b28098380bc9dc34314b827",
    "channel": "tiktok",
-   "status": "scheduled",
+   "status": "sent",
    "dueAt": "2026-12-29T17:15:00-08:00",
+   "sentAt": "2026-12-20T09:05:41-08:00",
+   "note": "Published Dec 20, two minutes after it was created, not on Dec 29. Buffer shows sharedNow: true. Seen Dec 21. Caption still says link in bio.",
+   "externalLink": "https://tiktok.com/@ieatzhealthy/video/7721433147681918222",
    "bufferPostId": "6b280a12cdca2b4c2a9bb8d7",
    "tiktok": {
     "isBrandOrganic": true

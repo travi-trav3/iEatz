@@ -24,7 +24,9 @@ the cloned "Travis" voice on ElevenLabs:
 ```
 ELEVENLABS_API_KEY=proxy-injected node voiceover.js o04-ig-reel "New year, same fridge."
 ```
-The key is a network secret on the cloud environment and is never in this repo. Travis listens
+In a footage batch (`render-footage.js`) add
+`"voice": { "file": "vo-<post-file>.mp3", "at": 0.3, "aiGenerated": true }` to the post. The clip's
+own sound ducks under the line. The key is a network secret on the cloud environment and is never in this repo. Travis listens
 to every take before it goes into a reel, and a post with an AI voice sets the AI-generated flag.
 
 Name files for what they are: `bed-<mood>-<source-id>.mp3`, `vo-<post-file>.m4a`.

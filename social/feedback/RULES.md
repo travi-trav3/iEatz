@@ -117,6 +117,9 @@ is a little too proud of the result. A person, never a wellness brand.
 - **F-014** The Sunday routine drafts the week that starts 15 days later.
 - **F-011** Nothing is posted to Slack under Travis's name. Reminders go to his own DM only.
 - **Links (Dec 20).** Instagram and TikTok use the smart link, `https://onelink.to/2xynd2`.
+- **F-033 (Dec 21 2026)** TikTok: the link goes in a first comment and the caption says "link in
+  the comments". The TikTok bio has no link. Buffer has no TikTok first comment, so Travis posts
+  and pins the comment by hand; a reminder goes to his own Slack DM for auto-published posts.
 
 ## Retired
 
@@ -140,4 +143,4 @@ See `../concepts/approved.md`.
   scheduled, because Claude cannot hear the result. A post with an AI voice sets the AI-generated
   flag in Buffer, which TikTok requires for realistic synthetic audio.
 
-_Add the next rule here as F-033._
+_Add the next rule here as F-034._

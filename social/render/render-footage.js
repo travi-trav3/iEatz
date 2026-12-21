@@ -10,6 +10,9 @@
 //   ask, in a shell the viewer has not just seen),
 //   "audioLevel": -14? (loudnorm target; a quiet ambience clip wants -20 so the gain does not
 //   turn room tone into hiss), "cover": 0.6? (the second the cover frame is taken from),
+//   "voice": { "file": "vo-<post-file>.mp3" (in assets/audio, from voiceover.js), "at": 0.3?,
+//     "aiGenerated": true (required for a cloned voice, F-032: the post then carries the AI label) }?
+//     (the line is levelled to -16 LUFS; the clip's own sound ducks under it and comes back after),
 //   "overlays": [ { "head", "sub"?, "eyebrow"?, "at": "top"?, "from": s, "to": s }, ... ], "footageClaim": "..." }
 //   (an overlay's "at": "top" puts that beat's type in the upper third, for a frame whose subject
 //   fills the bottom, like a cart seen from the handle)
@@ -103,12 +106,27 @@ const probe = (f) => {
         await page.close();
       }
     }
+    // 1c. voiceover: one spoken line over the clip
+    let vo = null;
+    if (p.voice) {
+      const vf = path.join(REPO, 'assets/audio', p.voice.file || '');
+      const at = p.voice.at != null ? p.voice.at : 0.3;
+      if (!p.voice.file || !fs.existsSync(vf)) issues.push(`voice: not found in assets/audio: ${p.voice.file}`);
+      else {
+        const dur = +execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', vf]).toString().trim();
+        if (at + dur > total - 0.2) issues.push(`voice: line ends at ${(at + dur).toFixed(1)}s but the reel is ${total.toFixed(1)}s`);
+        if (p.voice.aiGenerated == null) issues.push('voice: say "aiGenerated": true or false (true sets the AI label on the post, F-032)');
+        vo = { file: vf, at, dur };
+      }
+    }
     if (issues.length) { console.error(`!! ${p.file}: ${issues.join('; ')}`); bad++; continue; }
     // 2. composite with ffmpeg
     const out = path.join(OUT, p.file + '.mp4');
     const args = ['-v', 'error', '-y', '-i', src];
     for (const o of pngs) args.push('-loop', '1', '-t', String(footLen), '-i', o.png);
     if (ecPng) args.push('-loop', '1', '-t', String(ecDur), '-i', ecPng);
+    if (vo) args.push('-i', vo.file);
+    const voIn = 1 + pngs.length + (ecPng ? 1 : 0);
     const withAudio = info.audio && p.audio !== false;
     // atempo takes 0.5 to 2 per stage; chain stages for faster cuts
     const atempo = (s) => { const st = []; let x = s; while (x > 2) { st.push('atempo=2'); x /= 2; } while (x < 0.5) { st.push('atempo=0.5'); x *= 2; } st.push(`atempo=${x.toFixed(4)}`); return st.join(','); };
@@ -128,7 +146,16 @@ const probe = (f) => {
     });
     fc.push(`${segs.map((s, i) => withAudio ? `[sv${i}][sa${i}]` : `[sv${i}]`).join('')}concat=n=${segs.length}:v=1:a=${withAudio ? 1 : 0}${withAudio ? '[cv][ca]' : '[cv]'}`);
     fc.push(`[cv]scale=${p.w}:${p.h}:force_original_aspect_ratio=increase,crop=${p.w}:${p.h},setsar=1,fps=30${hold ? `,tpad=stop_mode=clone:stop_duration=${hold}` : ''}[v0]`);
-    if (withAudio) fc.push(`[ca]apad,atrim=0:${total},highpass=f=110,loudnorm=I=${p.audioLevel || -14}:TP=-1.5:LRA=11[aout]`);
+    if (withAudio) fc.push(`[ca]apad,atrim=0:${total},highpass=f=110,loudnorm=I=${p.audioLevel || -14}:TP=-1.5:LRA=11[${vo ? 'bed' : 'aout'}]`);
+    if (vo) {
+      const lead = Math.round(vo.at * 1000);
+      fc.push(`[${voIn}:a]aformat=channel_layouts=stereo,aresample=48000,loudnorm=I=-16:TP=-1.5:LRA=7,adelay=${lead}:all=1,apad,atrim=0:${total}${withAudio ? ',asplit[vo1][vo2]' : '[aout]'}`);
+      if (withAudio) {
+        fc.push('[bed]aformat=channel_layouts=stereo,aresample=48000[bed48]');
+        fc.push('[bed48][vo2]sidechaincompress=threshold=0.02:ratio=12:attack=15:release=350[duck]');
+        fc.push('[duck][vo1]amix=inputs=2:normalize=0,alimiter=limit=0.84:level=false[aout]');
+      }
+    }
     let last = 'v0';
     pngs.forEach((o, i) => {
       const fadeIn = i === 0 ? '' : `,fade=t=in:st=${o.from}:d=0.3:alpha=1`;
@@ -144,7 +171,7 @@ const probe = (f) => {
       last = 'vend';
     }
     args.push('-filter_complex', fc.join(';'), '-map', `[${last}]`);
-    if (withAudio) args.push('-map', '[aout]', '-c:a', 'aac', '-b:a', '128k', '-ar', '48000'); // loudnorm upsamples to 192 kHz and aac picked 96 kHz; Instagram wants 48
+    if (withAudio || vo) args.push('-map', '[aout]', '-c:a', 'aac', '-b:a', '128k', '-ar', '48000'); // loudnorm upsamples to 192 kHz and aac picked 96 kHz; Instagram wants 48
     else args.push('-an');
     args.push('-map_metadata', '-1', '-t', String(total), '-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', out);
     try { execFileSync('ffmpeg', args, { stdio: ['ignore', 'ignore', 'pipe'] }); } catch (e) { console.error(`!! ${p.file}: ffmpeg: ${String(e.stderr || e.message).slice(0, 400)}`); bad++; continue; }
@@ -158,7 +185,7 @@ const probe = (f) => {
     fs.unlinkSync(frame);
     const o = probe(out);
     const mb = (fs.statSync(out).size / 1048576).toFixed(2);
-    console.log(`OK ${p.file}.mp4 ${o.w}x${o.h} ${o.duration.toFixed(1)}s (${segs.length > 1 ? `${segs.length} cuts, ` : ''}${p.stabilize ? 'stabilized, ' : ''}clip ${clipLen.toFixed(1)}s${hold ? ` + hold ${hold}s` : ''}, source ${info.w}x${info.h}) ${mb}MB audio=${withAudio ? `clip at ${p.audioLevel || -14} LUFS` : 'none'} overlays=${pngs.length}${ec ? ` + end card ${ec.template} ${ecDur}s` : ''} + ${p.file}-cover.png`);
+    console.log(`OK ${p.file}.mp4 ${o.w}x${o.h} ${o.duration.toFixed(1)}s (${segs.length > 1 ? `${segs.length} cuts, ` : ''}${p.stabilize ? 'stabilized, ' : ''}clip ${clipLen.toFixed(1)}s${hold ? ` + hold ${hold}s` : ''}, source ${info.w}x${info.h}) ${mb}MB audio=${withAudio ? `clip at ${p.audioLevel || -14} LUFS` : 'none'}${vo ? ` + voice ${vo.dur.toFixed(1)}s at ${vo.at}s${p.voice.aiGenerated ? ' (AI voice: set the AI label on the post)' : ''}` : ''} overlays=${pngs.length}${ec ? ` + end card ${ec.template} ${ecDur}s` : ''} + ${p.file}-cover.png`);
   }
   await browser.close();
   console.log(`\n${posts.length} footage post${posts.length === 1 ? '' : 's'}, ${bad} with issues.`);
