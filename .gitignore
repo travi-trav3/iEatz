@@ -1,3 +1,5 @@
 
 # raw phone footage stays out of git (Drive inbox holds the originals)
 assets/video/raw/
+# Local secrets written by `elevenlabs onboard`
+/.env

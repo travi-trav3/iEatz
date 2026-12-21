@@ -19,6 +19,14 @@ Buffer: Instagram's API cannot attach library music, and it posts audio inside t
   after it, 3 to 6 seconds.
 - `fixtures/` holds generated test signals for `batches/v2-audio-smoke.json`. Never publish them.
 
+An AI voiceover comes from `social/render/voiceover.js`, which writes `vo-<post-file>.mp3` here in
+the cloned "Travis" voice on ElevenLabs:
+```
+ELEVENLABS_API_KEY=proxy-injected node voiceover.js o04-ig-reel "New year, same fridge."
+```
+The key is a network secret on the cloud environment and is never in this repo. Travis listens
+to every take before it goes into a reel, and a post with an AI voice sets the AI-generated flag.
+
 Name files for what they are: `bed-<mood>-<source-id>.mp3`, `vo-<post-file>.m4a`.
 
 ## Using it in a batch
