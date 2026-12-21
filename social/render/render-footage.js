@@ -12,6 +12,7 @@
 //   turn room tone into hiss), "cover": 0.6? (the second the cover frame is taken from),
 //   "voice": { "file": "vo-<post-file>.mp3" (in assets/audio, from voiceover.js), "at": 0.3?,
 //     "aiGenerated": true (required for a cloned voice, F-032: the post then carries the AI label) }?
+//     or a list of them, one per beat, in order and not overlapping
 //     (the line is levelled to -16 LUFS; the clip's own sound ducks under it and comes back after),
 //   "overlays": [ { "head", "sub"?, "eyebrow"?, "at": "top"?, "from": s, "to": s }, ... ], "footageClaim": "..." }
 //   (an overlay's "at": "top" puts that beat's type in the upper third, for a frame whose subject
@@ -106,26 +107,27 @@ const probe = (f) => {
         await page.close();
       }
     }
-    // 1c. voiceover: one spoken line over the clip
-    let vo = null;
-    if (p.voice) {
-      const vf = path.join(REPO, 'assets/audio', p.voice.file || '');
-      const at = p.voice.at != null ? p.voice.at : 0.3;
-      if (!p.voice.file || !fs.existsSync(vf)) issues.push(`voice: not found in assets/audio: ${p.voice.file}`);
-      else {
-        const dur = +execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', vf]).toString().trim();
-        if (at + dur > total - 0.2) issues.push(`voice: line ends at ${(at + dur).toFixed(1)}s but the reel is ${total.toFixed(1)}s`);
-        if (p.voice.aiGenerated == null) issues.push('voice: say "aiGenerated": true or false (true sets the AI label on the post, F-032)');
-        vo = { file: vf, at, dur };
-      }
+    // 1c. voiceover: one spoken line, or several at their own beats
+    const vos = [];
+    for (const v of [].concat(p.voice || [])) {
+      const vf = path.join(REPO, 'assets/audio', v.file || '');
+      const at = v.at != null ? v.at : 0.3;
+      if (!v.file || !fs.existsSync(vf)) { issues.push(`voice: not found in assets/audio: ${v.file}`); continue; }
+      const dur = +execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', vf]).toString().trim();
+      if (at + dur > total - 0.2) issues.push(`voice: ${v.file} ends at ${(at + dur).toFixed(1)}s but the reel is ${total.toFixed(1)}s`);
+      const prev = vos[vos.length - 1];
+      if (prev && at < prev.at + prev.dur + 0.15) issues.push(`voice: ${v.file} starts at ${at}s, before ${path.basename(prev.file)} ends at ${(prev.at + prev.dur).toFixed(1)}s`);
+      if (v.aiGenerated == null) issues.push(`voice: ${v.file} needs "aiGenerated": true or false (true sets the AI label on the post, F-032)`);
+      vos.push({ file: vf, at, dur, ai: !!v.aiGenerated });
     }
+    const vo = vos.length ? vos : null;
     if (issues.length) { console.error(`!! ${p.file}: ${issues.join('; ')}`); bad++; continue; }
     // 2. composite with ffmpeg
     const out = path.join(OUT, p.file + '.mp4');
     const args = ['-v', 'error', '-y', '-i', src];
     for (const o of pngs) args.push('-loop', '1', '-t', String(footLen), '-i', o.png);
     if (ecPng) args.push('-loop', '1', '-t', String(ecDur), '-i', ecPng);
-    if (vo) args.push('-i', vo.file);
+    for (const v of vos) args.push('-i', v.file);
     const voIn = 1 + pngs.length + (ecPng ? 1 : 0);
     const withAudio = info.audio && p.audio !== false;
     // atempo takes 0.5 to 2 per stage; chain stages for faster cuts
@@ -148,13 +150,14 @@ const probe = (f) => {
     fc.push(`[cv]scale=${p.w}:${p.h}:force_original_aspect_ratio=increase,crop=${p.w}:${p.h},setsar=1,fps=30${hold ? `,tpad=stop_mode=clone:stop_duration=${hold}` : ''}[v0]`);
     if (withAudio) fc.push(`[ca]apad,atrim=0:${total},highpass=f=110,loudnorm=I=${p.audioLevel || -14}:TP=-1.5:LRA=11[${vo ? 'bed' : 'aout'}]`);
     if (vo) {
-      const lead = Math.round(vo.at * 1000);
-      fc.push(`[${voIn}:a]aformat=channel_layouts=stereo,aresample=48000,loudnorm=I=-16:TP=-1.5:LRA=7,adelay=${lead}:all=1,apad,atrim=0:${total}${withAudio ? ',asplit[vo1][vo2]' : '[aout]'}`);
+      vos.forEach((v, k) => fc.push(`[${voIn + k}:a]aformat=channel_layouts=stereo,aresample=48000,loudnorm=I=-16:TP=-1.5:LRA=7,adelay=${Math.round(v.at * 1000)}:all=1,apad,atrim=0:${total}[vl${k}]`));
+      const said = vos.length > 1 ? (fc.push(`${vos.map((v, k) => `[vl${k}]`).join('')}amix=inputs=${vos.length}:normalize=0[vall]`), 'vall') : 'vl0';
       if (withAudio) {
+        fc.push(`[${said}]asplit[vo1][vo2]`);
         fc.push('[bed]aformat=channel_layouts=stereo,aresample=48000[bed48]');
         fc.push('[bed48][vo2]sidechaincompress=threshold=0.02:ratio=12:attack=15:release=350[duck]');
         fc.push('[duck][vo1]amix=inputs=2:normalize=0,alimiter=limit=0.84:level=false[aout]');
-      }
+      } else fc.push(`[${said}]alimiter=limit=0.84:level=false[aout]`);
     }
     let last = 'v0';
     pngs.forEach((o, i) => {
@@ -185,7 +188,7 @@ const probe = (f) => {
     fs.unlinkSync(frame);
     const o = probe(out);
     const mb = (fs.statSync(out).size / 1048576).toFixed(2);
-    console.log(`OK ${p.file}.mp4 ${o.w}x${o.h} ${o.duration.toFixed(1)}s (${segs.length > 1 ? `${segs.length} cuts, ` : ''}${p.stabilize ? 'stabilized, ' : ''}clip ${clipLen.toFixed(1)}s${hold ? ` + hold ${hold}s` : ''}, source ${info.w}x${info.h}) ${mb}MB audio=${withAudio ? `clip at ${p.audioLevel || -14} LUFS` : 'none'}${vo ? ` + voice ${vo.dur.toFixed(1)}s at ${vo.at}s${p.voice.aiGenerated ? ' (AI voice: set the AI label on the post)' : ''}` : ''} overlays=${pngs.length}${ec ? ` + end card ${ec.template} ${ecDur}s` : ''} + ${p.file}-cover.png`);
+    console.log(`OK ${p.file}.mp4 ${o.w}x${o.h} ${o.duration.toFixed(1)}s (${segs.length > 1 ? `${segs.length} cuts, ` : ''}${p.stabilize ? 'stabilized, ' : ''}clip ${clipLen.toFixed(1)}s${hold ? ` + hold ${hold}s` : ''}, source ${info.w}x${info.h}) ${mb}MB audio=${withAudio ? `clip at ${p.audioLevel || -14} LUFS` : 'none'}${vo ? ` + voice ${vos.map(v => `${v.dur.toFixed(1)}s at ${v.at}s`).join(', ')}${vos.some(v => v.ai) ? ' (AI voice: set the AI label on the post)' : ''}` : ''} overlays=${pngs.length}${ec ? ` + end card ${ec.template} ${ecDur}s` : ''} + ${p.file}-cover.png`);
   }
   await browser.close();
   console.log(`\n${posts.length} footage post${posts.length === 1 ? '' : 's'}, ${bad} with issues.`);

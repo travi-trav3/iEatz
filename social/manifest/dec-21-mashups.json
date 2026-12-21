@@ -19,7 +19,7 @@
   {
    "id": "m8-three-fridges",
    "file": "assets/social/dec21/m8-three-fridges.mp4",
-   "bufferAssetId": "6b2810b280bc9dc34314bfd8",
+   "bufferAssetId": "6b298d9bfd0727c7b0b20669",
    "channel": "instagram",
    "type": "reel",
    "status": "draft",
@@ -30,7 +30,7 @@
   {
    "id": "m8-three-fridges-tt",
    "file": "assets/social/dec21/m8-three-fridges.mp4",
-   "bufferAssetId": "6b2810b280bc9dc34314bfd8",
+   "bufferAssetId": "6b298d9bfd0727c7b0b20669",
    "channel": "tiktok",
    "status": "draft",
    "dueAt": "2027-01-02T17:15:00-08:00",
@@ -41,7 +41,7 @@
   {
    "id": "m3-zero-plan",
    "file": "assets/social/dec21/m3-zero-plan.mp4",
-   "bufferAssetId": "6b2810b24068b6b35bd41386",
+   "bufferAssetId": "6b298d9cd5697fb5ce7ce976",
    "channel": "instagram",
    "type": "reel",
    "status": "draft",
@@ -52,7 +52,7 @@
   {
    "id": "m3-zero-plan-tt",
    "file": "assets/social/dec21/m3-zero-plan.mp4",
-   "bufferAssetId": "6b2810b24068b6b35bd41386",
+   "bufferAssetId": "6b298d9cd5697fb5ce7ce976",
    "channel": "tiktok",
    "status": "draft",
    "dueAt": "2027-01-05T17:15:00-08:00",
@@ -63,7 +63,7 @@
   {
    "id": "m4-after-unpack",
    "file": "assets/social/dec21/m4-after-unpack.mp4",
-   "bufferAssetId": "6b2810b3cbd8112721684ea5",
+   "bufferAssetId": "6b298d9cbfd0e440308afc18",
    "channel": "instagram",
    "type": "reel",
    "status": "draft",
@@ -74,7 +74,7 @@
   {
    "id": "m4-after-unpack-tt",
    "file": "assets/social/dec21/m4-after-unpack.mp4",
-   "bufferAssetId": "6b2810b3cbd8112721684ea5",
+   "bufferAssetId": "6b298d9cbfd0e440308afc18",
    "channel": "tiktok",
    "status": "draft",
    "dueAt": "2027-01-09T17:15:00-08:00",
@@ -82,5 +82,6 @@
    "sound": "none in the file. Set as a Buffer reminder (Travis, 2026-12-20): he publishes from the TikTok app and adds a sound there.",
    "schedulingType": "notification"
   }
- ]
+ ],
+ "voiceover": "Dec 21 2026: all three reels re-rendered with voiceover lines in the cloned Travis voice (F-032) and re-uploaded. Both channels' drafts carry the new files and isAiGenerated true. Instagram music volume set to 25 so the voice leads. Travis confirmed the voice on one line; the seven lines in these reels were checked by transcript and length only, not heard."
 }

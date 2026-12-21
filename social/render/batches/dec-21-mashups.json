@@ -56,7 +56,19 @@
    "hookType": "recognition",
    "why": "Three different people in three kitchens with the same blank stare. It makes not knowing what to cook look normal, then shows the app and a real plate.",
    "app": "Type in the foods you have and iEatz lists recipes, including a Dinner tab.",
-   "scrim": "strong"
+   "scrim": "strong",
+   "voice": [
+    {
+     "file": "vo-m8-three-fridges-1.mp3",
+     "at": 0.2,
+     "aiGenerated": true
+    },
+    {
+     "file": "vo-m8-three-fridges-2.mp3",
+     "at": 5.1,
+     "aiGenerated": true
+    }
+   ]
   },
   {
    "file": "m3-zero-plan",
@@ -124,7 +136,24 @@
    "hookType": "list",
    "why": "A fast list of things bought with no plan, then the same items typed into the app and real recipes back.",
    "app": "Add the foods you bought and iEatz lists recipes that are ready to cook now from them.",
-   "scrim": "strong"
+   "scrim": "strong",
+   "voice": [
+    {
+     "file": "vo-m3-zero-plan-1.mp3",
+     "at": 0.1,
+     "aiGenerated": true
+    },
+    {
+     "file": "vo-m3-zero-plan-2.mp3",
+     "at": 5.8,
+     "aiGenerated": true
+    },
+    {
+     "file": "vo-m3-zero-plan-3.mp3",
+     "at": 8.9,
+     "aiGenerated": true
+    }
+   ]
   },
   {
    "file": "m4-after-unpack",
@@ -174,7 +203,19 @@
    "hookType": "how-to",
    "why": "The whole receipt scan from the first screen to the list of meals. The one reel that shows how it works.",
    "app": "Import a receipt, iEatz adds what you bought (it says this usually takes about 10 seconds) and lists what is ready to cook now.",
-   "scrim": "strong"
+   "scrim": "strong",
+   "voice": [
+    {
+     "file": "vo-m4-after-unpack-1.mp3",
+     "at": 0.3,
+     "aiGenerated": true
+    },
+    {
+     "file": "vo-m4-after-unpack-2.mp3",
+     "at": 6.9,
+     "aiGenerated": true
+    }
+   ]
   }
  ]
 }
