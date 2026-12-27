@@ -345,8 +345,8 @@ const TEMPLATES = {
 
   // ---------- photo-bleed surface ----------
   bleed: { surface: 'photo-bleed', motion: bleedMotion, render: (p, PHOTOS) => `<div class="pin ig-bleed">
-    <img class="bg" src="${PHOTOS}/${p.photo}" alt="" style="object-position:${p.objPos || 'center'}"><div class="scrim"></div>
-    <div class="bwrap">${eyebrow(p, ' mint')}<h1 class="bhead">${p.head}</h1>${p.sub ? `<p class="bsub">${p.sub}</p>` : ''}</div>${footer(p, F_BLEED)}
+    <img class="bg" src="${PHOTOS}/${p.photo}" alt="" style="object-position:${p.objPos || 'center'}"><div class="scrim${p.scrim === 'heavy' ? ' heavy' : ''}"></div>
+    <div class="bwrap">${eyebrow(p, ' mint')}<h1 class="bhead"${p.headSize ? ` style="font-size:${p.headSize}px"` : ''}>${p.head}</h1>${p.sub ? `<p class="bsub">${p.sub}</p>` : ''}</div>${footer(p, F_BLEED)}
   </div>` },
 
   // ---------- v2 shells (Sep 2026 creative refresh) ----------
@@ -505,7 +505,7 @@ const TEMPLATES = {
   menu: { surface: 'paper', defaultFooter: 'badge-bl', render: (p, PHOTOS) => {
     need(p, 'head'); cap(p, 'rows', 6, 3);
     const n = p.rows.length, k = p.h / 1500;
-    const rowH = Math.round((n <= 3 ? 262 : n === 4 ? 196 : n === 5 ? 150 : 124) * k), phW = Math.round(rowH * 1.42);
+    const rowH = Math.round((p.rowH || (n <= 3 ? 262 : n === 4 ? 196 : n === 5 ? 150 : 124)) * k), phW = Math.round(rowH * 1.42);
     const glue = (t) => String(t).replace(/ (\S+)$/, '&nbsp;$1');
     const rows = p.rows.map(r => `<div class="mn-row"><div class="mn-ph" style="width:${phW}px;height:${rowH}px">${img(PHOTOS, r.photo, r.objPos)}</div>
       <div class="mn-txt"><div class="mn-name">${glue(r.name)}</div><div class="mn-meta">${r.min}&nbsp;min${r.cal != null ? ` <i>·</i> ${r.cal}&nbsp;cal` : ''}</div></div></div>`).join('');

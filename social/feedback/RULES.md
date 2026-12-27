@@ -143,4 +143,19 @@ See `../concepts/approved.md`.
   scheduled, because Claude cannot hear the result. A post with an AI voice sets the AI-generated
   flag in Buffer, which TikTok requires for realistic synthetic audio.
 
-_Add the next rule here as F-034._
+- **F-034 (Dec 26 2026)** Stock and web photos are allowed where they fit the copy. Travis: "Don't
+  only rely on the folder of photos, you can use some of the stock photos as well - just have to
+  use them thoughtfully and not too frequently. You can also fetch from the web and/or get images
+  that fit your copy any way you want to find them. I don't care as much about the path as I do
+  the output. You are judged in the output only." This loosens F-008: the photo that makes the
+  line land wins, own or not. How we apply it (Claude's reading): still free-licence only with the
+  source recorded, still literally true of what the copy says (F-022), at most about half the
+  photos in a post, and the ledger row says why in `stockOk`. Checked Dec 26: Unsplash, Pexels and
+  Pixabay turn away automated requests from this environment and Openverse rate-limits it, so
+  new web photos need a free API key (Pexels or Unsplash) saved as an environment credential.
+  Until then the library is the supply.
+- **Assume one or two in five ship (Dec 26 2026).** Travis: "we need to assume out of every 5 posts
+  you make, only 1 or 2 will be approved." Build about three times what the week needs, on
+  different ideas, and never count a draft as a filled slot.
+
+_Add the next rule here as F-035._

@@ -10,14 +10,14 @@
   "own",
   "pantry"
  ],
- "count": 144,
+ "count": 146,
  "countByCategory": {
-  "food": 47,
-  "fridge": 9,
+  "food": 48,
+  "fridge": 10,
   "grocery": 6,
   "lifestyle": 20,
   "pantry": 4,
-  "app": 20,
+  "app": 21,
   "own": 16,
   "thanksgiving": 21
  },
@@ -1218,6 +1218,22 @@
    "style": "product",
    "note": "The photo from the iEatz app's own recipe card for Banana Energy Bites (15 mins, 150 calories on the card). Cut from the Nov 2 2026 screen recordings: the top 60% of the card, above its text, so the picture carries no app type. The dish's name, minutes and calories must be set next to it exactly as the card shows them.",
    "source": "stock"
+  },
+  {
+   "file": "app-ready-now-r3.jpg",
+   "category": "app",
+   "url": "https://raw.githubusercontent.com/travi-trav3/iEatz/add-food-photography/assets/photos/app-ready-now-r3.jpg",
+   "style": "product",
+   "note": "Real iEatz screen, the Ready now list cropped to its lower two cards: Banana Energy Bites (15 mins, Dairy-Free) and Avocado and Tomato Salsa (10 mins, Vegetarian), each with its photo and a Start cooking button. A crop of app-ready-now-r2.jpg; content untouched. Cut Dec 26 2026 so the list matches the receipt-import screen it follows (bananas, avocados and cherry tomatoes are on that receipt; cheese is not).",
+   "source": "stock"
+  },
+  {
+   "file": "fridge/fridge-real-mess-top.jpg",
+   "category": "fridge",
+   "url": "https://raw.githubusercontent.com/travi-trav3/iEatz/add-food-photography/assets/photos/fridge/fridge-real-mess-top.jpg",
+   "style": "kitchen",
+   "source": "stock",
+   "note": "Derived crop of fridge/fridge-real-mess.jpg: the top 84% of the frame, cut above the crisper drawer so its Fresh Keeper lettering is out of frame. Content untouched. Brands in frame: Eggland's Best, Spice World."
   }
  ],
  "sources": {

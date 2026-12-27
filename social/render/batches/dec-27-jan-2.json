@@ -1,0 +1,245 @@
+{
+  "name": "dec-27-jan-2",
+  "createdAt": "2026-12-26",
+  "note": "Instagram statics for New Year week. Travis, Dec 26: 'Add a few static graphics for IG this week on top of what you have.' Six concept cards (social/concepts/week-2026-12-27.md), all six kept. Stock photos allowed where they fit the copy (F-034).",
+  "posts": [
+    {
+      "file": "dh1-ig-group-chat-thread",
+      "w": 1080,
+      "h": 1350,
+      "template": "thread",
+      "footer": "badge-bl",
+      "bg": "mint",
+      "grade": false,
+      "head": "You will send this text <br>at midnight.",
+      "msgs": [
+        {
+          "who": "me",
+          "text": "new year new me"
+        },
+        {
+          "who": "them",
+          "text": "you said that last january"
+        },
+        {
+          "who": "me",
+          "text": "this time i bought spinach"
+        },
+        {
+          "who": "them",
+          "text": "you bought spinach last january too"
+        },
+        {
+          "who": "me",
+          "photo": "app-recipe-spinach-quesadilla.jpg"
+        },
+        {
+          "who": "me",
+          "text": "this time iEatz put it in a quesadilla"
+        },
+        {
+          "who": "me",
+          "text": "20 min, about 410 cal"
+        },
+        {
+          "who": "them",
+          "text": "...ok send me the recipe"
+        }
+      ],
+      "foot": "Add what you bought. iEatz writes the dinners.",
+      "photoClaim": "the photo from the iEatz app's own recipe card for Cheesy Spinach and Tomato Quesadilla (20 mins, 410 calories on the card): a quesadilla cut in wedges with spinach and tomato",
+      "hookType": "surprise",
+      "why": "Everybody has a friend who answers 'new year new me' with last year's receipts. The spinach is the running joke of every January, and the only new thing this year is that it has somewhere to go.",
+      "app": "Add what you bought and iEatz writes recipes from it, each with minutes and estimated calories; the quesadilla is one of the app's own recipe cards."
+    },
+    {
+      "file": "dh2-ig-resolutions-translated",
+      "w": 1080,
+      "h": 1350,
+      "slides": [
+        {
+          "template": "bleed",
+          "footer": "badge-br",
+          "photo": "own/2026-11-01-team-img2089.jpg",
+          "objPos": "50% 50%",
+          "eyebrow": "Swipe",
+          "head": "Your resolutions, <span class=\"accent\">translated.</span>",
+          "photoClaim": "the produce aisle of a grocery store at night with the front of an empty cart at the bottom edge, at the start of the Nov 1 grocery run",
+          "scrim": "heavy",
+          "headSize": 82
+        },
+        {
+          "template": "bleed",
+          "photo": "food/ing-spinach-bowl.jpg",
+          "objPos": "62% 50%",
+          "head": "“Eat healthier” means <br><span class=\"accent\">spinach with a deadline.</span>",
+          "sub": "You will buy it. You will watch it go.",
+          "photoClaim": "a white bowl full of fresh spinach leaves"
+        },
+        {
+          "template": "bleed",
+          "photo": "fridge/fridge-organized.jpg",
+          "objPos": "52% 50%",
+          "head": "“Meal prep” means <br>a fridge like this.",
+          "sub": "For one Sunday. Then never again.",
+          "photoClaim": "a fridge shelf with five stacked colorful food containers between punnets of vegetables, strawberries and kale",
+          "scrim": "heavy"
+        },
+        {
+          "template": "bleed",
+          "photo": "own/2026-11-01-team-plate-frame.jpg",
+          "objPos": "50% 62%",
+          "head": "“Cook more” means <br><span class=\"accent\">eggs on a paper plate.</span>",
+          "sub": "With a banana and a yogurt. It counts.",
+          "photoClaim": "a paper plate on the stove top with scrambled eggs, a banana and a strawberry yogurt cup, from the team clip of Nov 1",
+          "scrim": "heavy"
+        },
+        {
+          "template": "bleed",
+          "photo": "own/2026-11-09-team-beef-bin-frame.jpg",
+          "objPos": "50% 72%",
+          "head": "“Save money” means <br><span class=\"accent\">$12.59 in the trash.</span>",
+          "sub": "The beef was bought with a plan too.",
+          "photoClaim": "a hand holding a sealed tray of diced beef with a $12.59 label over an open kitchen trash can, a frame of the team clip uploaded Nov 9"
+        },
+        {
+          "template": "menu",
+          "footer": "badge-bl",
+          "eyebrow": "Or this year",
+          "head": "iEatz has three recipes <br><span class=\"accent\">for that spinach.</span>",
+          "fine": "Add what you bought and it writes the recipes. Calories are estimates, shown as in the app.",
+          "rows": [
+            {
+              "photo": "app-recipe-spinach-quesadilla.jpg",
+              "name": "Cheesy Spinach and Tomato Quesadilla",
+              "min": 20,
+              "cal": 410
+            },
+            {
+              "photo": "app-recipe-turkey-wrap.jpg",
+              "name": "Spinach and Turkey Wrap with Yogurt Dressing",
+              "min": 20,
+              "cal": 320
+            },
+            {
+              "photo": "app-recipe-stuffed-bell-peppers.jpg",
+              "name": "Spinach & Cheese Stuffed Bell Peppers",
+              "min": 35,
+              "cal": 320
+            }
+          ],
+          "photoClaim": "three photos from the iEatz app's own recipe cards: a spinach and tomato quesadilla, a spinach and turkey wrap, spinach and cheese stuffed bell peppers",
+          "rowH": 228
+        }
+      ],
+      "grade": false,
+      "hookType": "surprise",
+      "why": "Every resolution has a private translation everyone recognises: the spinach that dies, the containers that stay empty, the paper-plate dinner, the beef in the bin. The swipe pays off on the one thing that is different this year: the spinach has three recipes waiting.",
+      "app": "Add what you bought and iEatz writes recipes from it, each with minutes and estimated calories; the last slide shows three of the app's own spinach recipes."
+    },
+    {
+      "file": "dh3-ig-same-fridge-punchline",
+      "w": 1080,
+      "h": 1350,
+      "template": "punchline",
+      "footer": "none",
+      "grain": false,
+      "photo": "fridge/fridge-real-mess-top.jpg",
+      "objPos": "50% 30%",
+      "head": "You said “new me” <br>last year <em>too.</em>",
+      "card": {
+        "head": "The fridge is the same. <span class=\"accent\">Start there.</span>",
+        "body": "Type what is in it into iEatz. It writes the dinners, with estimated calories and protein."
+      },
+      "photoClaim": "an open, crowded fridge: egg cartons, strawberries, jars, sausages, bags of greens and produce in the drawers",
+      "hookType": "problem",
+      "why": "The resolution changes every January and the fridge never does. Saying so out loud is the joke, and the fridge is also where the fix starts.",
+      "app": "Add what is in your fridge and iEatz writes dinners from it, with estimated calories and protein."
+    },
+    {
+      "file": "dh4-ig-before-midnight",
+      "w": 1080,
+      "h": 1350,
+      "slides": [
+        {
+          "template": "bleed",
+          "footer": "badge-br",
+          "photo": "fridge/fridge-warm-open.jpg",
+          "objPos": "50% 35%",
+          "eyebrow": "December 31",
+          "head": "Scan one grocery receipt <br><span class=\"accent\">before midnight.</span>",
+          "sub": "Then January 1 starts with something to cook.",
+          "photoClaim": "an open fridge in a dark kitchen, lit from inside and mostly bare: a bottle of orange soda, a few jars and tubs, two containers of leftovers"
+        },
+        {
+          "template": "device",
+          "photo": "app-receipt-scan.jpg",
+          "phoneW": 680,
+          "eyebrow": "Tonight",
+          "head": "It adds the food <span class=\"accent\">to your kitchen.</span>",
+          "cap": "Check the list and tap add. You can also type food in by hand.",
+          "photoClaim": "a real iEatz screen: a grocery receipt under the scanner, Found 10 items, each item as a chip, and the button Add 10 to inventory"
+        },
+        {
+          "template": "device",
+          "photo": "app-goal.jpg",
+          "phoneW": 680,
+          "eyebrow": "Then",
+          "head": "Pick <span class=\"accent\">one goal.</span>",
+          "cap": "Eat healthier, lose weight, gain muscle or maintain. The meals adjust to it.",
+          "photoClaim": "a real iEatz screen: What's your main goal right now, with the options Eat healthier, Lose weight, Gain muscle and Maintain"
+        },
+        {
+          "template": "device",
+          "footer": "badge-bl",
+          "photo": "app-ready-now-r3.jpg",
+          "phoneW": 680,
+          "eyebrow": "Tomorrow",
+          "head": "See what you <span class=\"accent\">can make.</span>",
+          "cap": "Bananas and avocados were on that receipt. Open iEatz on January 1 and start.",
+          "photoClaim": "a real iEatz screen, the Ready now list: Banana Energy Bites and Avocado and Tomato Salsa, each with a photo and a Start cooking button"
+        }
+      ],
+      "grade": false,
+      "hookType": "promise",
+      "why": "Nobody keeps a resolution, but anybody can scan one receipt on the 31st. A minute tonight means January 1 starts with something to cook.",
+      "app": "Scan a receipt or add what you have, pick a goal, and iEatz lists what you can cook now with the minutes on each."
+    },
+    {
+      "file": "dh5-ig-under-500-menu",
+      "w": 1080,
+      "h": 1350,
+      "template": "menu",
+      "footer": "badge-bl",
+      "grade": false,
+      "eyebrow": "3 low calorie dinners",
+      "head": "Bacon-wrapped chicken <br><span class=\"accent\">is about 420 calories.</span>",
+      "fine": "Calories are estimates. Recipes and minutes as shown in the iEatz app.",
+      "rows": [
+        {
+          "photo": "app-recipe-bacon-wrapped-chicken.jpg",
+          "name": "Bacon-Wrapped Chicken with Spinach & Tomato Salad",
+          "min": 30,
+          "cal": 420
+        },
+        {
+          "photo": "app-recipe-stuffed-bell-peppers.jpg",
+          "name": "Spinach & Cheese Stuffed Bell Peppers",
+          "min": 35,
+          "cal": 320
+        },
+        {
+          "photo": "app-recipe-spinach-quesadilla.jpg",
+          "name": "Cheesy Spinach and Tomato Quesadilla",
+          "min": 20,
+          "cal": 410
+        }
+      ],
+      "photoClaim": "three photos from the iEatz app's own recipe cards: bacon-wrapped chicken with a spinach and tomato salad, stuffed bell peppers, a spinach and tomato quesadilla",
+      "hookType": "surprise",
+      "why": "Nobody expects bacon-wrapped chicken on a low calorie list. Three real dinners with the number on each is something to save in the first week of January.",
+      "app": "The iEatz app's own recipes, each with its photo, minutes and estimated calories as the card shows them.",
+      "rowH": 228
+    }
+  ]
+}

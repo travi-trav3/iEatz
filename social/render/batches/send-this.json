@@ -96,6 +96,18 @@
       "hookType": "problem",
       "why": "Everyone has a vegetable they buy on optimism and throw out on Friday; the bag of spinach is the most common one. What they could not do without iEatz: get a dinner that uses it before it turns.",
       "app": "Add what you bought to iEatz, or scan the receipt, and it writes dinners from it, calories and protein estimated."
+    },
+    {
+      "file": "st09-new-me",
+      "w": 1080,
+      "h": 1350,
+      "template": "sendthis",
+      "variant": "cream",
+      "hook": "send this to whoever just said\n“new year, new me” with a straight face",
+      "payoff": "same fridge though. iEatz can work with that.",
+      "hookType": "surprise",
+      "why": "Everyone knows one person who announces a new self every January 1. The fridge behind them has not changed, and that is where iEatz starts.",
+      "app": "Add what is in the fridge to iEatz and it writes dinners from it, calories and protein estimated."
     }
   ]
 }

@@ -101,8 +101,9 @@ Buffer's API takes uploaded assets by id. It no longer takes an image URL, so th
    after Travis reconnected the connector. If it answers "requires additional permissions", the
    connector has to be reconnected again in the connector settings.
 2. Create the draft: `node social/feedback/buffer-api.js create <file.json>` with
-   the asset id in `assets` (each image or video entry is `{ id: "<asset id>" }`; confirm the
-   exact list shape against the API on the first upload, it was not testable on Dec 20).
+   the asset ids in `assets`, as a list with one entry per file: `[{ "image": { "id": "<asset
+   id>", "metadata": { "altText": "..." } } }, ...]` (or `"video"`). Confirmed Dec 26 2026 with
+   six image drafts; several image entries make an Instagram carousel.
    The script refuses a `url` in assets and saves a draft unless the file says otherwise.
 3. Reels carry their track from the start (F-030): `buffer-api.js audio <words>`.
 

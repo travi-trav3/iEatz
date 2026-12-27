@@ -38,7 +38,7 @@ function expand(p) {
     const lists = p.slides.slice(1).filter(s => s.template === 'list').length;
     if (lists > 1) throw new Error(`${p.file}: ${lists} list slides; a carousel gets at most one (use "steps" for recipe slides: photo + numbered steps)`);
     p.slides.slice(1).forEach((s, i) => {
-      const hasPhoto = !!(s.photo || s.top || s.bottom || (s.cards || []).length || (s.bg && s.bg.photo) || (s.msgs || []).some(m => m.photo));
+      const hasPhoto = !!(s.photo || s.top || s.bottom || (s.cards || []).length || (s.bg && s.bg.photo) || (s.msgs || []).some(m => m.photo) || (s.rows || []).some(r => r.photo));
       if (!hasPhoto && !(s.readout || []).length && s.template !== 'receipt')
         throw new Error(`${p.file}: slide ${i + 2} ("${s.template}") shows no food: give it a photo or a readout`);
     });

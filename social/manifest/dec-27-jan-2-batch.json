@@ -1,0 +1,255 @@
+{
+  "organization": {
+    "name": "Applied Intelligence Co.",
+    "id": "6a138b7d82bb2ed009fed356"
+  },
+  "channels": {
+    "pinterest": {
+      "id": "6a7a4b64b2d9d577435279f6"
+    },
+    "instagram": {
+      "id": "6a14b495c687a22dd4267bfc"
+    }
+  },
+  "urlBase": "https://raw.githubusercontent.com/travi-trav3/iEatz/add-food-photography/",
+  "appStoreUrl": "https://apps.apple.com/us/app/id6475559706",
+  "igMetadata": {
+    "post": {
+      "type": "post",
+      "shouldShareToFeed": true
+    },
+    "reel": {
+      "type": "reel",
+      "shouldShareToFeed": true
+    },
+    "carousel": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "note": "Buffer takes an Instagram carousel as type post with several image assets"
+    }
+  },
+  "batch": "dec-27-jan-2",
+  "createdAt": "2026-12-26",
+  "renderBatch": "social/render/batches/dec-27-jan-2.json",
+  "note": "Week of Dec 27: Instagram statics for New Year week, asked for by Travis on Dec 26 (\"Add a few static graphics for IG this week on top of what you have\"). Six concept cards in concepts/week-2026-12-27.md, all kept. Slots are suggestions; he schedules.",
+  "posts": [
+    {
+      "id": "dh1-ig",
+      "status": "draft",
+      "channel": "instagram",
+      "format": "static",
+      "template": "thread",
+      "dueAt": "2026-12-27T11:00:00-08:00",
+      "file": "assets/social/dec27/dh1-ig-group-chat-thread.png",
+      "renderBatchFile": "dh1-ig-group-chat-thread",
+      "pillar": "Fridge",
+      "topic": "New year, same spinach",
+      "cta": "app-value",
+      "hook": "surprise",
+      "concept": "W2-8",
+      "text": "what to cook with spinach before it dies in the fridge again.\n\nnew year, same bag of spinach. the only difference this january is that it has somewhere to go: add what you bought to iEatz and it writes the recipes, with the time and estimated calories on each.\n\nfree on iOS and Android. link in bio.\n\n#spinachrecipes #newyearsresolution #whattocook #easydinner\n\nverify for allergens.",
+      "firstComment": "who is getting this text from you on thursday night?",
+      "alt": "A text thread on a pale green card under the headline You will send this text at midnight. new year new me. you said that last january. this time i bought spinach. you bought spinach last january too. Then a photo of a spinach and tomato quesadilla: this time iEatz put it in a quesadilla, 20 min, about 410 cal. Reply: ok send me the recipe. What to cook with spinach.",
+      "qa": {
+        "verdict": "pass",
+        "rounds": 2,
+        "read": "a new year new me text thread about buying spinach again, ending on a spinach quesadilla iEatz wrote, 20 min and about 410 cal",
+        "fixed": [
+          "\"1st\" read as \"lst\" in the serif: headline rewritten",
+          "the headline said group chat over a two-person thread, then said \"get\" over bubbles on the sender side: now \"You will send this text at midnight\"",
+          "a 12:04 AM timestamp next to a finished dinner: removed",
+          "\"about / 410 cal\" split across lines: its own bubble",
+          "the last reply read as an ad line: now \"ok send me the recipe\""
+        ]
+      },
+      "why": "Everybody has a friend who answers 'new year new me' with last year's receipts. The spinach is the running joke of every January, and the only new thing this year is that it has somewhere to go.",
+      "app": "Add what you bought and iEatz writes recipes from it, each with minutes and estimated calories; the quesadilla is one of the app's own recipe cards.",
+      "photoClaim": "the photo from the iEatz app's own recipe card for Cheesy Spinach and Tomato Quesadilla (20 mins, 410 calories on the card): a quesadilla cut in wedges with spinach and tomato",
+      "note": "Dec 26: Travis kept all six concept cards for the week (\"Do all three. Just add them to buffer and I will approve and move dates if needed\"). Suggested slot only.",
+      "bufferId": "6b308cd837f76de5f0c0c677",
+      "bufferAssetIds": [
+        "6b308c8fa681f851eb62ea46"
+      ]
+    },
+    {
+      "id": "dh2-ig",
+      "status": "draft",
+      "channel": "instagram",
+      "format": "carousel",
+      "template": "carousel",
+      "dueAt": "2026-12-28T11:00:00-08:00",
+      "file": "assets/social/dec27/dh2-ig-resolutions-translated--01.png",
+      "slides": [
+        "assets/social/dec27/dh2-ig-resolutions-translated--01.png",
+        "assets/social/dec27/dh2-ig-resolutions-translated--02.png",
+        "assets/social/dec27/dh2-ig-resolutions-translated--03.png",
+        "assets/social/dec27/dh2-ig-resolutions-translated--04.png",
+        "assets/social/dec27/dh2-ig-resolutions-translated--05.png",
+        "assets/social/dec27/dh2-ig-resolutions-translated--06.png"
+      ],
+      "renderBatchFile": "dh2-ig-resolutions-translated",
+      "pillar": "Fridge",
+      "topic": "Resolutions, translated",
+      "cta": "app-value",
+      "hook": "surprise",
+      "concept": "W2-3",
+      "stockOk": "The jokes need a bowl of spinach and a meal-prep fridge. We have no photo of either of our own (Travis, Dec 26: stock is fine where it fits the copy, F-034). Three of the six slides are our own frames.",
+      "text": "new year's resolutions, translated into what actually happens after the grocery store.\n\n\"eat healthier\" = spinach with a deadline.\n\"meal prep\" = a fridge like this, for one sunday.\n\"cook more\" = eggs on a paper plate.\n\"save money\" = $12.59 in the trash.\n\nor add what you bought to iEatz and it writes the recipes before the spinach turns. three of them are on the last slide, with the time and estimated calories.\n\nfree on iOS and Android. link in bio.\n\n#newyearsresolution #foodwaste #whattocook #spinachrecipes #mealprep\n\nverify for allergens.",
+      "firstComment": "which one is yours? mine is the containers.",
+      "alt": "Six-slide carousel. One: a grocery store produce aisle, Your resolutions, translated. Two: a bowl of fresh spinach, Eat healthier means spinach with a deadline. Three: a fridge with stacked colorful containers, Meal prep means a fridge like this. Four: scrambled eggs, a banana and a yogurt on a paper plate, Cook more means eggs on a paper plate. Five: a tray of beef priced $12.59 held over a kitchen trash can, Save money means $12.59 in the trash. Six: iEatz has three recipes for that spinach: a quesadilla, a turkey wrap and stuffed bell peppers, each with minutes and estimated calories.",
+      "qa": {
+        "verdict": "pass",
+        "rounds": 2,
+        "read": "each new year food resolution gets its real-life meaning (spinach that wilts, a perfect fridge for one Sunday, eggs on a paper plate, $12.59 of beef in the trash), then iEatz has three recipes for the spinach",
+        "fixed": [
+          "\"You own four now\" over five containers: line rewritten to what the photo shows",
+          "the cover was a glossy stock shopper: our own produce-aisle frame",
+          "the resolution sat in a tiny eyebrow: it is now the first line of each headline",
+          "calories shown as hard numbers: the last slide says they are estimates",
+          "\"three plans\" read as pricing tiers: \"three recipes\"",
+          "\"bin\" on a US label: \"trash\"",
+          "the fine line ran into the last row: rows shortened"
+        ]
+      },
+      "why": "Every resolution has a private translation everyone recognises: the spinach that dies, the containers that stay empty, the paper-plate dinner, the beef in the bin. The swipe pays off on the one thing that is different this year: the spinach has three recipes waiting.",
+      "app": "Add what you bought and iEatz writes recipes from it, each with minutes and estimated calories; the last slide shows three of the app's own spinach recipes.",
+      "photoClaim": "the produce aisle of a grocery store at night with the front of an empty cart at the bottom edge, at the start of the Nov 1 grocery run",
+      "note": "Dec 26: Travis kept all six concept cards for the week (\"Do all three. Just add them to buffer and I will approve and move dates if needed\"). Suggested slot only.",
+      "bufferId": "6b308cdc3b7750b7ea49fc32",
+      "bufferAssetIds": [
+        "6b308c8f4875339418da8cb0",
+        "6b308c9004d8e9986d98a35f",
+        "6b308c90a681f851eb62ea48",
+        "6b308c906744d51de747b26f",
+        "6b308c916744d51de747b270",
+        "6b308c91060acb19829bde5c"
+      ]
+    },
+    {
+      "id": "dh3-ig",
+      "status": "draft",
+      "channel": "instagram",
+      "format": "static",
+      "template": "punchline",
+      "dueAt": "2026-12-30T11:00:00-08:00",
+      "file": "assets/social/dec27/dh3-ig-same-fridge-punchline.png",
+      "renderBatchFile": "dh3-ig-same-fridge-punchline",
+      "pillar": "Fridge",
+      "topic": "New year, same fridge",
+      "cta": "app-value",
+      "hook": "problem",
+      "concept": "W2-1",
+      "stockOk": "The joke is a real, crowded fridge. We have no fridge photo of our own (F-034).",
+      "text": "what to cook with what's already in your fridge, since the fridge did not get the new year memo.\n\nyou said \"new me\" last january too. the resolution changes every year. the fridge never does. so start there: type what's in it into iEatz and it writes the dinners, with estimated calories and protein on each.\n\nfree on iOS and Android. link in bio.\n\n#newyearsresolution #whattocook #whatsfordinner #healthydinner",
+      "firstComment": "be honest. what is the oldest thing in your fridge right now?",
+      "alt": "An open, crowded fridge: egg cartons, sausages, a jar of garlic, strawberries. Headline: You said new me last year too. A paper card taped at the bottom reads: The fridge is the same. Start there. Type what is in it into iEatz. It writes the dinners, with estimated calories and protein. What to cook with what is in your fridge.",
+      "qa": {
+        "verdict": "pass",
+        "rounds": 2,
+        "read": "you said new me last year too, your fridge has not changed, so type what is in it into iEatz and it writes dinners",
+        "fixed": [
+          "a nearly empty fridge of soda and spreads made \"it writes the dinners\" hard to believe: a fridge with eggs, sausages and produce instead",
+          "four text blocks: the sub-line moved onto the card",
+          "\"Add what is in it\" beside a fridge photo could read as snapping the fridge: now \"Type what is in it\"",
+          "the drawer's own lettering showed under the card: photo cropped above it"
+        ]
+      },
+      "why": "The resolution changes every January and the fridge never does. Saying so out loud is the joke, and the fridge is also where the fix starts.",
+      "app": "Add what is in your fridge and iEatz writes dinners from it, with estimated calories and protein.",
+      "photoClaim": "an open, crowded fridge: egg cartons, strawberries, jars, sausages, bags of greens and produce in the drawers",
+      "note": "Dec 26: Travis kept all six concept cards for the week (\"Do all three. Just add them to buffer and I will approve and move dates if needed\"). Suggested slot only.",
+      "bufferId": "6b308cdeeecc05c0d3ccbbef",
+      "bufferAssetIds": [
+        "6b308c9190bc669853572e58"
+      ]
+    },
+    {
+      "id": "dh4-ig",
+      "status": "draft",
+      "channel": "instagram",
+      "format": "carousel",
+      "template": "carousel",
+      "dueAt": "2026-12-31T11:00:00-08:00",
+      "file": "assets/social/dec27/dh4-ig-before-midnight--01.png",
+      "slides": [
+        "assets/social/dec27/dh4-ig-before-midnight--01.png",
+        "assets/social/dec27/dh4-ig-before-midnight--02.png",
+        "assets/social/dec27/dh4-ig-before-midnight--03.png",
+        "assets/social/dec27/dh4-ig-before-midnight--04.png"
+      ],
+      "renderBatchFile": "dh4-ig-before-midnight",
+      "pillar": "Grocery/Instacart",
+      "topic": "One receipt before midnight",
+      "cta": "app-value",
+      "hook": "promise",
+      "concept": "W2-4",
+      "stockOk": "A night fridge for New Year's Eve. We have no fridge photo of our own (F-034). The other three slides are real app screens.",
+      "text": "how to start eating better in january without writing a meal plan: scan one grocery receipt tonight.\n\niEatz adds the food to your kitchen (the scan takes about ten seconds), you pick one goal, and tomorrow it shows what you can make from what you have.\n\nfree on iOS and Android. link in bio.\n\n#newyearsresolution #mealplanning #whattocook #groceryhaul",
+      "firstComment": "what was the last thing you bought and never cooked?",
+      "alt": "Four-slide carousel. One: an open fridge in a dark kitchen, Scan one grocery receipt before midnight. Two: the iEatz receipt scanner with Found 10 items and an Add 10 to inventory button. Three: the iEatz goal screen with Eat healthier, Lose weight, Gain muscle and Maintain. Four: the iEatz Ready now list with Banana Energy Bites and Avocado and Tomato Salsa.",
+      "qa": {
+        "verdict": "pass",
+        "rounds": 2,
+        "read": "scan a grocery receipt tonight, pick a goal, and tomorrow the app shows what you can make",
+        "fixed": [
+          "the cover said \"one thing\" and the slides gave three steps: the cover now names the one thing, a receipt",
+          "the last screen led with cheese balls, and no cheese is on the scanned receipt: cropped to the two recipes that match it (bananas, avocados, tomatoes)",
+          "the cover promised dinner and the list is snacks: the promise is now \"something to cook\"",
+          "\"Scan\" over a fridge with no receipt named: \"grocery receipt\" is in the headline",
+          "three different phone widths: one width"
+        ],
+        "open": [
+          "the receipt in the real scan screen prints 18 sold items and the app found 10; unreadable at phone size, visible if someone zooms"
+        ]
+      },
+      "why": "Nobody keeps a resolution, but anybody can scan one receipt on the 31st. A minute tonight means January 1 starts with something to cook.",
+      "app": "Scan a receipt or add what you have, pick a goal, and iEatz lists what you can cook now with the minutes on each.",
+      "photoClaim": "an open fridge in a dark kitchen, lit from inside and mostly bare: a bottle of orange soda, a few jars and tubs, two containers of leftovers",
+      "note": "Dec 26: Travis kept all six concept cards for the week (\"Do all three. Just add them to buffer and I will approve and move dates if needed\"). Suggested slot only.",
+      "bufferId": "6b308cdf08ffecf39ec2517e",
+      "bufferAssetIds": [
+        "6b308c928612112007fe1f22",
+        "6b308c92a681f851eb62ea4c",
+        "6b308c928612112007fe1f24",
+        "6b308c93a681f851eb62ea4d"
+      ]
+    },
+    {
+      "id": "dh5-ig",
+      "status": "draft",
+      "channel": "instagram",
+      "format": "static",
+      "template": "menu",
+      "dueAt": "2027-01-02T11:00:00-08:00",
+      "file": "assets/social/dec27/dh5-ig-under-500-menu.png",
+      "renderBatchFile": "dh5-ig-under-500-menu",
+      "pillar": "Health/Diet",
+      "topic": "Low calorie dinners",
+      "cta": "app-value",
+      "hook": "surprise",
+      "concept": "W2-9",
+      "text": "low calorie dinners that still look like dinner.\n\nbacon-wrapped chicken with a spinach and tomato salad: 30 minutes, about 420 calories. stuffed bell peppers: about 320. a spinach and tomato quesadilla: about 410. all three are in iEatz, with the recipe and the estimated calories and protein.\n\nfree on iOS and Android. link in bio.\n\n#lowcaloriemeals #lowcaloriedinner #healthydinnerideas #easydinner\n\nverify for allergens.",
+      "firstComment": "which one are you making first?",
+      "alt": "A list of three low calorie dinners under the headline Bacon-wrapped chicken is about 420 calories. Bacon-Wrapped Chicken with Spinach and Tomato Salad, 30 min, 420 cal. Spinach and Cheese Stuffed Bell Peppers, 35 min, 320 cal. Cheesy Spinach and Tomato Quesadilla, 20 min, 410 cal. Calories are estimates, as shown in the iEatz app.",
+      "qa": {
+        "verdict": "pass",
+        "rounds": 2,
+        "read": "bacon-wrapped chicken is about 420 calories, and here are three low calorie dinners with times and calories",
+        "fixed": [
+          "a flat headline: led with the surprise, bacon-wrapped chicken",
+          "calories with no estimate label: the fine line says so, larger",
+          "a frittata photo that read as pizza and a chicken photo with no quinoa in it: both rows dropped",
+          "the fine line touched the last row: rows shortened"
+        ]
+      },
+      "why": "Nobody expects bacon-wrapped chicken on a low calorie list. Three real dinners with the number on each is something to save in the first week of January.",
+      "app": "The iEatz app's own recipes, each with its photo, minutes and estimated calories as the card shows them.",
+      "photoClaim": "three photos from the iEatz app's own recipe cards: bacon-wrapped chicken with a spinach and tomato salad, stuffed bell peppers, a spinach and tomato quesadilla",
+      "note": "Dec 26: Travis kept all six concept cards for the week (\"Do all three. Just add them to buffer and I will approve and move dates if needed\"). Suggested slot only.",
+      "bufferId": "6b308ce0c0bef71c690b6786",
+      "bufferAssetIds": [
+        "6b308c938612112007fe1f25"
+      ]
+    }
+  ]
+}
