@@ -144,7 +144,8 @@ async function prepare(page) {
   await page.evaluate(async () => { await document.fonts.ready; });
   const imgs = await page.evaluate(async () => {
     const a = [...document.images];
-    await Promise.all(a.map(i => i.complete && i.naturalWidth ? 0 : new Promise(r => { i.onload = i.onerror = r; })));
+    // A missing file is already `complete` with no width: its error event has fired, so waiting for one hangs forever.
+    await Promise.all(a.map(i => i.complete ? 0 : new Promise(r => { i.onload = i.onerror = r; })));
     return a.map(i => ({ src: i.src, w: i.naturalWidth, ok: i.naturalWidth > 0 }));
   });
   const fc = await page.evaluate(async (checks) => {
