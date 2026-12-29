@@ -17,6 +17,7 @@ Read before writing concept cards. A card that matches one of these is not writt
 | Dec 2 | Phone on a card: chicken, asparagus, spinach | "this is not good enough or interesting enough for IG. boring. and the recipe literally just takes the shit it mentions in the fridge and then cooks those things. not good." | App answer adds nothing, static phone on Instagram |
 | Dec 9 | App screen with a recipe missing its photo | "the top recipe in tthe app screen is missing a photo" | App looks broken |
 | Dec 18 | Three pins: spotted bananas over a bin, paper-plate dinner, taped photos with handwriting | "none of those pinterest drafts are good enough" | Failure jokes and scrawl on a platform where people save what they want |
+| Dec 29 | Three storyboards for animated shorts, all tag, problem, input slip, three recipe cards, end card | "you're just following the same exact pattern every single time... like a human with ideas and not just a machine that's refining a new piece to fit in the same slot." (concepts themselves: "These are good concepts") | One skeleton with the props swapped |
 
 ## The short version
 

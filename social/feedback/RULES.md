@@ -158,4 +158,17 @@ See `../concepts/approved.md`.
   you make, only 1 or 2 will be approved." Build about three times what the week needs, on
   different ideas, and never count a draft as a filled slot.
 
-_Add the next rule here as F-035._
+- **F-035 (Dec 29 2026)** One style, never one skeleton. Travis on the three storyboards: "you're
+  just following the same exact pattern every single time... it goes very predictable, and it's
+  following the day pattern... the end card's the same. The card before that with the same exact
+  recipes even is the same... we need to use the same animation style and use of sound, but come up
+  with different frames so that it has novelty and uniqueness, like a human with ideas and not just
+  a machine that's refining a new piece to fit in the same slot." What stays the same across
+  animated shorts: the drawn look, and sound built with the picture. What must differ every time:
+  the structure, the device that counts or cuts (no date tag by default), how the app's answer
+  appears (not a stack of three recipe cards by default), which recipes are used, and how the film
+  signs off (the sign-off lives inside the scene, not on a shared end card). Before building, write
+  one line per film saying what its structure is and check no two lines match. This applies to
+  statics as well: a layout is a tool, a repeated story shape is a rut (F-024).
+
+_Add the next rule here as F-036._

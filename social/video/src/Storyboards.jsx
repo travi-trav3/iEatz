@@ -66,7 +66,7 @@ const Slip = ({ title, lines, ticked }) => (
 );
 
 // ---------- board A: night four of chicken and rice (a table, seen from above) ----------
-const Plate = ({ cx, cy, s = 1, tired = 0 }) => {
+export const Plate = ({ cx, cy, s = 1, tired = 0 }) => {
   const r = rng(3);
   const grains = Array.from({ length: 90 }, () => ({ a: r() * Math.PI * 2, d: Math.sqrt(r()) * 128, rot: r() * 180, c: r() }));
   return (
@@ -96,7 +96,7 @@ const Table = ({ children }) => (
     {children}
   </svg>
 );
-const Fork = () => (
+export const Fork = () => (
   <g transform="translate(920 1270) rotate(8)"><rect x="-9" y="-30" width="18" height="330" rx="9" fill="#C9CED1" />{[-27, -9, 9, 27].map((x) => <rect key={x} x={x - 5} y="-190" width="10" height="130" rx="5" fill="#D6DBDE" />)}<rect x="-34" y="-74" width="68" height="56" rx="20" fill="#C9CED1" /></g>
 );
 const CHICKEN = [['app-recipe-lemon-herb-chicken-quinoa.jpg', 'Lemon Herb Grilled Chicken with Quinoa and Spinach Salad', '30 min · about 480 cal'], ['app-recipe-chicken-potato-skillet.jpg', 'Spicy Chicken and Potato Skillet', '35 min · about 500 cal'], ['app-recipe-bacon-wrapped-chicken.jpg', 'Bacon-Wrapped Chicken with Spinach & Tomato Salad', '30 min · about 420 cal']];
@@ -122,7 +122,7 @@ const BoardA = ({ beat }) => (
 );
 
 // ---------- board B: the doorbell (a front door at night) ----------
-const Bag = ({ x, y, s = 1, rot = 0 }) => (
+export const Bag = ({ x, y, s = 1, rot = 0 }) => (
   <g transform={`translate(${x} ${y}) rotate(${rot}) scale(${s})`}>
     <path d="M-52 -150 Q0 -210 52 -150" fill="none" stroke="#7A5A34" strokeWidth="9" />
     <path d="M-92 -150 L92 -150 L104 60 L-104 60 Z" fill="#C59A62" /><path d="M56 -150 L92 -150 L104 60 L74 60 Z" fill="#A67C48" />
