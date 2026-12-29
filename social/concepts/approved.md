@@ -23,6 +23,8 @@ liked it", and reach is separate from both. Add a line whenever he schedules a d
   "proceed with what youd build instead". One of our own dinners, large, clean type, what is in
   it named. Accepted as a direction. Not yet proven by numbers.
 
+- **The spinach pilot** (an1, Dec 28). A 13 second short drawn and animated in code: one fridge, the door as the cut, Jan 1 to Jan 9, then a rewind and the receipt. Travis: "That pilot video looks good!" And the limit, same day: "Idk if that style should be our whole grid...was thinking something a little more photorealistic." Good as a post. Not the house style.
+
 ## Sent or scheduled by him, no comment
 
 - The $12.59 beef pin (dw09, Dec 9), a frame from the bin reel.

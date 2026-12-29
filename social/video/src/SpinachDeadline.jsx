@@ -113,7 +113,7 @@ const Spinach = ({ f, frame }) => {
         <path d="M70 96 Q52 220 70 360" stroke="#fff" strokeWidth="14" strokeLinecap="round" opacity="0.5" fill="none" />
         <rect x="58" y="22" width="314" height="40" rx="8" fill="#EAF4EF" />
         {Array.from({ length: 15 }, (_, i) => <rect key={i} x={70 + i * 20} y="26" width="4" height="32" fill="#C9DAD2" />)}
-        <g transform="translate(0 -118) rotate(-3 215 280)">
+        <g transform="translate(217 170) scale(1.38) rotate(-3) translate(-217 -288)">
           <rect x="110" y="232" width="214" height="112" rx="12" fill="#FFFFFF" />
           <rect x="110" y="232" width="214" height="34" rx="12" fill={C.green} /><rect x="110" y="252" width="214" height="14" fill={C.green} />
           <text x="217" y="258" textAnchor="middle" fontFamily={F.mono} fontWeight="500" fontSize="21" fill="#fff" letterSpacing="1">BABY SPINACH</text>
@@ -263,11 +263,12 @@ export const SpinachDeadline = () => {
   const noteAt = [-30, CUT1 + 3, CUT2 + 3, -100][day];
 
   const dim = 1 - payoff * 0.5;
+  const receiptIn = day === 3 ? ramp(frame, RECEIPT, RECEIPT + 10) * (1 - payoff) : 0;
 
   return (
     <AbsoluteFill style={{ background: '#05090A' }}>
       {/* the open compartment */}
-      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style={{ position: 'absolute', inset: 0, filter: payoff > 0 ? `blur(${payoff * 9}px) brightness(${dim})` : undefined }}>
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style={{ position: 'absolute', inset: 0, filter: payoff > 0 || receiptIn > 0 ? `blur(${payoff * 9 + receiptIn * 6}px) brightness(${dim - receiptIn * 0.22})` : undefined }}>
         <defs>
           <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor={mix('#F6FAFB', '#EEF2DE', day === 2 ? 1 : 0)} /><stop offset="1" stopColor="#C2D2D9" /></linearGradient>
           <linearGradient id="side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stopColor="#8FA5AE" /><stop offset="1" stopColor="#C9D8DE" /></linearGradient>
@@ -366,7 +367,7 @@ export const SpinachDeadline = () => {
         {day === 0 && <Headline frame={frame} at={-30} out={CUT1 - 7} lines={[[{ text: '“Eat healthier,”' }], [{ text: 'you said.', em: true }]]} />}
         {day === 1 && <Headline frame={frame} at={CUT1 + 8} out={CUT2 - 7} lines={[[{ text: 'Takeout got' }], [{ text: 'there first.', em: true }]]} />}
         {day === 2 && <Headline frame={frame} at={CUT2 + 8} out={REWIND - 4} lines={[[{ text: 'The spinach had' }], [{ text: 'a deadline.', em: true }]]} />}
-        {day === 3 && frame < PAYOFF - 2 && <Headline frame={frame} at={RECEIPT - 2} out={PAYOFF - 9} lines={[[{ text: 'This time, scan' }], [{ text: 'the receipt.', em: true }]]} />}
+        {day === 3 && frame < PAYOFF - 2 && <Headline frame={frame} at={RECEIPT - 2} out={PAYOFF - 9} lines={[[{ text: 'This time, the receipt' }], [{ text: 'goes into iEatz.', em: true }]]} style={{ fontSize: 86 }} />}
         {day === 3 && frame >= PAYOFF - 2 && !ended && <Headline frame={frame} at={PAYOFF} out={CLOSE - 4} lines={[[{ text: 'iEatz has three recipes' }], [{ text: 'for that spinach.', em: true }]]} style={{ fontSize: 86 }} />}
       </div>
 
