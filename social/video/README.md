@@ -56,3 +56,21 @@ maker reported.
   Travis's own computer through Remote Control, or a rented cloud GPU.
 - The test frame (`assets/social/pilots/blender-fridge-test-frame.png`) proves the light and the
   pipeline. The objects are a 20 minute sketch and are not at a shippable standard.
+
+## Sound made in code (Dec 29 2026)
+
+`audio/spinach_sound.py` writes the pilot's soundtrack as a WAV: a plucked tune, the fridge hum,
+door thunks on each cut, a fly, a rewind sweep, a receipt printer, three pops for the recipes and a
+closing chord. Cue times come from the film's frame constants. Nothing is sampled, so there is
+nothing to licence and the file can go to TikTok, where Buffer cannot attach a sound.
+
+```bash
+python3 audio/spinach_sound.py /tmp/spinach.wav
+npx remotion render src/index.jsx SpinachDeadlineTikTok out/silent.mp4 --browser-executable=$B
+ffmpeg -i out/silent.mp4 -i /tmp/spinach.wav -map 0:v -map 1:a -c:v copy \
+  -af "volume=4.3dB,alimiter=limit=0.84:level=false" -c:a aac -b:a 192k out/spinach-deadline-tiktok.mp4
+```
+
+Target -14 LUFS, peak at or under -1.5 dBFS (`ffmpeg -af ebur128=peak=true:framelog=quiet`).
+Claude cannot hear the result: check cue timing on a spectrogram, and Travis listens before it
+is scheduled.

@@ -52,6 +52,29 @@
         ]
       },
       "note": "Travis, Dec 28: \"That pilot video looks good!\" Then: \"Idk if that style should be our whole grid...was thinking something a little more photorealistic.\" So this is one post, not the house style. v2 differs from the v1 he saw by one headline (\"This time, the receipt goes into iEatz.\") and a larger date label."
+    },
+    {
+      "id": "an1-spinach-deadline-tt",
+      "file": "assets/social/pilots/spinach-deadline-tiktok.mp4",
+      "source": "social/video/src/SpinachDeadline.jsx (composition SpinachDeadlineTikTok) + social/video/audio/spinach_sound.py",
+      "bufferAssetId": "6b3400ae87c7f094fe86a64c",
+      "channel": "tiktok",
+      "type": "video",
+      "format": "reel",
+      "status": "draft",
+      "dueAt": "2027-01-01T17:15:00-08:00",
+      "bufferPostId": "6b3400b983506ddadddf2d0e",
+      "bufferId": "6b3400b983506ddadddf2d0e",
+      "tiktok": {
+        "isBrandOrganic": true
+      },
+      "pillar": "Fridge",
+      "topic": "The spinach had a deadline",
+      "hook": "problem",
+      "text": "what to cook with spinach before it goes bad. jan 1: \"eat healthier.\" jan 9: the spinach had a deadline. this year the grocery receipt goes into iEatz and it writes the recipes. free app, link in the comments.\n\n#spinachrecipes #newyearsresolution #foodwaste #whattocook",
+      "sound": "In the file, made in code (spinach_sound.py): a plucked tune, fridge hum, door thunks, a fly, a rewind sweep, a receipt printer and a chord. No library track and no samples, so nothing to licence. -14.4 LUFS, peak -1.5 dBFS. Cues checked against the picture on a spectrogram. Not heard by Claude.",
+      "firstCommentByHand": "Get iEatz free on iOS and Android: https://onelink.to/2xynd2",
+      "note": "Travis, Dec 29: \"can you make a tiktok version of the animated spinach reel that has sound on the video since i cant add music from tiktok on buffer?\" Same film as an1 with the recipe cards kept out of the right 140 px. F-033: he posts and pins the link comment by hand."
     }
   ]
 }

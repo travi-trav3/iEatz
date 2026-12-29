@@ -8,6 +8,7 @@ import { SpinachDeadline, FPS, TOTAL } from './SpinachDeadline.jsx';
 const Root = () => (
   <>
     <Composition id="SpinachDeadline" component={SpinachDeadline} durationInFrames={TOTAL} fps={FPS} width={1080} height={1920} />
+    <Composition id="SpinachDeadlineTikTok" component={SpinachDeadline} defaultProps={{ tiktok: true }} durationInFrames={TOTAL} fps={FPS} width={1080} height={1920} />
   </>
 );
 

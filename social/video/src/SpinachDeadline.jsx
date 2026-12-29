@@ -208,10 +208,10 @@ const RECIPES = [
   { photo: 'app/app-recipe-turkey-wrap.jpg', name: 'Spinach and Turkey Wrap with Yogurt Dressing', meta: '20 min · about 320 cal' },
   { photo: 'app/app-recipe-stuffed-bell-peppers.jpg', name: 'Spinach & Cheese Stuffed Bell Peppers', meta: '35 min · about 320 cal' },
 ];
-const Card = ({ r, i, frame }) => {
+const Card = ({ r, i, frame, narrow }) => {
   const p = spring({ frame: frame - (PAYOFF + 4 + i * 7), fps: FPS, config: { damping: 13, stiffness: 150, mass: 0.8 } });
   return (
-    <div style={{ position: 'absolute', left: 64, top: 742 + i * 232, width: 952, height: 208, borderRadius: 30, background: '#FFFFFF', boxShadow: '0 26px 60px rgba(6,20,12,0.38)', display: 'flex', alignItems: 'center', gap: 34, padding: 22, transform: `translateY(${(1 - p) * 190}px) rotate(${(1 - p) * (i % 2 ? 3 : -3)}deg)`, opacity: clamp(p * 2.2) }}>
+    <div style={{ position: 'absolute', left: 64, top: 742 + i * 232, width: narrow ? 868 : 952, height: 208, borderRadius: 30, background: '#FFFFFF', boxShadow: '0 26px 60px rgba(6,20,12,0.38)', display: 'flex', alignItems: 'center', gap: 34, padding: 22, transform: `translateY(${(1 - p) * 190}px) rotate(${(1 - p) * (i % 2 ? 3 : -3)}deg)`, opacity: clamp(p * 2.2) }}>
       <Img src={staticFile(r.photo)} style={{ width: 268, height: 164, objectFit: 'cover', borderRadius: 20, flex: 'none' }} />
       <div>
         <div style={{ fontFamily: F.sans, fontWeight: 600, fontSize: 40, lineHeight: 1.1, letterSpacing: '-0.01em', color: C.ink, textWrap: 'balance' }}>{r.name}</div>
@@ -222,7 +222,8 @@ const Card = ({ r, i, frame }) => {
 };
 
 // ---------- the film ----------
-export const SpinachDeadline = () => {
+// tiktok: keeps the recipe cards clear of the right 140 px, where TikTok's buttons sit.
+export const SpinachDeadline = ({ tiktok = false }) => {
   const frame = useCurrentFrame();
 
   // Which day the fridge is on. The state changes while the door is shut.
@@ -335,7 +336,7 @@ export const SpinachDeadline = () => {
       {/* the three recipes, with the app's own photos */}
       {payoff > 0 && !ended && (
         <AbsoluteFill style={{ opacity: 1 - ramp(frame, CLOSE - 2, CLOSE + 4) }}>
-          {RECIPES.map((r, i) => <Card key={i} r={r} i={i} frame={frame} />)}
+          {RECIPES.map((r, i) => <Card key={i} r={r} i={i} frame={frame} narrow={tiktok} />)}
           <div style={{ position: 'absolute', left: 64, top: 1452, padding: '12px 22px', borderRadius: 999, background: 'rgba(6,20,12,0.72)', fontFamily: F.sans, fontWeight: 500, fontSize: 27, color: C.paper, opacity: ramp(frame, PAYOFF + 26, PAYOFF + 36) }}>
             Recipes from the iEatz app. Calories are estimates.
           </div>
