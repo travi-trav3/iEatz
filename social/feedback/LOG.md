@@ -263,3 +263,10 @@ One entry per note or idea, newest last. Format:
 ## 2026-12-27 · Sunday routine
 - Notes since Dec 20 (`buffer-api.js dump`): 12 posts, none with notes. Buffer holds drafts and scheduled posts through Jan 10; the weeks of Dec 28 and Jan 4 both have posts.
 - Under the concept step (`social/concepts/README.md`) nothing is built before Travis keeps a card, so this run wrote 13 concept cards for the week of Jan 11 (`social/concepts/week-2027-01-11.md`, theme "the dip") and built nothing.
+
+## 2026-12-28 · Animated shorts from code: engine and first pilot
+- Travis: "Yes build 12 sec pilot w storyboard. But I was asking for animated videos from scratch, not using b roll or actual camera footage." Built on Remotion in `social/video/` (new). It renders with the browser and ffmpeg already in the container; 13 seconds in about 80 seconds.
+- Pilot "The spinach had a deadline." (`assets/social/pilots/spinach-deadline-v1.mp4`, 13 s, silent): a drawn fridge, the door as the cut. Jan 1 "Eat healthier," you said. Jan 4 takeout got there first. Jan 9 the spinach had a deadline. January rewinds, the receipt gets scanned, and iEatz has three recipes for that spinach (the app's own photos, names, minutes and calories). End card.
+- The `creative-reviewer` read the first cut's frames as the app scanning the fridge, because light bars swept the shelf before the recipes appeared. Bars removed and a receipt beat added. It also caught the date label hidden behind the pizza boxes, a dim first frame and too little time on the recipes. All fixed in v1.
+- Not in Buffer: it is a pilot for Travis to judge, with no sound and no caption yet.
+- Travis asked for the free photo API. Recommended Pexels (key in a header, free commercial licence); he creates the key and saves it as a network secret on this environment.

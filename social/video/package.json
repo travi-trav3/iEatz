@@ -1,0 +1,16 @@
+{
+  "name": "ieatz-social-video",
+  "version": "0.1.0",
+  "private": true,
+  "description": "iEatz animated shorts, drawn and animated in code (Remotion). No camera footage.",
+  "scripts": {
+    "still": "remotion still src/index.jsx",
+    "render": "remotion render src/index.jsx"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.551",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.551"
+  }
+}
