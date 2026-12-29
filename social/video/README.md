@@ -74,3 +74,19 @@ ffmpeg -i out/silent.mp4 -i /tmp/spinach.wav -map 0:v -map 1:a -c:v copy \
 Target -14 LUFS, peak at or under -1.5 dBFS (`ffmpeg -af ebur128=peak=true:framelog=quiet`).
 Claude cannot hear the result: check cue timing on a spectrogram, and Travis listens before it
 is scheduled.
+
+## The films (F-035: one style, never one skeleton)
+
+Each film has its own structure, its own way of counting, its own way of showing the app's answer
+and its own sign-off. Write that line before building and check it matches no other film.
+
+| Composition | Sound script | Structure |
+|---|---|---|
+| `SpinachDeadline` | `spinach_sound.py` | A fridge; the door is the cut and each cut jumps days; a rewind; end card |
+| `ChickenNights` | `chicken_sound.py` | A table from above; four identical plates and notes; three real dishes arrive on one spinning plate; a label strip signs off |
+| `DoorbellNights` | `doorbell_sound.py` | One held shot of a front door scored like sheet music: a note per delivery, then a rest; one dish through the window; the doormat signs off |
+| `ReceiptScroll` | `receipt_sound.py` | One continuous scroll down a single receipt; dinners are coupons printed on it; the footer signs off |
+
+`./build.sh <Composition> <sound script> <name> "<review frames>"` renders the picture, makes the
+sound, mixes to -14 LUFS and pulls review frames into `out/<name>/`. Shared sound tools are in
+`audio/kit.py`. Run one build at a time: two renders at once deadlocked on Dec 29.
