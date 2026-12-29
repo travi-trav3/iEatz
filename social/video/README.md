@@ -35,3 +35,24 @@ A 13 second film renders in about 80 seconds.
 - Storyboard first: pull key frames, get them read by the `creative-reviewer` agent with no brief,
   then render the film.
 - Sound is not baked in yet. Instagram music is attached in Buffer (F-030).
+
+## Photoreal: Blender, driven from code (tested Dec 28 2026)
+
+Travis asked for something "a little more photorealistic" than the drawn pilot, like the pelican
+on a bicycle video. That video was Claude writing Blender Python (about 4,800 lines: mesh, rig,
+feathers, drivetrain) and rendering 444 frames with Cycles on an RTX 5080 in 56 minutes, as its
+maker reported.
+
+- `blender/fridge_test.py` builds a fridge shelf in code (glass shelf, bowl of spinach, jar,
+  carton, lemon, tomatoes), lights it with one bulb and renders it with Cycles. No downloaded
+  models, no photographs.
+- Setup that worked in the cloud container: `uv venv --python 3.13 .venv && uv pip install
+  --python .venv/bin/python bpy==5.3.1` (about 1 GB), then `python blender/fridge_test.py out.png
+  1080 96`.
+- Measured here, 4 CPU cores and no graphics card: 61 s for 540x960 at 64 samples, 299 s for
+  1080x1920 at 96 samples. A 12 second reel at 24 frames a second is 288 frames, about 24 hours
+  on these CPUs. The reported pelican render was about 7.5 s a frame, roughly 40 times faster.
+- So: photoreal stills can be made in the container today. Photoreal video needs a graphics card:
+  Travis's own computer through Remote Control, or a rented cloud GPU.
+- The test frame (`assets/social/pilots/blender-fridge-test-frame.png`) proves the light and the
+  pipeline. The objects are a 20 minute sketch and are not at a shippable standard.
