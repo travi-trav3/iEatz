@@ -25,6 +25,8 @@ liked it", and reach is separate from both. Add a line whenever he schedules a d
 
 - **The spinach pilot** (an1, Dec 28). A 13 second short drawn and animated in code: one fridge, the door as the cut, Jan 1 to Jan 9, then a rewind and the receipt. Travis: "That pilot video looks good!" And the limit, same day: "Idk if that style should be our whole grid...was thinking something a little more photorealistic." Good as a post. Not the house style.
 
+- **Sound made in code for the spinach short** (Dec 29). A plucked tune plus effects, every cue placed from the film's frame numbers: door thunks on the cuts, the tune stopping on Jan 9 for a fly, a receipt printer, a pop per recipe. Travis: "the sound is great! nice work. its sync'd up perfectly and thoughtfully done, i think tiktok will like that." What to repeat: sound that follows the story beat by beat, built with the picture, not a track laid over it.
+
 ## Sent or scheduled by him, no comment
 
 - The $12.59 beef pin (dw09, Dec 9), a frame from the bin reel.

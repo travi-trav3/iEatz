@@ -1,80 +1,80 @@
 {
-  "batch": "animated-shorts",
-  "createdAt": "2026-12-28",
-  "organization": {
-    "name": "Applied Intelligence Co.",
-    "id": "6a138b7d82bb2ed009fed356"
+ "batch": "animated-shorts",
+ "createdAt": "2026-12-28",
+ "organization": {
+  "name": "Applied Intelligence Co.",
+  "id": "6a138b7d82bb2ed009fed356"
+ },
+ "channels": {
+  "instagram": {
+   "id": "6a14b495c687a22dd4267bfc"
   },
-  "channels": {
-    "instagram": {
-      "id": "6a14b495c687a22dd4267bfc"
-    },
-    "tiktok": {
-      "id": "6b28063d01be4a856c8a41f8"
-    }
+  "tiktok": {
+   "id": "6b28063d01be4a856c8a41f8"
+  }
+ },
+ "note": "Shorts drawn and animated in code (social/video, Remotion). No camera footage. One row per film.",
+ "posts": [
+  {
+   "id": "an1-spinach-deadline",
+   "file": "assets/social/pilots/spinach-deadline-v2-sound.mp4",
+   "cover": "assets/social/pilots/spinach-deadline-v2-cover.png",
+   "source": "social/video/src/SpinachDeadline.jsx",
+   "bufferAssetId": "6b340224c0386f9d132d5dd6",
+   "channel": "instagram",
+   "type": "reel",
+   "format": "reel",
+   "status": "draft",
+   "dueAt": "2027-01-01T17:15:00-08:00",
+   "bufferPostId": "6b3350492e0f5d2fa05bbaef",
+   "bufferId": "6b3350492e0f5d2fa05bbaef",
+   "pillar": "Fridge",
+   "topic": "The spinach had a deadline",
+   "hook": "problem",
+   "text": "what to cook with spinach before it goes bad.\n\njan 1: \"eat healthier.\" jan 4: takeout. jan 9: the spinach had a deadline and nobody told it about the pizza.\n\nthis year, the grocery receipt goes into iEatz the day you shop. it writes the recipes from what you bought, with the time and estimated calories on each. three for the spinach are in the video.\n\nfree on iOS and Android. link in bio.\n\n#spinachrecipes #newyearsresolution #foodwaste #whattocook\n\nverify for allergens.",
+   "firstComment": "what is on a deadline in your fridge right now?",
+   "sound": "The film's own soundtrack is in the file at full level (social/video/audio/spinach_sound.py, -14.4 LUFS). Instagram track \"Pão Na Chapa\", Quincas Moreira, attached underneath at 10 of 100 (Travis, Dec 29: \"really faint music\"). Picked by title; the blend has not been heard by Claude.",
+   "why": "Everyone buys spinach on Jan 1 and bins it by the second week. One fridge, three dates and a rewind tell it in ten seconds with no footage.",
+   "app": "Scan the grocery receipt into iEatz and it writes recipes from what you bought, with minutes and estimated calories; the three shown are the app's own spinach recipes.",
+   "qa": {
+    "verdict": "pass",
+    "rounds": 2,
+    "read": "spinach bought on Jan 1, takeout by Jan 4, rotten by Jan 9, then it rewinds, the receipt goes into iEatz and there are three spinach recipes",
+    "fixed": [
+     "light bars swept the shelf before the recipes and read as the app scanning the fridge: removed, and a receipt beat added",
+     "\"scan the receipt\" over fridge contents could still read as scanning the fridge: now \"the receipt goes into iEatz\"",
+     "the best-by label was hidden behind the pizza boxes, then too small: moved and enlarged",
+     "the first frame was dim with the headline mid-fade: the words are on from frame 0",
+     "recipes and end card shared four seconds: the film runs 13 seconds"
+    ],
+    "open": [
+     "the recipe cards use the app's own photos, names, minutes and calories but are not a full app screen capture (F-025)"
+    ]
+   },
+   "note": "Travis, Dec 28: \"That pilot video looks good!\" Then: \"Idk if that style should be our whole grid...was thinking something a little more photorealistic.\" So this is one post, not the house style. v2 differs from the v1 he saw by one headline (\"This time, the receipt goes into iEatz.\") and a larger date label. Dec 29: Travis on the TikTok cut's sound: \"the sound is great! ... sync'd up perfectly and thoughtfully done\". Same soundtrack added here, with the Instagram track kept very low."
   },
-  "note": "Shorts drawn and animated in code (social/video, Remotion). No camera footage. One row per film.",
-  "posts": [
-    {
-      "id": "an1-spinach-deadline",
-      "file": "assets/social/pilots/spinach-deadline-v2.mp4",
-      "cover": "assets/social/pilots/spinach-deadline-v2-cover.png",
-      "source": "social/video/src/SpinachDeadline.jsx",
-      "bufferAssetId": "6b335028720ff4eb2bf14337",
-      "channel": "instagram",
-      "type": "reel",
-      "format": "reel",
-      "status": "draft",
-      "dueAt": "2027-01-01T17:15:00-08:00",
-      "bufferPostId": "6b3350492e0f5d2fa05bbaef",
-      "bufferId": "6b3350492e0f5d2fa05bbaef",
-      "pillar": "Fridge",
-      "topic": "The spinach had a deadline",
-      "hook": "problem",
-      "text": "what to cook with spinach before it goes bad.\n\njan 1: \"eat healthier.\" jan 4: takeout. jan 9: the spinach had a deadline and nobody told it about the pizza.\n\nthis year, the grocery receipt goes into iEatz the day you shop. it writes the recipes from what you bought, with the time and estimated calories on each. three for the spinach are in the video.\n\nfree on iOS and Android. link in bio.\n\n#spinachrecipes #newyearsresolution #foodwaste #whattocook\n\nverify for allergens.",
-      "firstComment": "what is on a deadline in your fridge right now?",
-      "sound": "Pão Na Chapa, Quincas Moreira (from Buffer's trending list, picked by title, not heard)",
-      "why": "Everyone buys spinach on Jan 1 and bins it by the second week. One fridge, three dates and a rewind tell it in ten seconds with no footage.",
-      "app": "Scan the grocery receipt into iEatz and it writes recipes from what you bought, with minutes and estimated calories; the three shown are the app's own spinach recipes.",
-      "qa": {
-        "verdict": "pass",
-        "rounds": 2,
-        "read": "spinach bought on Jan 1, takeout by Jan 4, rotten by Jan 9, then it rewinds, the receipt goes into iEatz and there are three spinach recipes",
-        "fixed": [
-          "light bars swept the shelf before the recipes and read as the app scanning the fridge: removed, and a receipt beat added",
-          "\"scan the receipt\" over fridge contents could still read as scanning the fridge: now \"the receipt goes into iEatz\"",
-          "the best-by label was hidden behind the pizza boxes, then too small: moved and enlarged",
-          "the first frame was dim with the headline mid-fade: the words are on from frame 0",
-          "recipes and end card shared four seconds: the film runs 13 seconds"
-        ],
-        "open": [
-          "the recipe cards use the app's own photos, names, minutes and calories but are not a full app screen capture (F-025)"
-        ]
-      },
-      "note": "Travis, Dec 28: \"That pilot video looks good!\" Then: \"Idk if that style should be our whole grid...was thinking something a little more photorealistic.\" So this is one post, not the house style. v2 differs from the v1 he saw by one headline (\"This time, the receipt goes into iEatz.\") and a larger date label."
-    },
-    {
-      "id": "an1-spinach-deadline-tt",
-      "file": "assets/social/pilots/spinach-deadline-tiktok.mp4",
-      "source": "social/video/src/SpinachDeadline.jsx (composition SpinachDeadlineTikTok) + social/video/audio/spinach_sound.py",
-      "bufferAssetId": "6b3400ae87c7f094fe86a64c",
-      "channel": "tiktok",
-      "type": "video",
-      "format": "reel",
-      "status": "draft",
-      "dueAt": "2027-01-01T17:15:00-08:00",
-      "bufferPostId": "6b3400b983506ddadddf2d0e",
-      "bufferId": "6b3400b983506ddadddf2d0e",
-      "tiktok": {
-        "isBrandOrganic": true
-      },
-      "pillar": "Fridge",
-      "topic": "The spinach had a deadline",
-      "hook": "problem",
-      "text": "what to cook with spinach before it goes bad. jan 1: \"eat healthier.\" jan 9: the spinach had a deadline. this year the grocery receipt goes into iEatz and it writes the recipes. free app, link in the comments.\n\n#spinachrecipes #newyearsresolution #foodwaste #whattocook",
-      "sound": "In the file, made in code (spinach_sound.py): a plucked tune, fridge hum, door thunks, a fly, a rewind sweep, a receipt printer and a chord. No library track and no samples, so nothing to licence. -14.4 LUFS, peak -1.5 dBFS. Cues checked against the picture on a spectrogram. Not heard by Claude.",
-      "firstCommentByHand": "Get iEatz free on iOS and Android: https://onelink.to/2xynd2",
-      "note": "Travis, Dec 29: \"can you make a tiktok version of the animated spinach reel that has sound on the video since i cant add music from tiktok on buffer?\" Same film as an1 with the recipe cards kept out of the right 140 px. F-033: he posts and pins the link comment by hand."
-    }
-  ]
+  {
+   "id": "an1-spinach-deadline-tt",
+   "file": "assets/social/pilots/spinach-deadline-tiktok.mp4",
+   "source": "social/video/src/SpinachDeadline.jsx (composition SpinachDeadlineTikTok) + social/video/audio/spinach_sound.py",
+   "bufferAssetId": "6b3400ae87c7f094fe86a64c",
+   "channel": "tiktok",
+   "type": "video",
+   "format": "reel",
+   "status": "draft",
+   "dueAt": "2027-01-01T17:15:00-08:00",
+   "bufferPostId": "6b3400b983506ddadddf2d0e",
+   "bufferId": "6b3400b983506ddadddf2d0e",
+   "tiktok": {
+    "isBrandOrganic": true
+   },
+   "pillar": "Fridge",
+   "topic": "The spinach had a deadline",
+   "hook": "problem",
+   "text": "what to cook with spinach before it goes bad. jan 1: \"eat healthier.\" jan 9: the spinach had a deadline. this year the grocery receipt goes into iEatz and it writes the recipes. free app, link in the comments.\n\n#spinachrecipes #newyearsresolution #foodwaste #whattocook",
+   "sound": "In the file, made in code (spinach_sound.py): a plucked tune, fridge hum, door thunks, a fly, a rewind sweep, a receipt printer and a chord. No library track and no samples, so nothing to licence. -14.4 LUFS, peak -1.5 dBFS. Cues checked against the picture on a spectrogram. Not heard by Claude.",
+   "firstCommentByHand": "Get iEatz free on iOS and Android: https://onelink.to/2xynd2",
+   "note": "Travis, Dec 29: \"can you make a tiktok version of the animated spinach reel that has sound on the video since i cant add music from tiktok on buffer?\" Same film as an1 with the recipe cards kept out of the right 140 px. F-033: he posts and pins the link comment by hand."
+  }
+ ]
 }
