@@ -97,7 +97,8 @@ objects, reflections, a camera that moves through a space. Build concepts on tho
 a drawn film in 3D.
 
 Concept first, always. Write the cards, Travis keeps or kills each one, and nothing is rendered
-before that. Then render three to five still frames as a storyboard and get his answer on those
+before that. The one exception is when he hands you cards himself, as in
+`social/video/OVERNIGHT-RUN.md`: those are already kept. Then render three to five still frames as a storyboard and get his answer on those
 before the full render. A full render is hours on this machine. A still is minutes.
 
 ## The sound
