@@ -37,7 +37,7 @@ def limit(x, ceil, sr):
 if __name__ == '__main__':
     x, sr = read(src); g = 0.0
     for _ in range(4):                                       # limiting eats a little level, so go round again
-        write(dst, limit(x * 10 ** (g / 20), 0.80, sr), sr)
+        write(dst, limit(x * 10 ** (g / 20), 0.75, sr), sr)
         i, tp = loud(dst); g += -14.0 - i
         if abs(-14.0 - i) < 0.15:
             break

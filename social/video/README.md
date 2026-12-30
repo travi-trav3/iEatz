@@ -57,6 +57,21 @@ maker reported.
 - The test frame (`assets/social/pilots/blender-fridge-test-frame.png`) proves the light and the
   pipeline. The objects are a 20 minute sketch and are not at a shippable standard.
 
+## Photoreal shorts made on the Mac (Dec 30 2026)
+
+Three films: `SauceShelf`, `FridgePlan`, `SinceNoon`. Finished files are in `assets/social/animated/3d-*.mp4`.
+Decisions and open points are in `OVERNIGHT-REPORT.md`.
+
+- `blender/bkit.py` - shared materials, paper, lights, camera and the frame runner. 24 fps.
+- `blender/p1_*.py`, `p2_*.py`, `p3_*.py` - one scene each. `src/Prints.jsx` with `prints.sh` makes the paper artwork.
+- `blender/render.sh <script> <out folder> <width> <samples> <range>...` - renders in chunks, skips frames that exist,
+  retries and checks for gaps. If a scene changes, move its old frames away first or they are kept.
+- `build3d.sh <Composition> <sound script> <film id> <out name> "<review frames>" "<cue frames>"` - type, sound,
+  loudness, spectrogram, review frames. About 20 seconds.
+- `BK_CPU=1` is for layout checks only. Two GPU renders at once run out of memory on 16 GB.
+- `BK_CHECK=110,122:151 python p2_fridge_plan.py ../out/x --frames 110` lists papers that cut into each other.
+- `box()` bakes its location, so a rotation set on it later turns about the scene origin. The P3 tiles show the fix.
+
 ## Sound made in code (Dec 29 2026)
 
 `audio/spinach_sound.py` writes the pilot's soundtrack as a WAV: a plucked tune, the fridge hum,

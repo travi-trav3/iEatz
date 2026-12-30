@@ -16,7 +16,7 @@ const clock = (f) => { const m = Math.min(465, Math.floor((f / 132) * 84) * 5); 
 const Line = ({ f, at, out, color, children, size = 116, style }) => {
   const p = at === 0 ? 1 : ramp(f, at, at + 9), q = out ? ramp(f, out, out + 7, easeIn) : 0;
   if (f < at || q >= 1) return null;
-  return <div style={{ position: 'absolute', left: 72, top: 258, fontFamily: F.serif, fontSize: size, lineHeight: 0.95, letterSpacing: '-0.015em', whiteSpace: 'nowrap', color, opacity: p * (1 - q), transform: `translateY(${(1 - p) * 26}px)`, ...style }}>{children}</div>;
+  return <div style={{ position: 'absolute', left: 72, top: 258, fontFamily: F.serif, fontSize: size, lineHeight: 1.0, letterSpacing: '-0.015em', whiteSpace: 'nowrap', color, opacity: p * (1 - q), transform: `translateY(${(1 - p) * 26}px)`, ...style }}>{children}</div>;
 };
 const glow = { textShadow: '0 2px 30px rgba(20,8,2,0.75), 0 0 8px rgba(20,8,2,0.35)' };
 

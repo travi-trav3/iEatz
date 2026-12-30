@@ -40,7 +40,7 @@ def switch():
     return fade(s, 0.0004, 0.04)
 
 
-m.put(switch(), m.at(CLICK), 0.80)
+m.put(switch(), m.at(CLICK), 0.55)
 STEP = 6.5 / 24
 A, B = ['C4', 'E4', 'G4', 'C5', 'A4', 'G4', 'E4', 'D4'], ['E4', 'G4', 'C5', 'E5', 'D5', 'C5', 'A4', 'G4']
 m.tune(m.at(CLICK), m.at(PRINT) - 0.02, A, 0.15, step=STEP, bass=['C2', 'F2'])
