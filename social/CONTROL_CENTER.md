@@ -171,6 +171,13 @@ Added Dec 20 2026. The channel is connected in Buffer (id in section 2).
 - **Do not post animated cuts first.** A new TikTok account is judged on its first few videos.
   Lead with the bin reel and the other footage reels.
 
+### Sharing a finished video with Korian or the team
+
+Finished films go in the Drive folder "Animated shorts (finished, for review)"
+(`10qaVhx3EQxYyyFHOM7dYnF2nWjEQHwka`, inside the shared library, open to anyone with the link).
+Link the Drive file in Slack. Do not send people Buffer links: Travis is not sure the client still
+has a Buffer login. The Slack connector cannot attach a file, so a link is the only route.
+
 ## 8. Brand and render facts
 
 - Tokens are in `social/render/base.css`. Paper `#F5F2EA`, green `#1F8B4C`, ink `#0A0F0C`.
