@@ -5,7 +5,7 @@ from kit import *
 
 LAND = [6]; TAPS = [66, 84, 102, 120]
 TYPE, SWEEP, DISH, SIGN = 132, 200, [212, 252, 292], 334
-ITEMS = 'chicken · bacon · potatoes · spinach · tomatoes · quinoa'
+ITEMS = 'chicken · rice · bacon · potatoes · spinach · tomatoes · quinoa'
 m = Mix(13.0)
 
 # the same plate, the same note, four nights running. Each one a little duller.
@@ -23,7 +23,7 @@ for c in range(n):
     if ITEMS[c] not in ' ·':
         m.put(noise(0.02, 1500, 6000) * np.exp(-tt(0.02) / 0.005), at, 0.08, pan=rs.uniform(-0.3, 0.3))
     if ITEMS[c] == '·' or c == n - 1:
-        m.put(pluck(NOTE[['C4', 'D4', 'E4', 'G4', 'A4', 'C5'][words]], 0.5), at, 0.20); words += 1
+        m.put(pluck(NOTE[['C4', 'D4', 'E4', 'G4', 'A4', 'C5', 'D5'][words]], 0.5), at, 0.20); words += 1
 
 # the stack is swept off the table
 m.put(whoosh(0.4, 300, 2600), m.at(SWEEP), 0.16, pan=-0.3)

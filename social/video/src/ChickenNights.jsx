@@ -13,7 +13,7 @@ export const TAPS = [66, 84, 102, 120];        // the fork counts the nights aga
 export const TYPE = 132, SWEEP = 200;          // the list gets typed, then the stack leaves
 export const DISH = [212, 252, 292];           // three dinners arrive on one plate
 export const SIGN = 334;
-const ITEMS = 'chicken · bacon · potatoes · spinach · tomatoes · quinoa';
+const ITEMS = 'chicken · rice · bacon · potatoes · spinach · tomatoes · quinoa';
 const DISHES = [
   ['app-recipe-lemon-herb-chicken-quinoa.jpg', 'Lemon Herb Grilled Chicken with Quinoa and Spinach Salad', '30 min · about 480 cal'],
   ['app-recipe-chicken-potato-skillet.jpg', 'Spicy Chicken and Potato Skillet', '35 min · about 500 cal'],
@@ -87,7 +87,7 @@ export const ChickenNights = () => {
 
       {/* the strip under the plate: a label maker, then the dish, then the sign-off */}
       {stripMode !== 'none' && (
-        <div style={{ position: 'absolute', left: 110, top: 1440, width: 860, minHeight: 150, borderRadius: 18, padding: '20px 30px', display: 'flex', flexDirection: 'column', justifyContent: 'center', background: stripMode === 'dish' ? '#FFFFFF' : '#0A0F0C', boxShadow: '0 18px 36px rgba(30,16,6,0.45)', transform: `translateY(${(1 - stripIn) * 60}px) rotate(${stripMode === 'type' ? -1 : 0}deg)`, opacity: clamp(stripIn * 2.5) }}>
+        <div style={{ position: 'absolute', left: 110, top: 1412, width: 860, minHeight: 150, borderRadius: 18, padding: '20px 30px', display: 'flex', flexDirection: 'column', justifyContent: 'center', background: stripMode === 'dish' ? '#FFFFFF' : '#0A0F0C', boxShadow: '0 18px 36px rgba(30,16,6,0.45)', transform: `translateY(${(1 - stripIn) * 60}px) rotate(${stripMode === 'type' ? -1 : 0}deg)`, opacity: clamp(stripIn * 2.5) }}>
           {stripMode === 'type' && (<>
             <div style={{ fontFamily: F.mono, fontWeight: 500, fontSize: 24, letterSpacing: '0.14em', color: C.mint }}>TYPED INTO iEATZ</div>
             <div style={{ fontFamily: F.mono, fontWeight: 500, fontSize: 30, lineHeight: 1.3, color: C.paper, marginTop: 8 }}>{ITEMS.slice(0, typed)}<span style={{ opacity: frame % 10 < 5 ? 1 : 0 }}>▌</span></div>

@@ -11,7 +11,7 @@ export const DB_TOTAL = 390;
 export const RINGS = [4, 50, 82, 108, 130, 148, 164];   // seven nights, getting faster
 export const BLINK = 176, REST = 196, WARM = 214, VIEW = 250, SIGN = 340;
 const FPS = 30;
-const GROUND = 1590;
+const GROUND = 1540;
 const PILE = [[540, 0, 1, 0], [420, 4, 1, -4], [660, 6, 0.98, 5], [480, -96, 0.92, -7], [610, -92, 0.9, 6], [545, -186, 0.86, 2], [700, -150, 0.8, 12]];
 const SLOT = (i) => 190 + i * 104;
 
@@ -27,7 +27,7 @@ export const DoorbellNights = () => {
   const sign = spring({ frame: frame - SIGN, fps: FPS, config: { damping: 15, stiffness: 120 } });
   const off = ramp(frame, 384, 388);
   // the window grows into a view of the table inside
-  const wx = lerp(64, 96, view), wy = lerp(900, 726, view), ww = lerp(232, 888, view), wh = lerp(360, 500, view);
+  const wx = lerp(64, 96, view), wy = lerp(900, 726, view), ww = lerp(232, 888, view), wh = lerp(360, 480, view);
 
   return (
     <AbsoluteFill style={{ background: '#081210' }}>
@@ -48,7 +48,7 @@ export const DoorbellNights = () => {
         {warm > 0.2 && [0, 1, 2].map((i) => { const rise = (frame * 1.6 + i * 26) % 70; return <path key={i} opacity={(1 - rise / 70) * warm * 0.9} d={`M${130 + i * 34} ${1150 - rise} q 14 -20 0 -40 q -14 -20 0 -40`} fill="none" stroke="#FFF6DC" strokeWidth="6" strokeLinecap="round" />; })}
         {/* the door */}
         <rect x="312" y="742" width="456" height={GROUND - 742} rx="10" fill="#EDE7D6" /><rect x="336" y="766" width="408" height={GROUND - 766} fill="#B5532F" />
-        {[[362, 800, 356, 260], [362, 1090, 164, 230], [554, 1090, 164, 230], [362, 1350, 356, 210]].map(([x, y, w, h], i) => <rect key={i} x={x} y={y} width={w} height={h} rx="8" fill="none" stroke="#8E3D20" strokeWidth="10" />)}
+        {[[362, 800, 356, 260], [362, 1090, 164, 230], [554, 1090, 164, 230], [362, 1350, 356, 170]].map(([x, y, w, h], i) => <rect key={i} x={x} y={y} width={w} height={h} rx="8" fill="none" stroke="#8E3D20" strokeWidth="10" />)}
         <circle cx="704" cy="1230" r="20" fill="#E4A93C" /><circle cx="698" cy="1224" r="7" fill="#F6D98A" />
         {/* porch lamp and the bell */}
         <rect x="826" y="830" width="48" height="96" rx="10" fill="#1C2B26" /><rect x="834" y="842" width="32" height="64" rx="6" fill="#FFE7A8" opacity={1 - dark - off} />
@@ -70,17 +70,17 @@ export const DoorbellNights = () => {
       {frame >= VIEW && (
         <div style={{ position: 'absolute', left: wx, top: wy, width: ww, height: wh, borderRadius: 10, background: '#EDE7D6', padding: lerp(18, 22, view), boxShadow: `0 0 ${120 * view}px rgba(255,205,120,${0.55 * view}), 0 30px 60px rgba(0,0,0,${0.5 * view})`, opacity: clamp(view * 3) }}>
           <div style={{ position: 'relative', width: '100%', height: '100%', overflow: 'hidden', background: '#F6C860' }}>
-            <Img src={staticFile('app/app-recipe-vegetable-frittata.jpg')} style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', opacity: ramp(frame, VIEW + 6, VIEW + 22) }} />
+            <Img src={staticFile('app/app-recipe-turkey-wrap.jpg')} style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', opacity: ramp(frame, VIEW + 6, VIEW + 22) }} />
             <div style={{ position: 'absolute', left: '50%', top: 0, width: 12, height: '100%', marginLeft: -6, background: '#EDE7D6' }} />
             <div style={{ position: 'absolute', top: '50%', left: 0, height: 12, width: '100%', marginTop: -6, background: '#EDE7D6' }} />
           </div>
         </div>
       )}
       {frame >= VIEW + 14 && (
-        <div style={{ position: 'absolute', left: 96, top: 1244, width: 888, padding: '16px 28px', borderRadius: 8, background: 'linear-gradient(180deg,#E9BE5A,#C99632)', boxShadow: '0 14px 30px rgba(0,0,0,0.45), inset 0 2px 0 rgba(255,255,255,0.45)', opacity: ramp(frame, VIEW + 14, VIEW + 24), transform: `translateY(${(1 - ramp(frame, VIEW + 14, VIEW + 26)) * 24}px)` }}>
-          <div style={{ fontFamily: F.serif, fontSize: 50, lineHeight: 1.05, color: '#2A1D06' }}>Cheesy Vegetable Frittata</div>
-          <div style={{ fontFamily: F.mono, fontWeight: 500, fontSize: 30, color: '#4A3408', marginTop: 4 }}>30 min · about 320 cal</div>
-          <div style={{ fontFamily: F.sans, fontWeight: 500, fontSize: 27, color: '#4A3408', marginTop: 2 }}>An iEatz recipe. Calories are estimates.</div>
+        <div style={{ position: 'absolute', left: 96, top: 1206, width: 888, padding: '14px 28px', borderRadius: 8, background: 'linear-gradient(180deg,#E9BE5A,#C99632)', boxShadow: '0 14px 30px rgba(0,0,0,0.45), inset 0 2px 0 rgba(255,255,255,0.45)', opacity: ramp(frame, VIEW + 14, VIEW + 24), transform: `translateY(${(1 - ramp(frame, VIEW + 14, VIEW + 26)) * 24}px)` }}>
+          <div style={{ fontFamily: F.serif, fontSize: 46, lineHeight: 1.05, color: '#2A1D06', whiteSpace: 'nowrap' }}>Spinach and Turkey Wrap with Yogurt Dressing</div>
+          <div style={{ fontFamily: F.mono, fontWeight: 500, fontSize: 30, color: '#4A3408', marginTop: 4 }}>20 min · about 320 cal per serving</div>
+          <div style={{ fontFamily: F.sans, fontWeight: 500, fontSize: 29, color: '#4A3408', marginTop: 2 }}>An iEatz recipe. Calories are estimates.</div>
         </div>
       )}
       {/* the mat signs off */}
@@ -119,7 +119,7 @@ export const DoorbellNights = () => {
         {frame >= 60 && frame < BLINK + 4 && <Headline frame={frame} at={60} out={BLINK - 4} lines={[[{ text: 'The doorbell cooked' }], [{ text: 'every dinner so far.', em: true }]]} style={{ fontSize: 86 }} />}
         {frame >= REST && frame < VIEW && <Headline frame={frame} at={REST} out={VIEW - 6} lines={[[{ text: 'Tonight the doorbell' }], [{ text: 'stays quiet.', em: true }]]} style={{ fontSize: 86 }} />}
         {frame >= VIEW && frame < SIGN && <Headline frame={frame} at={VIEW + 2} out={SIGN - 6} lines={[[{ text: 'iEatz wrote this from' }], [{ text: 'the food already inside.', em: true }]]} style={{ fontSize: 80 }} />}
-        {frame >= SIGN && <Headline frame={frame} at={SIGN} lines={[[{ text: 'Type in your groceries,' }], [{ text: 'or scan the receipt.', em: true }]]} style={{ fontSize: 80 }} />}
+        {frame >= SIGN && <Headline frame={frame} at={SIGN} lines={[[{ text: 'Type in your groceries,' }], [{ text: 'or scan the grocery receipt.', em: true }]]} style={{ fontSize: 78 }} />}
       </div>
 
       <Vignette strength={0.45} />

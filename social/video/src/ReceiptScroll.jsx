@@ -9,7 +9,7 @@ import { C, F, clamp, ramp, rng, Grain, Vignette, Mark } from './kit.jsx';
 export const RS_TOTAL = 390;
 export const ITEM_AT = [22, 31, 40, 49, 58, 67, 76];
 export const STAMP = 116, BAND = 166, CHIP_AT = [172, 179, 186, 193, 200, 207, 214], COUPON_AT = [244, 264, 284], TEAR = 322;
-const ITEMS = [['EGGS', '1 DOZ'], ['BABY SPINACH', '1 BAG'], ['TOMATOES', '4'], ['TORTILLAS', '1 PK'], ['FETA', '1'], ['CHEDDAR', '1'], ['BELL PEPPERS', '3']];
+const ITEMS = [['EGGS', '1 DOZ'], ['BABY SPINACH', '1 BAG'], ['TOMATOES', '4'], ['TORTILLAS', '1 PK'], ['FETA', '1'], ['CHEDDAR', '1'], ['BELL PEPPERS', '4']];
 const CHIPS = ['Eggs', 'Baby spinach', 'Tomatoes', 'Tortillas', 'Feta', 'Cheddar', 'Bell peppers'];
 const COUPONS = [
   ['app-recipe-spinach-quesadilla.jpg', 'Cheesy Spinach and Tomato Quesadilla', '20 min · about 410 cal'],

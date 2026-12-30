@@ -1,263 +1,271 @@
 {
-  "batch": "animated-shorts",
-  "createdAt": "2026-12-28",
-  "organization": {
-    "name": "Applied Intelligence Co.",
-    "id": "6a138b7d82bb2ed009fed356"
+ "batch": "animated-shorts",
+ "createdAt": "2026-12-28",
+ "organization": {
+  "name": "Applied Intelligence Co.",
+  "id": "6a138b7d82bb2ed009fed356"
+ },
+ "channels": {
+  "instagram": {
+   "id": "6a14b495c687a22dd4267bfc"
   },
-  "channels": {
-    "instagram": {
-      "id": "6a14b495c687a22dd4267bfc"
-    },
-    "tiktok": {
-      "id": "6b28063d01be4a856c8a41f8"
-    }
+  "tiktok": {
+   "id": "6b28063d01be4a856c8a41f8"
+  }
+ },
+ "note": "Shorts drawn and animated in code (social/video, Remotion). No camera footage. One row per film.",
+ "posts": [
+  {
+   "id": "an1-spinach-deadline",
+   "file": "assets/social/pilots/spinach-deadline-v2-sound.mp4",
+   "cover": "assets/social/pilots/spinach-deadline-v2-cover.png",
+   "source": "social/video/src/SpinachDeadline.jsx",
+   "bufferAssetId": "6b340224c0386f9d132d5dd6",
+   "channel": "instagram",
+   "type": "reel",
+   "format": "reel",
+   "status": "scheduled",
+   "dueAt": "2026-12-31T01:15:00.000Z",
+   "bufferPostId": "6b3350492e0f5d2fa05bbaef",
+   "bufferId": "6b3350492e0f5d2fa05bbaef",
+   "pillar": "Fridge",
+   "topic": "The spinach had a deadline",
+   "hook": "problem",
+   "text": "what to cook with spinach before it goes bad.\n\njan 1: \"eat healthier.\" jan 4: takeout. jan 9: the spinach had a deadline and nobody told it about the pizza.\n\nthis year, the grocery receipt goes into iEatz the day you shop. it writes the recipes from what you bought, with the time and estimated calories on each. three for the spinach are in the video.\n\nfree on iOS and Android. link in bio.\n\n#spinachrecipes #newyearsresolution #foodwaste #whattocook\n\nverify for allergens.",
+   "firstComment": "what is on a deadline in your fridge right now?",
+   "sound": "The film's own soundtrack is in the file at full level (social/video/audio/spinach_sound.py, -14.4 LUFS). Instagram track \"Pão Na Chapa\", Quincas Moreira, attached underneath at 10 of 100 (Travis, Dec 29: \"really faint music\"). Picked by title; the blend has not been heard by Claude.",
+   "why": "Everyone buys spinach on Jan 1 and bins it by the second week. One fridge, three dates and a rewind tell it in ten seconds with no footage.",
+   "app": "Scan the grocery receipt into iEatz and it writes recipes from what you bought, with minutes and estimated calories; the three shown are the app's own spinach recipes.",
+   "qa": {
+    "verdict": "pass",
+    "rounds": 2,
+    "read": "spinach bought on Jan 1, takeout by Jan 4, rotten by Jan 9, then it rewinds, the receipt goes into iEatz and there are three spinach recipes",
+    "fixed": [
+     "light bars swept the shelf before the recipes and read as the app scanning the fridge: removed, and a receipt beat added",
+     "\"scan the receipt\" over fridge contents could still read as scanning the fridge: now \"the receipt goes into iEatz\"",
+     "the best-by label was hidden behind the pizza boxes, then too small: moved and enlarged",
+     "the first frame was dim with the headline mid-fade: the words are on from frame 0",
+     "recipes and end card shared four seconds: the film runs 13 seconds"
+    ],
+    "open": [
+     "the recipe cards use the app's own photos, names, minutes and calories but are not a full app screen capture (F-025)"
+    ]
+   },
+   "note": "Travis, Dec 28: \"That pilot video looks good!\" Then: \"Idk if that style should be our whole grid...was thinking something a little more photorealistic.\" So this is one post, not the house style. v2 differs from the v1 he saw by one headline (\"This time, the receipt goes into iEatz.\") and a larger date label. Dec 29: Travis on the TikTok cut's sound: \"the sound is great! ... sync'd up perfectly and thoughtfully done\". Same soundtrack added here, with the Instagram track kept very low."
   },
-  "note": "Shorts drawn and animated in code (social/video, Remotion). No camera footage. One row per film.",
-  "posts": [
-    {
-      "id": "an1-spinach-deadline",
-      "file": "assets/social/pilots/spinach-deadline-v2-sound.mp4",
-      "cover": "assets/social/pilots/spinach-deadline-v2-cover.png",
-      "source": "social/video/src/SpinachDeadline.jsx",
-      "bufferAssetId": "6b340224c0386f9d132d5dd6",
-      "channel": "instagram",
-      "type": "reel",
-      "format": "reel",
-      "status": "draft",
-      "dueAt": "2027-01-01T17:15:00-08:00",
-      "bufferPostId": "6b3350492e0f5d2fa05bbaef",
-      "bufferId": "6b3350492e0f5d2fa05bbaef",
-      "pillar": "Fridge",
-      "topic": "The spinach had a deadline",
-      "hook": "problem",
-      "text": "what to cook with spinach before it goes bad.\n\njan 1: \"eat healthier.\" jan 4: takeout. jan 9: the spinach had a deadline and nobody told it about the pizza.\n\nthis year, the grocery receipt goes into iEatz the day you shop. it writes the recipes from what you bought, with the time and estimated calories on each. three for the spinach are in the video.\n\nfree on iOS and Android. link in bio.\n\n#spinachrecipes #newyearsresolution #foodwaste #whattocook\n\nverify for allergens.",
-      "firstComment": "what is on a deadline in your fridge right now?",
-      "sound": "The film's own soundtrack is in the file at full level (social/video/audio/spinach_sound.py, -14.4 LUFS). Instagram track \"Pão Na Chapa\", Quincas Moreira, attached underneath at 10 of 100 (Travis, Dec 29: \"really faint music\"). Picked by title; the blend has not been heard by Claude.",
-      "why": "Everyone buys spinach on Jan 1 and bins it by the second week. One fridge, three dates and a rewind tell it in ten seconds with no footage.",
-      "app": "Scan the grocery receipt into iEatz and it writes recipes from what you bought, with minutes and estimated calories; the three shown are the app's own spinach recipes.",
-      "qa": {
-        "verdict": "pass",
-        "rounds": 2,
-        "read": "spinach bought on Jan 1, takeout by Jan 4, rotten by Jan 9, then it rewinds, the receipt goes into iEatz and there are three spinach recipes",
-        "fixed": [
-          "light bars swept the shelf before the recipes and read as the app scanning the fridge: removed, and a receipt beat added",
-          "\"scan the receipt\" over fridge contents could still read as scanning the fridge: now \"the receipt goes into iEatz\"",
-          "the best-by label was hidden behind the pizza boxes, then too small: moved and enlarged",
-          "the first frame was dim with the headline mid-fade: the words are on from frame 0",
-          "recipes and end card shared four seconds: the film runs 13 seconds"
-        ],
-        "open": [
-          "the recipe cards use the app's own photos, names, minutes and calories but are not a full app screen capture (F-025)"
-        ]
-      },
-      "note": "Travis, Dec 28: \"That pilot video looks good!\" Then: \"Idk if that style should be our whole grid...was thinking something a little more photorealistic.\" So this is one post, not the house style. v2 differs from the v1 he saw by one headline (\"This time, the receipt goes into iEatz.\") and a larger date label. Dec 29: Travis on the TikTok cut's sound: \"the sound is great! ... sync'd up perfectly and thoughtfully done\". Same soundtrack added here, with the Instagram track kept very low."
-    },
-    {
-      "id": "an1-spinach-deadline-tt",
-      "file": "assets/social/pilots/spinach-deadline-tiktok.mp4",
-      "source": "social/video/src/SpinachDeadline.jsx (composition SpinachDeadlineTikTok) + social/video/audio/spinach_sound.py",
-      "bufferAssetId": "6b3400ae87c7f094fe86a64c",
-      "channel": "tiktok",
-      "type": "video",
-      "format": "reel",
-      "status": "draft",
-      "dueAt": "2027-01-01T17:15:00-08:00",
-      "bufferPostId": "6b3400b983506ddadddf2d0e",
-      "bufferId": "6b3400b983506ddadddf2d0e",
-      "tiktok": {
-        "isBrandOrganic": true
-      },
-      "pillar": "Fridge",
-      "topic": "The spinach had a deadline",
-      "hook": "problem",
-      "text": "what to cook with spinach before it goes bad. jan 1: \"eat healthier.\" jan 9: the spinach had a deadline. this year the grocery receipt goes into iEatz and it writes the recipes. free app, link in the comments.\n\n#spinachrecipes #newyearsresolution #foodwaste #whattocook",
-      "sound": "In the file, made in code (spinach_sound.py): a plucked tune, fridge hum, door thunks, a fly, a rewind sweep, a receipt printer and a chord. No library track and no samples, so nothing to licence. -14.4 LUFS, peak -1.5 dBFS. Cues checked against the picture on a spectrogram. Not heard by Claude.",
-      "firstCommentByHand": "Get iEatz free on iOS and Android: https://onelink.to/2xynd2",
-      "note": "Travis, Dec 29: \"can you make a tiktok version of the animated spinach reel that has sound on the video since i cant add music from tiktok on buffer?\" Same film as an1 with the recipe cards kept out of the right 140 px. F-033: he posts and pins the link comment by hand."
-    },
-    {
-      "id": "an2-receipt",
-      "channel": "instagram",
-      "bufferPostId": "6b3413c4131484acae2578ac",
-      "bufferId": "6b3413c4131484acae2578ac",
-      "text": "what to cook with the groceries you just bought.\n\nthe groceries are home. it's 6:40. nobody has a plan.\n\nscan the receipt into iEatz and it turns what you bought into dinners, with the time and estimated calories on each. three of them are printed on the receipt in the video.\n\nfree on iOS and Android. link in bio.\n\n#whattocook #groceryhaul #whatsfordinner #easydinner\n\nverify for allergens.",
-      "firstComment": "what time does the dinner panic start at your house?",
-      "file": "assets/social/animated/an-receipt-v1.mp4",
-      "source": "social/video/src",
-      "bufferAssetId": "6b3413a0a2a17f8d0a8051ab",
-      "type": "reel",
-      "format": "reel",
-      "status": "draft",
-      "dueAt": "2027-01-04T17:15:00-08:00",
-      "pillar": "Fridge",
-      "topic": "The groceries are home. Dinner is not decided.",
-      "hook": "problem",
-      "structure": "one continuous scroll down a single long receipt; the dinners are coupons printed on it and the footer signs off",
-      "sound": "In the file, made in code (social/video/audio). No library track. About -14 LUFS. Cues placed from the film's frame numbers. Not heard by Claude.",
-      "qa": {
-        "verdict": "pass",
-        "rounds": 1,
-        "read": "The groceries are home. Dinner is not decided.",
-        "fixed": [
-          "see LOG 2026-12-29: the reviewer's errors of fact and legibility were fixed and the film rebuilt; the fixed cut was not reviewed again"
-        ]
-      },
-      "note": "Travis, Dec 29: \"You can go ahead and animate all three here.\" Built on its own structure after F-035."
-    },
-    {
-      "id": "an2-receipt-tt",
-      "channel": "tiktok",
-      "bufferPostId": "6b3413c5ee76f8b08e2009f1",
-      "bufferId": "6b3413c5ee76f8b08e2009f1",
-      "text": "what to cook with the groceries you just bought. it's 6:40 and nobody has a plan, so the receipt goes into iEatz and comes back as dinners. free app, link in the comments.\n\n#whattocook #groceryhaul #whatsfordinner #easydinner",
-      "tiktok": {
-        "isBrandOrganic": true
-      },
-      "firstCommentByHand": "Get iEatz free on iOS and Android: https://onelink.to/2xynd2",
-      "file": "assets/social/animated/an-receipt-v1.mp4",
-      "source": "social/video/src",
-      "bufferAssetId": "6b3413a0a2a17f8d0a8051ab",
-      "type": "reel",
-      "format": "reel",
-      "status": "draft",
-      "dueAt": "2027-01-04T17:15:00-08:00",
-      "pillar": "Fridge",
-      "topic": "The groceries are home. Dinner is not decided.",
-      "hook": "problem",
-      "structure": "one continuous scroll down a single long receipt; the dinners are coupons printed on it and the footer signs off",
-      "sound": "In the file, made in code (social/video/audio). No library track. About -14 LUFS. Cues placed from the film's frame numbers. Not heard by Claude.",
-      "qa": {
-        "verdict": "pass",
-        "rounds": 1,
-        "read": "The groceries are home. Dinner is not decided.",
-        "fixed": [
-          "see LOG 2026-12-29: the reviewer's errors of fact and legibility were fixed and the film rebuilt; the fixed cut was not reviewed again"
-        ]
-      },
-      "note": "Travis, Dec 29: \"You can go ahead and animate all three here.\" Built on its own structure after F-035."
-    },
-    {
-      "id": "an3-chicken",
-      "channel": "instagram",
-      "bufferPostId": "6b3413c5816c717eb7493dfc",
-      "bufferId": "6b3413c5816c717eb7493dfc",
-      "text": "chicken dinner ideas for when it's night four of chicken and rice.\n\nsame chicken, same plate, same sigh. type what you have into iEatz and it writes different dinners from it, with the time and estimated calories. three of them are in the video.\n\nfree on iOS and Android. link in bio.\n\n#chickendinner #chickenrecipes #whattocook #easydinner\n\nverify for allergens.",
-      "firstComment": "what is your record for the same dinner in a row?",
-      "file": "assets/social/animated/an-chicken-v1.mp4",
-      "source": "social/video/src",
-      "bufferAssetId": "6b34139fe91b07b2f62dd005",
-      "type": "reel",
-      "format": "reel",
-      "status": "draft",
-      "dueAt": "2027-01-07T17:15:00-08:00",
-      "pillar": "Fridge",
-      "topic": "Night four of chicken and rice.",
-      "hook": "problem",
-      "structure": "a table from above; four identical plates and four identical notes, then one plate spins and three real dinners arrive on it; a label strip signs off",
-      "sound": "In the file, made in code (social/video/audio). No library track. About -14 LUFS. Cues placed from the film's frame numbers. Not heard by Claude.",
-      "qa": {
-        "verdict": "pass",
-        "rounds": 1,
-        "read": "Night four of chicken and rice.",
-        "fixed": [
-          "see LOG 2026-12-29: the reviewer's errors of fact and legibility were fixed and the film rebuilt; the fixed cut was not reviewed again"
-        ]
-      },
-      "note": "Travis, Dec 29: \"You can go ahead and animate all three here.\" Built on its own structure after F-035."
-    },
-    {
-      "id": "an3-chicken-tt",
-      "channel": "tiktok",
-      "bufferPostId": "6b3413c6ee76f8b08e200a57",
-      "bufferId": "6b3413c6ee76f8b08e200a57",
-      "text": "chicken dinner ideas for night four of chicken and rice. type what you have into iEatz and the same chicken makes three different dinners. free app, link in the comments.\n\n#chickendinner #chickenrecipes #whattocook #easydinner",
-      "tiktok": {
-        "isBrandOrganic": true
-      },
-      "firstCommentByHand": "Get iEatz free on iOS and Android: https://onelink.to/2xynd2",
-      "file": "assets/social/animated/an-chicken-v1.mp4",
-      "source": "social/video/src",
-      "bufferAssetId": "6b34139fe91b07b2f62dd005",
-      "type": "reel",
-      "format": "reel",
-      "status": "draft",
-      "dueAt": "2027-01-07T17:15:00-08:00",
-      "pillar": "Fridge",
-      "topic": "Night four of chicken and rice.",
-      "hook": "problem",
-      "structure": "a table from above; four identical plates and four identical notes, then one plate spins and three real dinners arrive on it; a label strip signs off",
-      "sound": "In the file, made in code (social/video/audio). No library track. About -14 LUFS. Cues placed from the film's frame numbers. Not heard by Claude.",
-      "qa": {
-        "verdict": "pass",
-        "rounds": 1,
-        "read": "Night four of chicken and rice.",
-        "fixed": [
-          "see LOG 2026-12-29: the reviewer's errors of fact and legibility were fixed and the film rebuilt; the fixed cut was not reviewed again"
-        ]
-      },
-      "note": "Travis, Dec 29: \"You can go ahead and animate all three here.\" Built on its own structure after F-035."
-    },
-    {
-      "id": "an4-doorbell",
-      "channel": "instagram",
-      "bufferPostId": "6b3413c62a68e87cc680a438",
-      "bufferId": "6b3413c62a68e87cc680a438",
-      "text": "how to actually cook more in january: start with the food that's already in the house.\n\nday 8 of \"cooking more\" and the doorbell has made every dinner. type your groceries into iEatz, or scan the receipt, and it writes dinner from what's inside. tonight's is a vegetable frittata, 30 minutes, about 320 calories.\n\nfree on iOS and Android. link in bio.\n\n#newyearsresolution #whattocook #whatsfordinner #cookingathome\n\nverify for allergens.",
-      "firstComment": "how many deliveries so far this month? no judgment.",
-      "file": "assets/social/animated/an-doorbell-v1.mp4",
-      "source": "social/video/src",
-      "bufferAssetId": "6b3413a0e91b07b2f62dd007",
-      "type": "reel",
-      "format": "reel",
-      "status": "draft",
-      "dueAt": "2027-01-08T17:15:00-08:00",
-      "pillar": "Fridge",
-      "topic": "Day 8 of \"cooking more.\"",
-      "hook": "problem",
-      "structure": "one held shot of a front door, scored like sheet music: a note per delivery, then a rest; one real dish seen through the window; the doormat signs off",
-      "sound": "In the file, made in code (social/video/audio). No library track. About -14 LUFS. Cues placed from the film's frame numbers. Not heard by Claude.",
-      "qa": {
-        "verdict": "pass",
-        "rounds": 1,
-        "read": "Day 8 of \"cooking more.\"",
-        "fixed": [
-          "see LOG 2026-12-29: the reviewer's errors of fact and legibility were fixed and the film rebuilt; the fixed cut was not reviewed again"
-        ]
-      },
-      "note": "Travis, Dec 29: \"You can go ahead and animate all three here.\" Built on its own structure after F-035."
-    },
-    {
-      "id": "an4-doorbell-tt",
-      "channel": "tiktok",
-      "bufferPostId": "6b3413c6816c717eb7493e07",
-      "bufferId": "6b3413c6816c717eb7493e07",
-      "text": "how to actually cook more in january. day 8 and the doorbell has made every dinner, so iEatz writes one from the groceries already inside. free app, link in the comments.\n\n#newyearsresolution #whattocook #whatsfordinner #cookingathome",
-      "tiktok": {
-        "isBrandOrganic": true
-      },
-      "firstCommentByHand": "Get iEatz free on iOS and Android: https://onelink.to/2xynd2",
-      "file": "assets/social/animated/an-doorbell-v1.mp4",
-      "source": "social/video/src",
-      "bufferAssetId": "6b3413a0e91b07b2f62dd007",
-      "type": "reel",
-      "format": "reel",
-      "status": "draft",
-      "dueAt": "2027-01-08T17:15:00-08:00",
-      "pillar": "Fridge",
-      "topic": "Day 8 of \"cooking more.\"",
-      "hook": "problem",
-      "structure": "one held shot of a front door, scored like sheet music: a note per delivery, then a rest; one real dish seen through the window; the doormat signs off",
-      "sound": "In the file, made in code (social/video/audio). No library track. About -14 LUFS. Cues placed from the film's frame numbers. Not heard by Claude.",
-      "qa": {
-        "verdict": "pass",
-        "rounds": 1,
-        "read": "Day 8 of \"cooking more.\"",
-        "fixed": [
-          "see LOG 2026-12-29: the reviewer's errors of fact and legibility were fixed and the film rebuilt; the fixed cut was not reviewed again"
-        ]
-      },
-      "note": "Travis, Dec 29: \"You can go ahead and animate all three here.\" Built on its own structure after F-035."
-    }
-  ]
+  {
+   "id": "an1-spinach-deadline-tt",
+   "file": "assets/social/pilots/spinach-deadline-tiktok.mp4",
+   "source": "social/video/src/SpinachDeadline.jsx (composition SpinachDeadlineTikTok) + social/video/audio/spinach_sound.py",
+   "bufferAssetId": "6b3400ae87c7f094fe86a64c",
+   "channel": "tiktok",
+   "type": "video",
+   "format": "reel",
+   "status": "scheduled",
+   "dueAt": "2026-12-30T01:15:00.000Z",
+   "bufferPostId": "6b3400b983506ddadddf2d0e",
+   "bufferId": "6b3400b983506ddadddf2d0e",
+   "tiktok": {
+    "isBrandOrganic": true
+   },
+   "pillar": "Fridge",
+   "topic": "The spinach had a deadline",
+   "hook": "problem",
+   "text": "what to cook with spinach before it goes bad. jan 1: \"eat healthier.\" jan 9: the spinach had a deadline. this year the grocery receipt goes into iEatz and it writes the recipes. free app, link in the comments.\n\n#spinachrecipes #newyearsresolution #foodwaste #whattocook",
+   "sound": "In the file, made in code (spinach_sound.py): a plucked tune, fridge hum, door thunks, a fly, a rewind sweep, a receipt printer and a chord. No library track and no samples, so nothing to licence. -14.4 LUFS, peak -1.5 dBFS. Cues checked against the picture on a spectrogram. Not heard by Claude.",
+   "firstCommentByHand": "Get iEatz free on iOS and Android: https://onelink.to/2xynd2",
+   "note": "Travis, Dec 29: \"can you make a tiktok version of the animated spinach reel that has sound on the video since i cant add music from tiktok on buffer?\" Same film as an1 with the recipe cards kept out of the right 140 px. F-033: he posts and pins the link comment by hand.",
+   "slackDmReminder": "Dr0D0TDYUE75"
+  },
+  {
+   "id": "an2-receipt",
+   "channel": "instagram",
+   "bufferPostId": "6b3413c4131484acae2578ac",
+   "bufferId": "6b3413c4131484acae2578ac",
+   "text": "what to cook with the groceries you just bought.\n\nthe groceries are home. it's 6:40. nobody has a plan.\n\nscan the receipt into iEatz and it turns what you bought into dinners, with the time and estimated calories on each. three of them are printed on the receipt in the video.\n\nfree on iOS and Android. link in bio.\n\n#whattocook #groceryhaul #whatsfordinner #easydinner\n\nverify for allergens.",
+   "firstComment": "what time does the dinner panic start at your house?",
+   "file": "assets/social/animated/an-receipt-v2.mp4",
+   "source": "social/video/src",
+   "bufferAssetId": "6b34547dc0386f9d132dfe30",
+   "type": "reel",
+   "format": "reel",
+   "status": "draft",
+   "dueAt": "2027-01-04T17:15:00-08:00",
+   "pillar": "Fridge",
+   "topic": "The groceries are home. Dinner is not decided.",
+   "hook": "problem",
+   "structure": "one continuous scroll down a single long receipt; the dinners are coupons printed on it and the footer signs off",
+   "sound": "In the file, made in code (social/video/audio). No library track. About -14 LUFS. Cues placed from the film's frame numbers. Not heard by Claude.",
+   "qa": {
+    "verdict": "pass",
+    "rounds": 2,
+    "read": "The groceries are home. Dinner is not decided.",
+    "fixed": [
+     "see LOG 2026-12-29: the reviewer's errors of fact and legibility were fixed and the film rebuilt; the fixed cut was not reviewed again",
+     "round 2: see LOG 2026-12-29, second review"
+    ]
+   },
+   "note": "Travis, Dec 29: \"You can go ahead and animate all three here.\" Built on its own structure after F-035."
+  },
+  {
+   "id": "an2-receipt-tt",
+   "channel": "tiktok",
+   "bufferPostId": "6b3413c5ee76f8b08e2009f1",
+   "bufferId": "6b3413c5ee76f8b08e2009f1",
+   "text": "what to cook with the groceries you just bought. it's 6:40 and nobody has a plan, so the receipt goes into iEatz and comes back as dinners. free app, link in the comments.\n\n#whattocook #groceryhaul #whatsfordinner #easydinner",
+   "tiktok": {
+    "isBrandOrganic": true
+   },
+   "firstCommentByHand": "Get iEatz free on iOS and Android: https://onelink.to/2xynd2",
+   "file": "assets/social/animated/an-receipt-v2.mp4",
+   "source": "social/video/src",
+   "bufferAssetId": "6b34547dc0386f9d132dfe30",
+   "type": "reel",
+   "format": "reel",
+   "status": "draft",
+   "dueAt": "2027-01-04T17:15:00-08:00",
+   "pillar": "Fridge",
+   "topic": "The groceries are home. Dinner is not decided.",
+   "hook": "problem",
+   "structure": "one continuous scroll down a single long receipt; the dinners are coupons printed on it and the footer signs off",
+   "sound": "In the file, made in code (social/video/audio). No library track. About -14 LUFS. Cues placed from the film's frame numbers. Not heard by Claude.",
+   "qa": {
+    "verdict": "pass",
+    "rounds": 2,
+    "read": "The groceries are home. Dinner is not decided.",
+    "fixed": [
+     "see LOG 2026-12-29: the reviewer's errors of fact and legibility were fixed and the film rebuilt; the fixed cut was not reviewed again",
+     "round 2: see LOG 2026-12-29, second review"
+    ]
+   },
+   "note": "Travis, Dec 29: \"You can go ahead and animate all three here.\" Built on its own structure after F-035."
+  },
+  {
+   "id": "an3-chicken",
+   "channel": "instagram",
+   "bufferPostId": "6b3413c5816c717eb7493dfc",
+   "bufferId": "6b3413c5816c717eb7493dfc",
+   "text": "chicken dinner ideas for when it's night four of chicken and rice.\n\nsame chicken, same plate, same sigh. type what you have into iEatz and it writes different dinners from it, with the time and estimated calories. three of them are in the video.\n\nfree on iOS and Android. link in bio.\n\n#chickendinner #chickenrecipes #whattocook #easydinner\n\nverify for allergens.",
+   "firstComment": "what is your record for the same dinner in a row?",
+   "file": "assets/social/animated/an-chicken-v2.mp4",
+   "source": "social/video/src",
+   "bufferAssetId": "6b34547c18d990040cb2f5d7",
+   "type": "reel",
+   "format": "reel",
+   "status": "draft",
+   "dueAt": "2027-01-07T17:15:00-08:00",
+   "pillar": "Fridge",
+   "topic": "Night four of chicken and rice.",
+   "hook": "problem",
+   "structure": "a table from above; four identical plates and four identical notes, then one plate spins and three real dinners arrive on it; a label strip signs off",
+   "sound": "In the file, made in code (social/video/audio). No library track. About -14 LUFS. Cues placed from the film's frame numbers. Not heard by Claude.",
+   "qa": {
+    "verdict": "pass",
+    "rounds": 2,
+    "read": "Night four of chicken and rice.",
+    "fixed": [
+     "see LOG 2026-12-29: the reviewer's errors of fact and legibility were fixed and the film rebuilt; the fixed cut was not reviewed again",
+     "round 2: see LOG 2026-12-29, second review"
+    ]
+   },
+   "note": "Travis, Dec 29: \"You can go ahead and animate all three here.\" Built on its own structure after F-035."
+  },
+  {
+   "id": "an3-chicken-tt",
+   "channel": "tiktok",
+   "bufferPostId": "6b3413c6ee76f8b08e200a57",
+   "bufferId": "6b3413c6ee76f8b08e200a57",
+   "text": "chicken dinner ideas for night four of chicken and rice. type what you have into iEatz and the same chicken makes three different dinners. free app, link in the comments.\n\n#chickendinner #chickenrecipes #whattocook #easydinner",
+   "tiktok": {
+    "isBrandOrganic": true
+   },
+   "firstCommentByHand": "Get iEatz free on iOS and Android: https://onelink.to/2xynd2",
+   "file": "assets/social/animated/an-chicken-v2.mp4",
+   "source": "social/video/src",
+   "bufferAssetId": "6b34547c18d990040cb2f5d7",
+   "type": "reel",
+   "format": "reel",
+   "status": "draft",
+   "dueAt": "2027-01-07T17:15:00-08:00",
+   "pillar": "Fridge",
+   "topic": "Night four of chicken and rice.",
+   "hook": "problem",
+   "structure": "a table from above; four identical plates and four identical notes, then one plate spins and three real dinners arrive on it; a label strip signs off",
+   "sound": "In the file, made in code (social/video/audio). No library track. About -14 LUFS. Cues placed from the film's frame numbers. Not heard by Claude.",
+   "qa": {
+    "verdict": "pass",
+    "rounds": 2,
+    "read": "Night four of chicken and rice.",
+    "fixed": [
+     "see LOG 2026-12-29: the reviewer's errors of fact and legibility were fixed and the film rebuilt; the fixed cut was not reviewed again",
+     "round 2: see LOG 2026-12-29, second review"
+    ]
+   },
+   "note": "Travis, Dec 29: \"You can go ahead and animate all three here.\" Built on its own structure after F-035."
+  },
+  {
+   "id": "an4-doorbell",
+   "channel": "instagram",
+   "bufferPostId": "6b3413c62a68e87cc680a438",
+   "bufferId": "6b3413c62a68e87cc680a438",
+   "text": "how to actually cook more in january: start with the food that's already in the house.\n\nday 8 of \"cooking more\" and the doorbell has made every dinner. type your groceries into iEatz, or scan the receipt, and it writes dinner from what's inside. tonight's is a spinach and turkey wrap, 20 minutes, about 320 calories.\n\nfree on iOS and Android. link in bio.\n\n#newyearsresolution #whattocook #whatsfordinner #cookingathome\n\nverify for allergens.",
+   "firstComment": "how many deliveries so far this month? no judgment.",
+   "file": "assets/social/animated/an-doorbell-v2.mp4",
+   "source": "social/video/src",
+   "bufferAssetId": "6b34547da2a17f8d0a80cb11",
+   "type": "reel",
+   "format": "reel",
+   "status": "scheduled",
+   "dueAt": "2027-01-02T01:15:00.000Z",
+   "pillar": "Fridge",
+   "topic": "Day 8 of \"cooking more.\"",
+   "hook": "problem",
+   "structure": "one held shot of a front door, scored like sheet music: a note per delivery, then a rest; one real dish seen through the window; the doormat signs off",
+   "sound": "In the file, made in code (social/video/audio). No library track. About -14 LUFS. Cues placed from the film's frame numbers. Not heard by Claude.",
+   "qa": {
+    "verdict": "pass",
+    "rounds": 2,
+    "read": "Day 8 of \"cooking more.\"",
+    "fixed": [
+     "see LOG 2026-12-29: the reviewer's errors of fact and legibility were fixed and the film rebuilt; the fixed cut was not reviewed again",
+     "round 2: see LOG 2026-12-29, second review"
+    ]
+   },
+   "note": "Travis, Dec 29: \"You can go ahead and animate all three here.\" Built on its own structure after F-035."
+  },
+  {
+   "id": "an4-doorbell-tt",
+   "channel": "tiktok",
+   "bufferPostId": "6b3413c6816c717eb7493e07",
+   "bufferId": "6b3413c6816c717eb7493e07",
+   "text": "how to actually cook more in january. day 8 and the doorbell has made every dinner, so iEatz writes one from the groceries already inside. free app, link in the comments.\n\n#newyearsresolution #whattocook #whatsfordinner #cookingathome",
+   "tiktok": {
+    "isBrandOrganic": true
+   },
+   "firstCommentByHand": "Get iEatz free on iOS and Android: https://onelink.to/2xynd2",
+   "file": "assets/social/animated/an-doorbell-v2.mp4",
+   "source": "social/video/src",
+   "bufferAssetId": "6b34547da2a17f8d0a80cb11",
+   "type": "reel",
+   "format": "reel",
+   "status": "scheduled",
+   "dueAt": "2026-12-31T01:15:00.000Z",
+   "pillar": "Fridge",
+   "topic": "Day 8 of \"cooking more.\"",
+   "hook": "problem",
+   "structure": "one held shot of a front door, scored like sheet music: a note per delivery, then a rest; one real dish seen through the window; the doormat signs off",
+   "sound": "In the file, made in code (social/video/audio). No library track. About -14 LUFS. Cues placed from the film's frame numbers. Not heard by Claude.",
+   "qa": {
+    "verdict": "pass",
+    "rounds": 2,
+    "read": "Day 8 of \"cooking more.\"",
+    "fixed": [
+     "see LOG 2026-12-29: the reviewer's errors of fact and legibility were fixed and the film rebuilt; the fixed cut was not reviewed again",
+     "round 2: see LOG 2026-12-29, second review"
+    ]
+   },
+   "note": "Travis, Dec 29: \"You can go ahead and animate all three here.\" Built on its own structure after F-035.",
+   "slackDmReminder": "Dr0D0UBWRP61"
+  }
+ ]
 }

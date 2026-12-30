@@ -31,6 +31,9 @@ liked it", and reach is separate from both. Add a line whenever he schedules a d
 
 ## Sent or scheduled by him, no comment
 
+- The spinach short (an1): scheduled by him on Dec 29 for TikTok that day and Instagram on Dec 30.
+- The doorbell short (an4): scheduled by him on Dec 29, the same day it was drafted, for TikTok on Dec 30 and Instagram on Jan 1. He moved it off Jan 8, the day its "Day 8" line was written for.
+
 - The $12.59 beef pin (dw09, Dec 9), a frame from the bin reel.
 - The spinach send-this card (st08, Dec 10).
 - The pancake pin (dp30), the quiz pin (dp01), the receipt pin (dp02), Nov 30 week.
