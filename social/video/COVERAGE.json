@@ -1,0 +1,36 @@
+{
+  "about": "The record of every animated or photoreal short. The designer reads it before writing concept cards and designs against it (social/video/ROUTINE.md). Each film session adds its own entry when the film is finished.",
+  "benefits": [
+    { "id": "receipt-scan", "what": "Scan a grocery receipt and the food goes into your kitchen", "proof": "real receipt-scan screen (assets/photos/app-receipt-scan.jpg)" },
+    { "id": "type-in", "what": "Type in what you have", "proof": "real foods list in the Nov 2 recording" },
+    { "id": "recipes-from-what-you-have", "what": "It writes recipes from what is in the kitchen, each with minutes and estimated calories", "proof": "twelve recipe photos with name, minutes and calories (assets/photos/app-recipe-*.jpg)" },
+    { "id": "variety", "what": "Different dinners from the same ingredients", "proof": "the same twelve recipes" },
+    { "id": "macros", "what": "Estimated calories and macros on every recipe", "proof": "one recipe screen only: Pan-Seared Chicken with Asparagus and Spinach, 450 cal, 45 g protein. Travis rejected that recipe on Dec 2 as adding nothing. Thin: needs a new recording" },
+    { "id": "goals", "what": "Pick a goal (eat healthier, lose weight, gain muscle, maintain) and the meals adjust", "proof": "real goal screen (assets/photos/app-goal.jpg). No before-and-after of meals changing: do not show that" },
+    { "id": "bundles", "what": "Meal bundles for a kind of week", "proof": "one bundle screen: New parent on a budget (assets/photos/app-bundle-new-parent.jpg). Thin: needs the bundles list" },
+    { "id": "instacart", "what": "Sends the items a recipe is missing to Instacart", "proof": "one screen, for the rejected Pan-Seared Chicken recipe. Thin: needs a new recording. Use sparingly, official logo only" },
+    { "id": "ready-now", "what": "Shows what you can cook right now from what you have", "proof": "real Ready now list (assets/photos/app-ready-now-r2.jpg): cheese balls, energy bites, salsa. They are snacks, not dinners" }
+  ],
+  "audiences": [
+    "someone with good intentions and no plan (used six times: rest it)",
+    "a new parent on a budget (the app has a bundle for this)",
+    "someone counting protein to gain muscle (a real goal in the app)",
+    "someone trying to lose weight without eating sad food (a real goal in the app)",
+    "a couple who cannot agree on dinner",
+    "someone cooking for one",
+    "a student or first-apartment cook with almost nothing in the kitchen",
+    "the person in the house who always has to decide",
+    "someone who gets home late and is too tired to think",
+    "the Sunday meal-prepper",
+    "someone watching the grocery bill"
+  ],
+  "films": [
+    { "id": "an1-spinach", "date": "2026-12-28", "look": "drawn", "hook": "\"Eat healthier,\" you said.", "benefit": "receipt-scan", "audience": "good intentions, no plan", "story": "good intentions fail", "place": "inside a fridge", "structure": "the fridge door shutting is the cut; each cut jumps days; then time rewinds", "countsBy": "a dated note", "sound": "the tune thins out and stops; a fly; it returns with the recipes", "answer": "three recipe cards", "signOff": "end card", "recipes": ["spinach-quesadilla", "turkey-wrap", "stuffed-bell-peppers"] },
+    { "id": "an2-receipt", "date": "2026-12-29", "look": "drawn", "hook": "The groceries are home. Dinner is not decided.", "benefit": "receipt-scan", "audience": "good intentions, no plan", "story": "good intentions fail", "place": "a receipt", "structure": "one continuous scroll down a single long receipt", "countsBy": "the receipt's printed lines", "sound": "the printer is the instrument; the scan notes become the tune", "answer": "coupons printed on the receipt", "signOff": "the receipt's footer", "recipes": ["spinach-quesadilla", "garden-omelette", "stuffed-bell-peppers"] },
+    { "id": "an3-chicken", "date": "2026-12-29", "look": "drawn", "hook": "Night four of chicken and rice.", "benefit": "variety", "audience": "someone eating the same thing to be healthy", "story": "boredom, then a win", "place": "a table from above", "structure": "four identical plates and notes, then one plate spins", "countsBy": "plates and fork taps", "sound": "one flat note four times; the first tune is the three dinners", "answer": "three real dishes on the plate itself", "signOff": "a label strip on the table", "recipes": ["lemon-herb-chicken-quinoa", "chicken-potato-skillet", "bacon-wrapped-chicken"] },
+    { "id": "an4-doorbell", "date": "2026-12-29", "look": "drawn", "hook": "Day 8 of \"cooking more.\"", "benefit": "recipes-from-what-you-have", "audience": "good intentions, no plan", "story": "good intentions fail", "place": "a front door at night", "structure": "one held shot scored like sheet music", "countsBy": "notes on a staff, then a rest", "sound": "a doorbell that sags flatter; the ring that does not come; a pan", "answer": "one dish seen through the window", "signOff": "the doormat", "recipes": ["turkey-wrap"] },
+    { "id": "p1-sauce-shelf", "date": "2026-12-30", "look": "photoreal", "hook": "You own nine sauces and no dinner.", "benefit": "type-in", "audience": "good intentions, no plan", "story": "nothing to eat, then a win", "place": "a fridge shelf", "structure": "one slow dolly along a shelf with the focus racking jar to jar", "countsBy": "jars passing", "sound": "each jar rings a glass note; the tenth is missing", "answer": "a print of the dish under a magnet", "signOff": "a second magnet", "recipes": ["spinach-quesadilla"] },
+    { "id": "p2-fridge-plan", "date": "2026-12-30", "look": "photoreal", "hook": "Sunday you planned seven dinners. It is Wednesday.", "benefit": "receipt-scan", "audience": "the Sunday meal-prepper", "story": "good intentions fail", "place": "the outside of a fridge door", "structure": "one push-in as sticky notes bury a meal plan, then all drop off", "countsBy": "notes covering the plan", "sound": "magnet clicks pile into a rhythm that falls out of time; silence; one clean click", "answer": "one printed sheet with three photos", "signOff": "the last line on that sheet", "recipes": ["lemon-herb-chicken-quinoa", "chicken-potato-skillet", "stuffed-bell-peppers"] },
+    { "id": "p3-since-noon", "date": "2026-12-30", "look": "photoreal", "hook": "You bought groceries at noon.", "benefit": "receipt-scan", "audience": "someone who gets home late and is too tired to think", "story": "good intentions fail", "place": "a kitchen counter under a window", "structure": "one held time-lapse where only the light moves", "countsBy": "the light, and a running clock", "sound": "the room tone tells the time; a cabinet light click starts the tune", "answer": "a print standing on the counter", "signOff": "label tape on the counter edge", "recipes": ["bacon-wrapped-chicken"] }
+  ]
+}
