@@ -1,0 +1,127 @@
+// Flat artwork for the paper props in the Blender films: photo prints, a planner, receipts, labels.
+// Rendered to PNG once (./prints.sh) and used as image textures in blender/p*.py.
+// Dish names, minutes and calories are exactly what the app's own recipe cards show (photos.json).
+import React from 'react';
+import { AbsoluteFill, Composition, Img, registerRoot, staticFile } from 'remotion';
+import { C, F, Mark, rng } from './kit.jsx';
+
+const INK = '#141A16', GREY = '#5C625E';
+// the crops from the app have white rounded top corners: zoom in and sit on the bottom edge to lose them
+const Photo = ({ file, h, style }) => (
+  <div style={{ width: '100%', height: h, overflow: 'hidden', position: 'relative', ...style }}>
+    <Img src={staticFile('app/' + file)} style={{ position: 'absolute', left: '-6%', bottom: 0, width: '112%', height: '114%', objectFit: 'cover', objectPosition: '50% 100%' }} />
+  </div>
+);
+const Brand = ({ size = 48, color = INK, bg = '#fff' }) => (
+  <div style={{ display: 'flex', alignItems: 'center', gap: size * 0.36 }}>
+    <Mark width={size * 1.05} body={C.green} handle={bg} /><span style={{ fontFamily: F.sans, fontWeight: 600, fontSize: size, color }}>iEatz Healthy</span>
+  </div>
+);
+
+const DishPrint = ({ file, name, meta, bg = '#FDFCF8', photoH = 660 }) => (
+  <AbsoluteFill style={{ background: bg, padding: 44 }}>
+    <Photo file={file} h={photoH} />
+    <div style={{ fontFamily: F.serif, fontSize: 100, lineHeight: 0.98, color: INK, marginTop: 36, letterSpacing: '-0.01em' }}>{name.map((l) => <div key={l} style={{ whiteSpace: 'nowrap' }}>{l}</div>)}</div>
+    <div style={{ fontFamily: F.sans, fontWeight: 600, fontSize: 62, color: C.green, marginTop: 24 }}>{meta}</div>
+    <div style={{ fontFamily: F.sans, fontWeight: 600, fontSize: 54, color: '#3A403C', marginTop: 8 }}>Calories are estimates.</div>
+  </AbsoluteFill>
+);
+
+const P1Card = () => (
+  <AbsoluteFill style={{ background: C.green, padding: '56px 60px', justifyContent: 'space-between' }}>
+    <div style={{ display: 'flex', alignItems: 'center', gap: 24 }}><Mark width={62} body="#fff" handle={C.green} /><span style={{ fontFamily: F.sans, fontWeight: 600, fontSize: 62, color: '#fff' }}>iEatz Healthy</span></div>
+    <div style={{ fontFamily: F.serif, fontSize: 116, lineHeight: 0.98, color: '#fff' }}>Type in what<br />you have.</div>
+    <div style={{ fontFamily: F.sans, fontWeight: 600, fontSize: 50, color: '#fff' }}>Free on iOS and Android</div>
+  </AbsoluteFill>
+);
+
+const DAYS = [['Mon', 'salmon + rice'], ['Tue', 'stir fry'], ['Wed', 'turkey chili'], ['Thu', 'fish tacos'], ['Fri', 'homemade pizza'], ['Sat', 'roast chicken'], ['Sun', 'big soup']];
+const Planner = () => (
+  <AbsoluteFill style={{ background: '#FBF9F2', padding: '100px 56px 50px' }}>
+    <div style={{ fontFamily: F.serif, fontSize: 118, lineHeight: 1, color: C.greenDark }}>This week's dinners</div>
+    <div style={{ borderTop: `7px solid ${C.greenDark}`, marginTop: 24 }} />
+    {DAYS.map(([d, t], i) => (
+      <div key={d} style={{ display: 'flex', alignItems: 'center', height: 148, borderBottom: '3px solid #B9C2B8' }}>
+        <div style={{ width: 200, fontFamily: F.sans, fontWeight: 600, fontSize: 60, color: C.greenDark }}>{d}</div>
+        <div style={{ fontFamily: F.marker, fontSize: 74, color: '#1D2B55', transform: `rotate(${[-1, 0.6, -0.5, 0.8, -0.7, 0.4, -0.9][i]}deg)`, whiteSpace: 'nowrap' }}>{t}</div>
+      </div>
+    ))}
+  </AbsoluteFill>
+);
+
+const Receipt = ({ items }) => {
+  const r = rng(8); let bx = 0;
+  return (
+    <AbsoluteFill style={{ background: '#FBFAF6', padding: `${items.length > 6 ? 150 : 90}px 50px 56px`, fontFamily: F.mono, fontWeight: 500, color: INK }}>
+      <div style={{ textAlign: 'center', fontSize: 74, letterSpacing: '0.06em' }}>GROCERIES</div>
+      <div style={{ textAlign: 'center', fontSize: 36, color: GREY, marginTop: 6 }}>THANK YOU FOR SHOPPING</div>
+      <div style={{ borderTop: '5px dashed #9AA09B', margin: '34px 0 24px' }} />
+      {items.map(([n, q]) => <div key={n} style={{ display: 'flex', justifyContent: 'space-between', fontSize: 54, lineHeight: '86px', whiteSpace: 'nowrap' }}><span>{n}</span><span>{q}</span></div>)}
+      <div style={{ borderTop: '5px dashed #9AA09B', margin: '24px 0 24px' }} />
+      <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 54 }}><span>ITEMS</span><span>{items.length}</span></div>
+      <svg width="700" height="120" style={{ margin: '44px auto 0', display: 'block' }}>{Array.from({ length: 58 }, (_, i) => { const w = 4 + Math.floor(r() * 4) * 4; const x = bx; bx += w + 3; return i % 2 || x > 690 ? null : <rect key={i} x={x} y="0" width={w} height="120" fill={INK} />; })}</svg>
+    </AbsoluteFill>
+  );
+};
+
+const Note = ({ words, bg, size = 190, ink = '#1B1B1E' }) => (
+  <AbsoluteFill style={{ background: `linear-gradient(180deg, ${bg} 0%, ${bg} 80%, rgba(255,255,255,0.12) 100%), ${bg}`, alignItems: 'center', justifyContent: 'center' }}>
+    <div style={{ fontFamily: F.marker, fontSize: size, lineHeight: 1.02, color: ink, textAlign: 'center', transform: 'rotate(-3deg)' }}>{words.map((w) => <div key={w}>{w}</div>)}</div>
+  </AbsoluteFill>
+);
+const Menu = () => (
+  <AbsoluteFill style={{ background: '#B8331F', padding: 50, alignItems: 'center', color: '#FBEFD9' }}>
+    <div style={{ border: '6px solid #FBEFD9', width: '100%', height: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: 20 }}>
+      <div style={{ fontFamily: F.serif, fontSize: 200, lineHeight: 0.9 }}>Takeout</div>
+      <div style={{ fontFamily: F.serif, fontStyle: 'italic', fontSize: 140, lineHeight: 0.9 }}>menu</div>
+      <div style={{ width: 300, borderTop: '6px solid #FBEFD9', marginTop: 26 }} />
+      <div style={{ fontFamily: F.sans, fontWeight: 600, fontSize: 58, marginTop: 12 }}>WE DELIVER LATE</div>
+    </div>
+  </AbsoluteFill>
+);
+
+const SHEET = [
+  ['app-recipe-lemon-herb-chicken-quinoa.jpg', ['Lemon Herb Grilled Chicken', 'with Quinoa and Spinach Salad'], '30 min · about 480 cal'],
+  ['app-recipe-chicken-potato-skillet.jpg', ['Spicy Chicken', 'and Potato Skillet'], '35 min · about 500 cal'],
+  ['app-recipe-stuffed-bell-peppers.jpg', ['Spinach & Cheese', 'Stuffed Bell Peppers'], '35 min · about 320 cal'],
+];
+const DinnerSheet = () => (
+  <AbsoluteFill style={{ background: '#FDFCF8', padding: '92px 50px' }}>
+    <div style={{ fontFamily: F.serif, fontSize: 104, lineHeight: 0.98, color: INK }}>Dinners from <span style={{ fontStyle: 'italic', color: C.green }}>that receipt</span></div>
+    {SHEET.map(([f, n, m]) => (
+      <div key={f} style={{ marginTop: 24 }}>
+        <Photo file={f} h={286} />
+        <div style={{ fontFamily: F.sans, fontWeight: 600, fontSize: 53, lineHeight: 1.04, color: INK, marginTop: 14 }}>{n.join(' ').length > 45 ? n.map((l) => <div key={l}>{l}</div>) : n.join(' ')}</div>
+        <div style={{ fontFamily: F.sans, fontWeight: 600, fontSize: 48, color: C.green, marginTop: 4 }}>{m}</div>
+      </div>
+    ))}
+    <div style={{ position: 'absolute', left: 50, right: 50, bottom: 34, borderTop: `6px solid ${C.green}`, paddingTop: 22 }}>
+      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}><Brand size={54} bg="#FDFCF8" /><span style={{ fontFamily: F.sans, fontWeight: 600, fontSize: 45, color: GREY }}>Calories are estimates.</span></div>
+      <div style={{ fontFamily: F.sans, fontWeight: 600, fontSize: 45, color: INK, marginTop: 14 }}>Scan a receipt. Free on iOS and Android.</div>
+    </div>
+  </AbsoluteFill>
+);
+
+const Tape = () => (
+  <AbsoluteFill style={{ background: C.green, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 34, color: '#fff', fontFamily: F.sans, fontWeight: 600, whiteSpace: 'nowrap' }}>
+    <Mark width={66} body="#fff" handle={C.green} /><span style={{ fontSize: 88 }}>iEatz Healthy</span><span style={{ fontSize: 68, marginLeft: 26 }}>Free on iOS and Android</span>
+  </AbsoluteFill>
+);
+
+const P2_ITEMS = [['CHICKEN BREAST', '2'], ['BABY SPINACH', '1'], ['QUINOA', '1'], ['LEMONS', '2'], ['POTATOES', '1'], ['CHERRY TOMATOES', '1'], ['BELL PEPPERS', '4'], ['MOZZARELLA', '1'], ['PARSLEY', '1']];
+const P3_ITEMS = [['CHICKEN BREAST', '2'], ['BACON', '1'], ['BABY SPINACH', '1'], ['TOMATOES', '1'], ['OLIVE OIL', '1'], ['BREAD', '1']];
+const NOTES = [['pizza', ['pizza?'], '#F6DC58'], ['leftovers', ['leftovers'], '#F49AB0', 134], ['cereal', ['cereal'], '#8FD0EE'], ['tired', ['too', 'tired'], '#F9B25B'], ['toast', ['toast'], '#BBDD6E'], ['eggs', ['eggs', 'again'], '#F6DC58']];
+
+const All = [
+  ['p1-print', 1200, 1150, () => <DishPrint file="app-recipe-spinach-quesadilla.jpg" name={['Cheesy Spinach', 'and Tomato Quesadilla']} meta="20 min · about 410 cal" />],
+  ['p1-card', 900, 640, P1Card],
+  ['p2-planner', 1200, 1370, Planner],
+  ['p2-receipt', 800, 1640, () => <Receipt items={P2_ITEMS} />],
+  ['p2-menu', 900, 1200, Menu],
+  ['p2-sheet', 1200, 1860, DinnerSheet],
+  ...NOTES.map(([k, w, bg, sz]) => [`p2-note-${k}`, 800, 800, () => <Note words={w} bg={bg} size={sz || (w.length > 1 ? 210 : 205)} />]),
+  ['p3-receipt', 800, 1380, () => <Receipt items={P3_ITEMS} />],
+  ['p3-photo', 1200, 780, () => <AbsoluteFill style={{ background: '#FDFCF8', padding: 40 }}><Photo file="app-recipe-bacon-wrapped-chicken.jpg" h={700} /></AbsoluteFill>],
+  ['p3-tape', 1640, 156, Tape],
+];
+registerRoot(() => <>{All.map(([id, w, h, comp]) => <Composition key={id} id={id} component={comp} width={w} height={h} fps={24} durationInFrames={1} />)}</>);
