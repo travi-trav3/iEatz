@@ -1,4 +1,4 @@
-// "The groceries have been here since noon." 13.25 seconds at 24 fps. Picture: blender/p3_since_noon.py.
+// "You bought groceries at noon." 13.8 seconds at 24 fps. Picture: blender/p3_since_noon.py.
 // Structure: one locked-off time-lapse. Nothing on the counter moves, the sun does. In the dark a cabinet
 // light clicks on and lands on the receipt. The dinner stands in that light. Label tape signs off.
 import React from 'react';
@@ -24,9 +24,9 @@ export const SinceNoon = () => {
   const f = useCurrentFrame();
   return (
     <Plate film="p3" src={source(f)} frame={f} grain={0.12} vignette={0.25}>
-      <Line f={f} at={0} out={48} color={C.white} style={glow}>The groceries have<br />been here <span style={{ fontStyle: 'italic', color: '#FFE08A' }}>since noon.</span></Line>
-      <Line f={f} at={56} out={126} color={C.white} style={glow}>Only the cold stuff<br />made it to the fridge.</Line>
-      <Line f={f} at={CLICK + 5} out={PRINT - 9} color={C.ink}>Scan the receipt.<br /><span style={{ fontStyle: 'italic', color: C.greenDark }}>iEatz writes dinner.</span></Line>
+      <Line f={f} at={0} out={62} color={C.white} style={glow}>You bought groceries<br /><span style={{ fontStyle: 'italic', color: '#FFE08A' }}>at noon.</span></Line>
+      <Line f={f} at={84} out={CLICK - 7} color={C.white} style={glow}>You still don’t know<br /><span style={{ fontStyle: 'italic', color: '#FFE08A' }}>what’s for dinner.</span></Line>
+      <Line f={f} at={CLICK + 5} out={PRINT - 9} color={C.ink}>Scan the receipt.<br /><span style={{ fontStyle: 'italic', color: C.greenDark }}>iEatz writes the recipe.</span></Line>
       <Line f={f} at={PRINT} color={C.ink} size={80} style={{ top: 252 }}>
         Bacon-Wrapped Chicken with<br />Spinach & Tomato Salad
         <div style={{ fontFamily: F.sans, fontWeight: 600, fontSize: 50, lineHeight: 1.1, letterSpacing: 0, color: C.greenDark, marginTop: 10 }}>30 min · about 420 cal</div>

@@ -35,8 +35,8 @@ My pick to post first is P3. The clock and the changing light explain it in a se
 - A reviewer said seven notes by Wednesday is too many. I kept seven, one for each dinner.
 
 **P3**
-- Chicken and bacon out since noon invites "don't eat that". So I added "Only the cold stuff made it to the fridge." Two reviewers still want it sooner than 2.3 seconds. The headline needs that time to be read.
-- Added a running clock, noon to 7:45 pm, and "Scan the receipt. iEatz writes dinner."
+- Copy rewritten after Travis reviewed it. The "cold stuff" line made the story less clear, so it is gone. It now reads: "You bought groceries at noon." / "You still don't know what's for dinner." / "Scan the receipt. iEatz writes the recipe." The picture did not change.
+- Added a running clock, noon to 7:45 pm.
 - The dinner print stands against a bag instead of lying flat, so it can be read. The dish name and numbers are set as type.
 - The window is out of frame. You see only its light. The label tape appears once the lamp is on.
 - Reviewers doubted 30 minutes for bacon-wrapped chicken. It is what the app's card says, so it stays. Expect a comment.

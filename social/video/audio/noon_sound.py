@@ -1,4 +1,4 @@
-# Sound for "The groceries have been here since noon." Usage: python noon_sound.py <out.wav>
+# Sound for "You bought groceries at noon." Usage: python noon_sound.py <out.wav>
 # The idea: the room tells the time. A bright room and a tick that slows as the light goes warm, then only
 # the fridge. The cabinet light's click is the loudest thing in the film, and the tune starts on it.
 import sys
