@@ -91,6 +91,16 @@ In the Claude Desktop app: Scheduled tasks, new task.
 A run the Mac sleeps through is skipped. On waking, the app runs the latest missed one, which can
 mean a render starting in the daytime.
 
+## Setup status (Dec 30 2026)
+
+- **Stage 1 exists.** Cloud scheduled task "iEatz video concepts" (`trig_01XZ2698VB9Zr4bERNHEaexw`),
+  Mondays and Thursdays 8:41 AM Pacific, a new session each time, on Fable 5.2. First run Dec 31.
+  It was created without the repository and without Slack. Travis adds both on the task's page:
+  https://claude.ai/code/routines/trig_01XZ2698VB9Zr4bERNHEaexw. Until then the run tries to
+  attach the repository itself, and its notice is the push notification, not a Slack DM.
+- **Stage 2 does not exist yet.** Only Travis can create the Desktop task above.
+- `night-run.sh` has passed a syntax check and a dry run in the cloud. It has never run on the Mac.
+
 ## What only a person can supply
 
 The app's real content is the limit on variety. Every two weeks, ten minutes of screen recording
