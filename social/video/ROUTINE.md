@@ -26,11 +26,14 @@ You are designing tonight's three films. Nobody renders anything in this stage.
    `Status:`. Ids are `C1` to `C5`. Rank 1 is the one you would build first.
 3. Obey the coverage limits below. Say at the top of the file, in three lines, what this batch
    covers that the last eight films did not.
-4. Commit and push. Then send one message to Travis's own Slack DM (`U0B25658MC0`, never a
-   channel): the five hooks, one line each, your top three, and how to answer. He answers by
-   replying in your session ("keep C1 C3 C4", "kill C2", or a note), or by filling in `Status:`
-   in the file. When he replies in your session, write his words into the file and push.
-5. Reply with the cards and stop. Do not render, do not write to Buffer.
+4. Commit and push.
+5. Your last reply is the notice: Travis gets it as a Claude notification on his phone. So keep
+   it short and make it stand alone: the five hooks, one line each, your top three, how to answer,
+   and that the top three run at 10 PM if he has not answered by 9 PM. He answers by replying in
+   your session ("keep C1 C3 C4", "kill C2", or a note), or by filling in `Status:` in the file.
+   When he replies in your session, write his words into the file and push.
+6. Stop. Do not render, do not write to Buffer, and do not use Slack: a message to his own DM
+   never shows as unread, so he would not see it (his words, Dec 30).
 
 ### Coverage limits
 
@@ -69,10 +72,10 @@ The scheduled Desktop session is a runner. It does no creative work.
    a suggested slot, and add the rows to `social/manifest/animated-shorts.json`. Drafts only.
    Travis schedules. If the Buffer connector is not available, say so in the report and leave the
    files: any cloud session can draft them.
-4. Write `NIGHT-REPORT.md` (state first, then decisions, then what was not checked), commit, push,
-   and send Travis one Slack DM with the three hooks and what finished.
+4. Write `NIGHT-REPORT.md` (state first, then decisions, then what was not checked), commit and
+   push. End with a short reply that says what finished and what did not. That reply is the notice.
 
-Rules for the night: never post to a Slack channel, never touch `main`, never schedule a post.
+Rules for the night: no Slack at all, never touch `main`, never schedule a post.
 Every film needs the AI-generated label when it is scheduled: say so in the report.
 
 ## The Desktop scheduled task (Travis creates this once)
@@ -85,7 +88,7 @@ In the Claude Desktop app: Scheduled tasks, new task.
 - **Schedule:** custom, `0 22 * * 1,4` (10 PM Monday and Thursday, local time)
 - **Prompt:** `Pull the add-food-photography branch. Read social/video/ROUTINE.md and do Stage 2, the night run. I am asleep: do not ask me anything.`
 - **Permissions:** a mode that will not stop to ask. The runner needs to run shell commands, git
-  and the Buffer and Slack connectors without a prompt.
+  and the Buffer connector without a prompt.
 - In the app's settings turn on **Keep computer awake**. Leave the lid open and the Mac plugged in.
 
 A run the Mac sleeps through is skipped. On waking, the app runs the latest missed one, which can
@@ -95,9 +98,9 @@ mean a render starting in the daytime.
 
 - **Stage 1 exists.** Cloud scheduled task "iEatz video concepts" (`trig_01XZ2698VB9Zr4bERNHEaexw`),
   Mondays and Thursdays 8:41 AM Pacific, a new session each time, on Fable 5.2. First run Dec 31.
-  It was created without the repository and without Slack. Travis adds both on the task's page:
-  https://claude.ai/code/routines/trig_01XZ2698VB9Zr4bERNHEaexw. Until then the run tries to
-  attach the repository itself, and its notice is the push notification, not a Slack DM.
+  Travis added the repository on Dec 30. Its notice is the Claude phone notification. Slack was
+  dropped the same day. The task's page lists every run:
+  https://claude.ai/code/routines/trig_01XZ2698VB9Zr4bERNHEaexw
 - **Stage 2 does not exist yet.** Only Travis can create the Desktop task above.
 - `night-run.sh` has passed a syntax check and a dry run in the cloud. It has never run on the Mac.
 
