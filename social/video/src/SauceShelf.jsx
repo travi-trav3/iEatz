@@ -17,8 +17,8 @@ const source = (f) => (f <= 138 ? f : f < BACK ? 138 : Math.min(215, f - EXTRA))
 
 export const SauceShelf = () => {
   const f = useCurrentFrame();
-  const n = JARS.filter((j) => f >= j - 4).length;
-  const pop = n ? ramp(f, JARS[n - 1] - 4, JARS[n - 1] + 1) : 0;
+  const n = Math.max(1, JARS.filter((j) => f >= j - 4).length);           // the count is already on 1 at frame 0
+  const pop = n > 1 ? ramp(f, JARS[n - 1] - 4, JARS[n - 1] + 1) : 1;
   const hookOut = ramp(f, ASK - 9, ASK - 2, easeIn);
   const ask = ramp(f, ASK, ASK + 9), askOut = ramp(f, BACK - 5, BACK, easeIn);
   const typed = TYPED.slice(0, Math.max(0, Math.floor((f - TYPE) * 1.15)));
@@ -37,7 +37,7 @@ export const SauceShelf = () => {
       )}
       {f >= ASK && f < BACK && (
         <div style={{ position: 'absolute', left: 72, top: 262, opacity: ask * (1 - askOut), transform: `translateY(${(1 - ask) * 26}px)` }}>
-          <div style={{ fontFamily: F.serif, fontSize: 112, lineHeight: 0.96, letterSpacing: '-0.015em', color: C.ink, whiteSpace: 'nowrap' }}>Type what’s behind<br />the jars <span style={{ fontStyle: 'italic', color: C.greenDark }}>into iEatz.</span></div>
+          <div style={{ fontFamily: F.serif, fontSize: 112, lineHeight: 0.96, letterSpacing: '-0.015em', color: C.ink, whiteSpace: 'nowrap' }}>Type what’s past<br />the jars <span style={{ fontStyle: 'italic', color: C.greenDark }}>into iEatz.</span></div>
           <div style={{ marginTop: 32, fontFamily: F.sans, fontWeight: 600, fontSize: 58, lineHeight: 1.18, color: C.ink, whiteSpace: 'pre' }}>{typed}{f >= TYPE - 6 && <span style={{ display: 'inline-block', width: 5, height: 56, background: C.green, marginLeft: 5, verticalAlign: '-10px', opacity: typed.length < TYPED.length || Math.floor(f / 7) % 2 ? 1 : 0 }} />}</div>
         </div>
       )}

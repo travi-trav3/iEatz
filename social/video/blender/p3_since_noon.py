@@ -33,6 +33,9 @@ for j in range(12):
     for i in range(-10, 11):
         t = box('tile', (0.1265, 0.010, 0.0605), (i * 0.13 + (0.065 if j % 2 else 0), 0.647 + random.uniform(-0.0008, 0.0008), 0.032 + j * 0.064), random.choice(glaze), 0.0016)
         t.rotation_euler = (random.gauss(0, 0.006), 0, random.gauss(0, 0.0035))
+        c_ = Vector((i * 0.13 + (0.065 if j % 2 else 0), 0.647, 0.032 + j * 0.064))
+        if t.location.length < 1e-6:                      # turn about its own middle, or it sinks into the grout
+            t.location = c_ - t.rotation_euler.to_matrix() @ c_
 box('upper cabinet', (2.6, 0.60, 0.6), (0, 0.36, 0.925), paint, 0.004)
 box('light rail', (2.6, 0.018, 0.035), (0, 0.068, 0.610), paint, 0.002)
 box('fixture', (0.50, 0.030, 0.012), (0.02, 0.115, 0.619), mat('fixture', (0.6, 0.6, 0.58), 0.4), 0.003)
@@ -86,11 +89,11 @@ front = bag((0.118, 0.300, 0.0), math.radians(-7), 0.225, 0.130, 0.300, 8)
 # what the receipt says is in them: bread, olive oil
 crust = bumpy(mottled(mat('crust', (0.5, 0.26, 0.09), 0.6), (0.36, 0.165, 0.05), (0.62, 0.37, 0.155), 38), 'ShaderNodeTexNoise', 70, 0.5, 0.002)
 flourcut = bumpy(mat('cut', (0.74, 0.55, 0.33), 0.8), 'ShaderNodeTexNoise', 90, 0.5, 0.002)
-g = group((-0.155, 0.405, 0.178), (math.radians(6), math.radians(-9), 0.5))
+g = group((-0.155, 0.405, 0.223), (math.radians(6), math.radians(-9), 0.5))
 lathe('baguette', [(0.034 * min(1, math.sin(math.pi * min(0.5, (1 - k / 60) * 1.9)) ** 0.6) if k < 60 else 0, -0.2 + 0.40 * k / 60) for k in range(61)], crust, g, 64, lambda p, a: Vector((p.x * (1 + 0.05 * noise.noise(p * 24)), p.y * (1 + 0.05 * noise.noise(p * 24)), p.z)), None)
-for z in (0.045, 0.105, 0.155):
+for z in (0.045, 0.120):
     c = lathe('slash', [(0.010 * math.sin(math.pi * k / 20) if 0 < k < 20 else 0, -0.034 + 0.068 * k / 20) for k in range(21)], flourcut, g, 24, None, None)
-    c.location, c.rotation_euler = (-0.006, -0.0285 if z < 0.15 else -0.024, z), (0, 0.55, 0)
+    c.location, c.rotation_euler = (-0.006, -0.0240, z), (0, 0.30, 0)
 g = group((-0.070, 0.400, 0.110), (0, math.radians(4), 0))
 oil = mat('oil', (0.55, 0.50, 0.06), 0.0, **{'Transmission Weight': 1.0, 'IOR': 1.47})
 lathe('oil bottle', [(0, 0), (0.030, 0), (0.030, 0.165), (0.026, 0.180), (0.0125, 0.200), (0.0115, 0.250), (0, 0.250)], oil, g, 64, sharp=60)
@@ -184,8 +187,8 @@ def pose(f):
     bgnode.inputs['Strength'].default_value = lv
     # the switch: on, a blink, on
     on = 0 if f < CLICK else {0: 0.75, 1: 0.12, 2: 0.55}.get(f - CLICK, 1.0)
-    strip.data.energy, sp.energy, bounce.data.energy = 3.2 * on, 7.0 * on, 2.2 * on
-    scene.view_settings.exposure = 0.25 + 0.45 * smooth((n - 0.7) / 0.3) if f < CLICK else 0.35
+    strip.data.energy, sp.energy, bounce.data.energy = 3.2 * on, 7.0 * on, 5.0 * on
+    scene.view_settings.exposure = 0.25 + 0.45 * smooth((n - 0.7) / 0.3) if f < CLICK else 0.50
     k = smooth((f - (PRINT - 9)) / 9)
     pg.location = (-0.108 - 0.42 * (1 - k), 0.128, 0.0); pg.rotation_euler = (math.radians(-17 + 9 * (1 - k)), 0, math.radians(3 + 14 * (1 - k)))
     ph.hide_render = f <= PRINT - 9

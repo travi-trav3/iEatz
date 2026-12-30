@@ -38,7 +38,7 @@ const P1Card = () => (
 const DAYS = [['Mon', 'salmon + rice'], ['Tue', 'stir fry'], ['Wed', 'turkey chili'], ['Thu', 'fish tacos'], ['Fri', 'homemade pizza'], ['Sat', 'roast chicken'], ['Sun', 'big soup']];
 const Planner = () => (
   <AbsoluteFill style={{ background: '#FBF9F2', padding: '100px 56px 50px' }}>
-    <div style={{ fontFamily: F.serif, fontSize: 118, lineHeight: 1, color: C.greenDark }}>This week's dinners</div>
+    <div style={{ fontFamily: F.serif, fontSize: 118, lineHeight: 1, color: C.greenDark }}>This week’s dinners</div>
     <div style={{ borderTop: `7px solid ${C.greenDark}`, marginTop: 24 }} />
     {DAYS.map(([d, t], i) => (
       <div key={d} style={{ display: 'flex', alignItems: 'center', height: 148, borderBottom: '3px solid #B9C2B8' }}>
@@ -58,7 +58,7 @@ const Receipt = ({ items }) => {
       <div style={{ borderTop: '5px dashed #9AA09B', margin: '34px 0 24px' }} />
       {items.map(([n, q]) => <div key={n} style={{ display: 'flex', justifyContent: 'space-between', fontSize: 54, lineHeight: '86px', whiteSpace: 'nowrap' }}><span>{n}</span><span>{q}</span></div>)}
       <div style={{ borderTop: '5px dashed #9AA09B', margin: '24px 0 24px' }} />
-      <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 54 }}><span>ITEMS</span><span>{items.length}</span></div>
+      <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 54 }}><span>ITEMS</span><span>{items.reduce((n, i) => n + Number(i[1]), 0)}</span></div>
       <svg width="700" height="120" style={{ margin: '44px auto 0', display: 'block' }}>{Array.from({ length: 58 }, (_, i) => { const w = 4 + Math.floor(r() * 4) * 4; const x = bx; bx += w + 3; return i % 2 || x > 690 ? null : <rect key={i} x={x} y="0" width={w} height="120" fill={INK} />; })}</svg>
     </AbsoluteFill>
   );
@@ -96,7 +96,7 @@ const DinnerSheet = () => (
       </div>
     ))}
     <div style={{ position: 'absolute', left: 50, right: 50, bottom: 34, borderTop: `6px solid ${C.green}`, paddingTop: 22 }}>
-      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}><Brand size={54} bg="#FDFCF8" /><span style={{ fontFamily: F.sans, fontWeight: 600, fontSize: 45, color: GREY }}>Calories are estimates.</span></div>
+      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}><Brand size={54} bg="#FDFCF8" /><span style={{ fontFamily: F.sans, fontWeight: 600, fontSize: 52, color: '#3A403C' }}>Calories are estimates.</span></div>
       <div style={{ fontFamily: F.sans, fontWeight: 600, fontSize: 45, color: INK, marginTop: 14 }}>Scan a receipt. Free on iOS and Android.</div>
     </div>
   </AbsoluteFill>

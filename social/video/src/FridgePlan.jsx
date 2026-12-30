@@ -15,9 +15,11 @@ const source = (f) => { for (const [a, b] of HOLDS) if (f >= a && f < b) return 
 export const FridgePlan = () => {
   const f = useCurrentFrame();
   const o = { extrapolateRight: 'clamp', easing: Easing.inOut(Easing.sin) };
-  const z = interpolate(f, [0, 122, 206, FP_TOTAL], [1, 1.09, 1.27, 1.335], { extrapolateRight: 'clamp' });
-  const cy = interpolate(f, [0, 122, 206, FP_TOTAL], [960, 960, 985, 990], o), cx = interpolate(f, [0, 130, 206, FP_TOTAL], [540, 540, 522, 512], o);
-  const shift = { x: cx * (1 - z) + (540 - cx), y: cy * (1 - z) + (935 - cy) * ramp(f, 122, 214, Easing.inOut(Easing.sin)) };
+  const K = [0, 122, 188, 214, FP_TOTAL];                 // the whole receipt stays in view until the sheet arrives
+  const z = interpolate(f, K, [1.06, 1.1, 1.12, 1.27, 1.335], o);
+  // the first push grows from the top edge, so the paper slides away from the headline and never under it
+  const sy = interpolate(f, K, [0, 0, -90, -316, -387], o), cx = interpolate(f, K, [540, 540, 540, 522, 512], o);
+  const shift = { x: cx * (1 - z) + (540 - cx), y: sy };
   const out = ramp(f, DROP - 1, DROP + 6, easeIn);
   const say = ramp(f, SAY, SAY + 9), scan = ramp(f, SAY + 17, SAY + 26), sayOut = ramp(f, 190, 196, easeIn);
   const big = { fontFamily: F.serif, letterSpacing: '-0.015em', color: C.paper, whiteSpace: 'nowrap', textShadow: '0 2px 26px rgba(8,22,26,0.45)' };
