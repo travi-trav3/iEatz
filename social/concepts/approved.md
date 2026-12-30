@@ -27,6 +27,8 @@ liked it", and reach is separate from both. Add a line whenever he schedules a d
 
 - **Sound made in code for the spinach short** (Dec 29). A plucked tune plus effects, every cue placed from the film's frame numbers: door thunks on the cuts, the tune stopping on Jan 9 for a fly, a receipt printer, a pop per recipe. Travis: "the sound is great! nice work. its sync'd up perfectly and thoughtfully done, i think tiktok will like that." What to repeat: sound that follows the story beat by beat, built with the picture, not a track laid over it.
 
+- **Three animated shorts on three different structures** (an2 receipt, an3 chicken, an4 doorbell, Dec 29). After he rejected the storyboards for all following one pattern, each film was rebuilt with its own structure, its own way of counting, its own way of showing the app's answer and its own sign-off. Asked whether they now felt different enough from each other: "Different enough". What to repeat: write each film's structure in one line before building, and make sure no two lines match (F-035).
+
 ## Sent or scheduled by him, no comment
 
 - The $12.59 beef pin (dw09, Dec 9), a frame from the bin reel.
