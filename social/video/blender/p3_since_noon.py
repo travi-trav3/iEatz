@@ -89,9 +89,9 @@ front = bag((0.118, 0.300, 0.0), math.radians(-7), 0.225, 0.130, 0.300, 8)
 # what the receipt says is in them: bread, olive oil
 crust = bumpy(mottled(mat('crust', (0.5, 0.26, 0.09), 0.6), (0.36, 0.165, 0.05), (0.62, 0.37, 0.155), 38), 'ShaderNodeTexNoise', 70, 0.5, 0.002)
 flourcut = bumpy(mat('cut', (0.74, 0.55, 0.33), 0.8), 'ShaderNodeTexNoise', 90, 0.5, 0.002)
-g = group((-0.155, 0.405, 0.223), (math.radians(6), math.radians(-9), 0.5))
+g = group((-0.155, 0.405, 0.200), (math.radians(6), math.radians(-9), 0.5))
 lathe('baguette', [(0.034 * min(1, math.sin(math.pi * min(0.5, (1 - k / 60) * 1.9)) ** 0.6) if k < 60 else 0, -0.2 + 0.40 * k / 60) for k in range(61)], crust, g, 64, lambda p, a: Vector((p.x * (1 + 0.05 * noise.noise(p * 24)), p.y * (1 + 0.05 * noise.noise(p * 24)), p.z)), None)
-for z in (0.045, 0.120):
+for z in (0.045,):                                          # one near the bag's mouth read as a shard of white
     c = lathe('slash', [(0.010 * math.sin(math.pi * k / 20) if 0 < k < 20 else 0, -0.034 + 0.068 * k / 20) for k in range(21)], flourcut, g, 24, None, None)
     c.location, c.rotation_euler = (-0.006, -0.0240, z), (0, 0.30, 0)
 g = group((-0.070, 0.400, 0.110), (0, math.radians(4), 0))
@@ -131,7 +131,7 @@ rc.parent = front; rc.location = (0.012, -0.065 - 0.003, 0); rc.rotation_euler =
 # ---- the print, stood against the back bag ----
 PW = 0.262; PH = PW * 780 / 1200
 pg = group((-0.108, 0.128, 0.0), (math.radians(-17), 0, math.radians(3)))
-ph = sheet('dinner print', PW, PH, picture('p3 photo', 'p3-photo.png', 0.36, 0.25), pg, lambda u, v: 0.004 * (2 * u - 1) ** 2, thick=0.0006)
+ph = sheet('dinner print', PW, PH, picture('p3 photo', 'p3-photo.png', 0.62), pg, lambda u, v: 0.004 * (2 * u - 1) ** 2, thick=0.0006)
 ph.location = (0, 0, PH / 2 + 0.001)
 # ---- the sign-off: label tape on the edge of the worktop. It is only there once the light is on ----
 tape = sheet('tape', 0.400, 0.0380, picture('tape', 'p3-tape.png', 0.4, 0.2), group((-0.006, -0.0006, -0.0205), (0, math.radians(0.8), 0)), lambda u, v: 0.0003, thick=0.0002)

@@ -30,10 +30,15 @@ def curl(a, side=1.0):
     return lambda u, v: 0.0006 + a * (max(0, 0.62 - v) ** 2 * 1.6 + side * max(0, (u - 0.55)) ** 2 * (1 - v) * 1.5)
 
 
+# falling: how far each layer fans out from the one behind it, and how far the notes tip (the plan stays nearly flat behind them) and turn
+OUT, TIP, TURN = [float(v) for v in os.environ.get('BK_FAN', '0.045,20,0.1').split(',')]
+
+
 class Paper:
     """A sheet with its magnet, hanging from its top edge at (x, z) on the door."""
     def __init__(self, file, w, h, x, z, layer, tilt, a, mcol, key, coat=0.0):
-        self.x, self.z, self.y, self.tilt, self.h, self.w = x, z, -0.0042 * layer, math.radians(tilt), h, w
+        self.x, self.z, self.y, self.tilt, self.h, self.w = x, z, -0.0047 * layer, math.radians(tilt), h, w
+        self.layer = layer
         self.root = group((x, self.y, z), (0, self.tilt, 0))
         self.s = sheet(file, w, h, picture(file, file + '.png', 0.62, coat), self.root, curl(a, 1 if key % 2 else 0.2))
         self.s.location = (0, 0, -h / 2 + 0.012)
@@ -54,24 +59,24 @@ class Paper:
         """t in seconds after letting go: paper falls with drag and slips from side to side."""
         if t <= 0:
             return self.at_rest()
-        vt = 1.55 + 0.35 * self.r[2]
+        vt = 1.55                                       # all at one speed: tipped sheets cut through each other when one overtakes
         tau = vt / 9.81
         d = vt * (t - tau * (1 - math.exp(-t / tau)))
         sway = math.sin(t * (7.5 + 2 * self.r[3]) + self.r[4]) - math.sin(self.r[4])
-        self.root.location = (self.x + 0.045 * sway * min(1, t * 4) + 0.08 * self.r[5] * t, self.y - 0.02 - 0.16 * t * (1 + 0.5 * self.r[6]) - 0.004 * abs(sway), self.z - d)
-        self.root.rotation_euler = (math.radians(-65) * min(1.2, t * 2.2) * (0.7 + 0.4 * self.r[7]), self.tilt + 0.55 * sway * min(1, t * 3), 0.5 * self.r[5] * t * 2)
+        self.root.location = (self.x + 0.045 * sway * min(1, t * 4) + 0.08 * self.r[5] * t, self.y - 0.012 * min(1, t * 12) - self.layer * OUT * min(1, t * 7) - 0.16 * t, self.z - d)
+        self.root.rotation_euler = (math.radians(-TIP if self.layer else -4) * min(1, t * 2.6), self.tilt + 0.55 * sway * min(1, t * 3), TURN * self.r[5] * t)
 
 
 RED, YEL, BLK, WHT, GRN = (0.60, 0.04, 0.02), (0.82, 0.55, 0.06), (0.02, 0.02, 0.022), (0.85, 0.85, 0.82), (0.05, 0.30, 0.10)
 plan = Paper('p2-planner', 0.285, 0.3254, -0.0825, 0.160, 0, -0.8, 0.006, RED, 1)
 receipt = Paper('p2-receipt', 0.130, 0.2665, 0.146, 0.160, 0, 1.4, 0.007, GRN, 3)
 N = 0.120
-notes = [Paper(f, w, h, x, z, k + 1, tilt, 0.0075, col, 10 + k) for k, (f, w, h, x, z, tilt, col) in enumerate([
+notes = [Paper(f, w, h, x, z, k + 1, tilt, 0.0045, col, 10 + k) for k, (f, w, h, x, z, tilt, col) in enumerate([
     ('p2-note-pizza', N, N, -0.160, 0.112, -6, BLK),
     ('p2-note-cereal', N, N, 0.002, 0.104, 7, RED),
     ('p2-note-leftovers', N, N, -0.080, 0.075, 3, WHT),
     ('p2-note-toast', N, N, -0.166, 0.004, 8, YEL),
-    ('p2-note-tired', N, N, 0.010, -0.018, -5, BLK),
+    ('p2-note-tired', N, N, 0.020, -0.018, -5, BLK),
     ('p2-note-eggs', N, N, -0.150, -0.076, -7, RED),
     ('p2-menu', 0.128, 0.1707, -0.056, -0.022, 4, WHT)])]
 new = Paper('p2-sheet', 0.297, 0.4604, -0.018, 0.210, 3, -0.7, 0.006, RED, 5)
@@ -138,4 +143,15 @@ def pose(f):
     new.m.hide_render = f <= SHEET - 4
 
 
+# BK_CHECK=110,122:151 lists every pair of papers or magnets that cut into each other on those frames, and renders nothing
+if os.environ.get('BK_CHECK'):
+    from mathutils.bvhtree import BVHTree
+    for f in frame_list(os.environ['BK_CHECK']):
+        pose(f); dg = bpy.context.evaluated_depsgraph_get(); trees = []
+        for p in [plan, receipt] + notes:
+            for o in (p.s, p.m):
+                e = o.evaluated_get(dg); me = e.to_mesh()
+                trees.append((p, o.name, BVHTree.FromPolygons([e.matrix_world @ v.co for v in me.vertices], [q.vertices[:] for q in me.polygons])))
+        print('CHECK', f, [(a[1], b[1]) for i, a in enumerate(trees) for b in trees[i + 1:] if a[0] is not b[0] and a[2].overlap(b[2])])
+    sys.stdout.flush(); os._exit(0)
 run(pose)

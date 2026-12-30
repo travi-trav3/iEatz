@@ -35,7 +35,7 @@ const P1Card = () => (
   </AbsoluteFill>
 );
 
-const DAYS = [['Mon', 'salmon + rice'], ['Tue', 'stir fry'], ['Wed', 'turkey chili'], ['Thu', 'fish tacos'], ['Fri', 'homemade pizza'], ['Sat', 'roast chicken'], ['Sun', 'big soup']];
+const DAYS = [['Mon', 'chicken soup'], ['Tue', 'quinoa bowls'], ['Wed', 'lemon chicken'], ['Thu', 'pepper stir fry'], ['Fri', 'homemade pizza'], ['Sat', 'chicken kebabs'], ['Sun', 'potato soup']];
 const Planner = () => (
   <AbsoluteFill style={{ background: '#FBF9F2', padding: '100px 56px 50px' }}>
     <div style={{ fontFamily: F.serif, fontSize: 118, lineHeight: 1, color: C.greenDark }}>This week’s dinners</div>

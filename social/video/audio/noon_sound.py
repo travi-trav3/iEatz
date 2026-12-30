@@ -6,7 +6,7 @@ import kit
 from kit import *
 
 kit.FPS = 24
-SUNSET, DARK, CLICK, PRINT, T = 132, 146, 172, 224, 13.25
+SUNSET, DARK, CLICK, PRINT, T = 132, 146, 172, 237, 331 / 24
 m = Mix(T)
 t = np.arange(m.n) / SR
 ease = lambda a, b: np.clip((t - a / 24) / ((b - a) / 24), 0, 1)

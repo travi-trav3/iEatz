@@ -6,7 +6,7 @@ import kit
 from kit import *
 
 kit.FPS = 24
-NOTES, DROP, SHEET, T = [28, 46, 61, 73, 83, 90, 95], 122, 206, 13.5
+NOTES, DROP, SHEET, T = [15, 46, 61, 73, 83, 90, 95], 122, 206, 13.5
 m = Mix(T)
 
 

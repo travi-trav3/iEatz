@@ -7,21 +7,22 @@ import { C, F, ramp, easeIn } from './kit.jsx';
 import { Plate } from './photoreal.jsx';
 
 export const FP_TOTAL = 324;
-export const NOTES = [28, 46, 61, 73, 83, 90, 95], DROP = 122, SAY = 152, SHEET = 206;
+export const NOTES = [28, 46, 61, 73, 83, 90, 95], DROP = 122, SAY = 146, SHEET = 206;
 // where nothing moves, one frame is held
+const EARLY = 13;                       // the first note lands this much sooner than it was animated
 const HOLDS = [[0, 24], ...NOTES.map((n, i) => [n + 1, (NOTES[i + 1] || DROP + 4) - 4]), [150, 191], [208, FP_TOTAL]];
-const source = (f) => { for (const [a, b] of HOLDS) if (f >= a && f < b) return a; return f; };
+const source = (f0) => { const f = f0 < 24 - EARLY ? 0 : f0 < 30 - EARLY ? f0 + EARLY : f0 < 30 ? 29 : f0; for (const [a, b] of HOLDS) if (f >= a && f < b) return a; return f; };
 
 export const FridgePlan = () => {
   const f = useCurrentFrame();
   const o = { extrapolateRight: 'clamp', easing: Easing.inOut(Easing.sin) };
-  const K = [0, 122, 188, 214, FP_TOTAL];                 // the whole receipt stays in view until the sheet arrives
-  const z = interpolate(f, K, [1.06, 1.1, 1.12, 1.27, 1.335], o);
-  // the first push grows from the top edge, so the paper slides away from the headline and never under it
-  const sy = interpolate(f, K, [0, 0, -90, -316, -387], o), cx = interpolate(f, K, [540, 540, 540, 522, 512], o);
-  const shift = { x: cx * (1 - z) + (540 - cx), y: sy };
+  // the first push grows from the top edge, so the paper slides away from the headline and never under it.
+  // Then in on the receipt, all of it in view, and back out as the sheet arrives.
+  const K = [0, 122, 160, 190, 212, FP_TOTAL];
+  const z = interpolate(f, K, [1.06, 1.1, 1.36, 1.4, 1.27, 1.335], o);
+  const shift = { x: interpolate(f, K, [-32, -54, -333, -373, -123, -143], o), y: interpolate(f, K, [0, 0, -300, -335, -316, -387], o) };
   const out = ramp(f, DROP - 1, DROP + 6, easeIn);
-  const say = ramp(f, SAY, SAY + 9), scan = ramp(f, SAY + 17, SAY + 26), sayOut = ramp(f, 190, 196, easeIn);
+  const say = ramp(f, SAY, SAY + 9), scan = ramp(f, SAY + 12, SAY + 20), sayOut = ramp(f, 190, 196, easeIn);
   const big = { fontFamily: F.serif, letterSpacing: '-0.015em', color: C.paper, whiteSpace: 'nowrap', textShadow: '0 2px 26px rgba(8,22,26,0.45)' };
   return (
     <Plate film="p2" src={source(f)} frame={f} scale={z} origin="0 0" shift={shift}>
