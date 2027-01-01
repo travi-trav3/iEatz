@@ -10,6 +10,13 @@ DRY=0; FILE_ARGS=()
 while [ $# -gt 0 ]; do case "$1" in --dry-run) DRY=1;; --file) FILE_ARGS=(--file "$2"); shift;; esac; shift; done
 MODEL=${RENDER_MODEL:-opus}; LIMIT=$(( ${FILM_MINUTES:-170} * 60 )); MODE=${PERMISSION_MODE:-auto}
 DATE=$(TZ=America/Los_Angeles date +%F)
+MISSING=""
+for tool in claude node git caffeinate; do command -v "$tool" >/dev/null 2>&1 || MISSING="$MISSING $tool"; done
+[ -x "${BLENDER_PY:-$HOME/.venvs/blender/bin/python}" ] || MISSING="$MISSING blender-python"
+if [ -n "$MISSING" ]; then
+  echo "preflight: not found on this machine:$MISSING"
+  [ "$DRY" = 1 ] || { echo "stopping before any film starts"; exit 1; }
+fi
 PICK=$(node social/video/pick-cards.js "${FILE_ARGS[@]}") || { echo "$PICK"; exit 1; }
 CARD_FILE=$(node -e 'console.log(JSON.parse(process.argv[1]).file)' "$PICK")
 IDS=$(node social/video/pick-cards.js "${FILE_ARGS[@]}" --ids)

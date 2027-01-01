@@ -98,15 +98,17 @@ In the Claude Desktop app: Scheduled tasks, new task.
 A run the Mac sleeps through is skipped. On waking, the app runs the latest missed one, which can
 mean a render starting in the daytime.
 
-## Setup status (Dec 30 2026)
+## Setup status (Dec 31 2026)
 
-- **Stage 1 exists.** Cloud scheduled task "iEatz video concepts" (`trig_01XZ2698VB9Zr4bERNHEaexw`),
-  Mondays and Thursdays 8:41 AM Pacific, a new session each time, on Fable 5.2. First run Dec 31.
-  Travis added the repository on Dec 30. Its notice is the Claude phone notification. Slack was
-  dropped the same day. The task's page lists every run:
-  https://claude.ai/code/routines/trig_01XZ2698VB9Zr4bERNHEaexw
-- **Stage 2 does not exist yet.** Only Travis can create the Desktop task above.
-- `night-run.sh` has passed a syntax check and a dry run in the cloud. It has never run on the Mac.
+- **Stage 1 works.** Cloud scheduled task "iEatz video concepts" (`trig_01XZ2698VB9Zr4bERNHEaexw`),
+  Mondays and Thursdays 8:41 AM Pacific, a new session each time, on Fable 5.2. The first run on
+  Dec 31 wrote five cards in four minutes and Travis kept C2, C3 and C5 the same day. The task's
+  page lists every run: https://claude.ai/code/routines/trig_01XZ2698VB9Zr4bERNHEaexw
+- **Stage 2 is created.** Travis made the Desktop task "iEatz night run" on Dec 31 (local folder,
+  only on this computer, `0 22 * * 1,4`). Its first run is Dec 31 at 10 PM.
+- `night-run.sh` has passed a syntax check and a dry run in the cloud. It has never run on the
+  Mac. It checks for `claude`, `node`, `git`, `caffeinate` and the Blender Python before any film
+  starts. To test without rendering: `social/video/night-run.sh --dry-run`.
 
 ## What only a person can supply
 
