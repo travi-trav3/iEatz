@@ -17,9 +17,9 @@ if [ -n "$MISSING" ]; then
   echo "preflight: not found on this machine:$MISSING"
   [ "$DRY" = 1 ] || { echo "stopping before any film starts"; exit 1; }
 fi
-PICK=$(node social/video/pick-cards.js "${FILE_ARGS[@]}") || { echo "$PICK"; exit 1; }
+PICK=$(node social/video/pick-cards.js ${FILE_ARGS[@]+"${FILE_ARGS[@]}"}) || { echo "$PICK"; exit 1; }
 CARD_FILE=$(node -e 'console.log(JSON.parse(process.argv[1]).file)' "$PICK")
-IDS=$(node social/video/pick-cards.js "${FILE_ARGS[@]}" --ids)
+IDS=$(node social/video/pick-cards.js ${FILE_ARGS[@]+"${FILE_ARGS[@]}"} --ids)
 mkdir -p social/video/out/night
 echo "night run $DATE: cards $IDS from $CARD_FILE, model $MODEL, ${FILM_MINUTES:-170} min a film"
 
