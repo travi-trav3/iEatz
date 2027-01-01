@@ -28,7 +28,9 @@ You are designing tonight's three films. Nobody renders anything in this stage.
    covers that the last eight films did not.
 4. Commit and push.
 5. Your last reply is the notice: Travis gets it as a Claude notification on his phone. So keep
-   it short and make it stand alone: the five hooks, one line each, your top three, how to answer,
+   it able to stand alone. For each card give the hook, what happens on screen, how the answer
+   appears and the main risk, in two or three short lines (Travis, Dec 31: "In the future I need
+   to know more about the concepts to choose"). Then your top three, how to answer,
    and that the top three run at 10 PM if he has not answered by 9 PM. He answers by replying in
    your session ("keep C1 C3 C4", "kill C2", or a note), or by filling in `Status:` in the file.
    When he replies in your session, write his words into the file and push.
@@ -43,6 +45,8 @@ You are designing tonight's three films. Nobody renders anything in this stage.
   must make that possible whichever three run.
 - **No structure repeated within the last eight films.** A structure is the shape of the film
   (a scroll down one receipt, a dolly along a shelf, a held time-lapse), not its topic.
+- **F-036 (Dec 31): dishes and food pictures may be made for the film, and no app screen or app
+  photo is used until the new app is recorded.** Read F-036 before the limits below.
 - **No recipe repeated within the last six films.** If the real recipes run out, say so at the
   top of the file. Do not invent one and do not reuse one quietly.
 - **At most one "good intentions fail" story per batch.** Six of the first seven films are that

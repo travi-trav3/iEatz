@@ -171,4 +171,19 @@ See `../concepts/approved.md`.
   one line per film saying what its structure is and check no two lines match. This applies to
   statics as well: a layout is a tool, a repeated story shape is a rut (F-024).
 
-_Add the next rule here as F-036._
+- **F-036 (Dec 31 2026)** Films are not tied to the app's pictures, recipes or screens. Travis, on
+  the video concepts: "That omelet image is terrible it looks like a fake plastic dog toy. Don't
+  confine yourself to app imagery/food photography or recipes. Make recipe cards up and create food
+  photography yourself. Don't relying app ui it's getting oberhauled soon". How we apply it
+  (Claude's reading, not Travis's words): a film may use a dish written for it and a food picture
+  made for it. Until the new app is recorded, no app screen and no app recipe photo goes in a film.
+  A made-up recipe card is the film's own graphic and never imitates an app screen. F-001 does not
+  move: what the film says the app does is still true, and a calorie or macro number is shown only
+  if worked out from the ingredients and labelled an estimate. This replaces "Real app screens
+  only" and the six-film recipe limit for films. Open question for Travis: whether it also covers
+  static posts and pins.
+- **Concept notices carry more (Dec 31 2026).** Travis: "In the future I need to know more about
+  the concepts to choose." The notice gives, for each card, the hook, what happens on screen, how
+  the app's answer appears and the main risk, in two or three short lines.
+
+_Add the next rule here as F-037._
