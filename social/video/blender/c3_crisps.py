@@ -102,10 +102,10 @@ def yogurt_dip(loc):
     yog = mat('yogurt', (0.90, 0.87, 0.80), 0.30, **{'Subsurface Weight': 0.4, 'Subsurface Scale': 0.005, 'Coat Weight': 0.25, 'Coat Roughness': 0.15})
     idx = np.arange(N * N).reshape(N, N); q = np.stack([idx[:-1, :-1], idx[:-1, 1:], idx[1:, 1:], idx[1:, :-1]], -1).reshape(-1, 4)
     # honey: a ribbon that thickens the surface, glossy amber
-    t = np.linspace(0, 1, 900); ta = 2 * math.pi * 2.3 * t + 0.6; ra = 0.0335 - 0.0295 * t ** 0.9 + 0.0016 * np.sin(ta * 1.7); hx, hy = ra * np.cos(ta), ra * np.sin(ta) * 0.94
+    t = np.linspace(0, 1, 900); hx = -0.031 + 0.062 * t + 0.0012 * np.sin(9 * t); hy = 0.027 * np.sin(2 * math.pi * 3.6 * t + 0.5) * np.sqrt(np.clip(1 - (hx / 0.0365) ** 2, 0, 1)) + 0.10 * hx
     d = np.full(X.shape, 1.0); w_ = np.zeros(X.shape)
     for i in range(0, 900, 3): di = np.hypot(X - hx[i], Y - hy[i]); m_ = di < d; d = np.where(m_, di, d); w_ = np.where(m_, 0.0017 + 0.0006 * math.sin(i * 0.021), w_)
-    pool = np.hypot(X + 0.002, Y - 0.003); d = np.minimum(d / w_, pool / 0.0055 + 0.10 * waves2(X, Y, 0.012, 8)); hm = np.sqrt(np.clip(1 - d ** 2, 0, 1))
+    d = d / w_; hm = np.sqrt(np.clip(1 - d ** 2, 0, 1))
     yo = npmesh('yogurt', np.stack([X, Y, Z], -1).reshape(-1, 3), q[(R.ravel() < 0.0450)[q].all(1)], yog); yo.location = loc
     honey = mat('honey', (0.78, 0.30, 0.025), 0.05, **{'Transmission Weight': 0.75, 'IOR': 1.48, 'Coat Weight': 0.5, 'Coat Roughness': 0.03, 'Subsurface Weight': 0.1})
     ho = npmesh('honey', np.stack([X, Y, np.where(d < 1, Z + 0.0014 * hm, Z - 0.0006)], -1).reshape(-1, 3), q[((d.ravel() < 1.10) & (R.ravel() < 0.0425))[q].all(1)], honey); ho.location = loc

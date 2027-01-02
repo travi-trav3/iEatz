@@ -124,8 +124,12 @@ dip_g.location.z = ground(DIPX, DIPY) - 0.001; e_ = 0.03; dip_g.rotation_euler =
 
 
 def seat_bowl(x, yaw):
-    z = lambda dx, dy: ground(x + dx, BY + dy); r = 0.042; sx, sy = (z(r, 0) - z(-r, 0)) / (2 * r), (z(0, r) - z(0, -r)) / (2 * r)
-    bowl_g.location = (x, BY, max(z(r * math.cos(a), r * math.sin(a)) - r * (sx * math.cos(a) + sy * math.sin(a)) for a in (0, 1.57, 3.14, 4.71)) - 0.007); bowl_g.rotation_euler = (math.atan(sy) * 0.9, -math.atan(sx) * 0.9, yaw)
+    """Set the bowl on the cushion: lean with the slope, then rest on the highest point it touches, pressed in a little."""
+    z = lambda dx, dy: ground(x + dx, BY + dy); r = 0.060; sx, sy = (z(r, 0) - z(-r, 0)) / (2 * r), (z(0, r) - z(0, -r)) / (2 * r)
+    bowl_g.rotation_euler = (math.atan(sy) * 0.6, -math.atan(sx) * 0.6, yaw); m = bowl_g.rotation_euler.to_matrix(); lift = -9
+    for r_, h in ((0, 0.004), (0.040, 0), (0.046, 0.006), (0.059, 0.015), (0.072, 0.024), (0.082, 0.037), (0.091, 0.050), (BR, 0.074)):
+        for k in range(24 if r_ else 1): p = m @ Vector((r_ * math.cos(k * 0.2618), r_ * math.sin(k * 0.2618), h)); lift = max(lift, z(p.x, p.y) - p.z)
+    bowl_g.location = (x, BY, lift - 0.004)
 
 
 # ---- the phone: no screen content, only light ----
