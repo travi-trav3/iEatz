@@ -45,6 +45,8 @@ Why it could miss: reads as a list of jokes with the app bolted on at slide 5
 - They could not have solved it without the app (F-025).
 - It is clear the dish was made: the raw ingredients and what they became. A reasonable viewer in
   scroll mode should not be likely to read it as store-bought (F-037).
+- Every component of a made-for-the-film recipe has at least 3 steps and 3 raw ingredients, spices
+  included (F-038). The card lists them, component by component.
 - The joke, if there is one, is about them, not about the product.
 - It is not a repeat of something in `approved.md` from the last four weeks (F-024).
 

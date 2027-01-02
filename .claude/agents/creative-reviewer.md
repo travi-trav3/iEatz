@@ -27,7 +27,9 @@ Answer in this order, briefly.
    a reasonable viewer likely think it was made from ingredients, or bought? Say what told you, and
    whether any recipe or ingredients stay up long enough to take in. Food that looks good enough to
    be store-bought is fine if it is clear it was made. If a viewer would likely read it as bought,
-   the verdict is `FIX`: say what would make the making clearer.
+   the verdict is `FIX`: say what would make the making clearer. Also say where you think the recipe
+   came from. If steps are shown, count the steps and raw ingredients for each part of the dish, and
+   flag any part with fewer than three of either.
 8. **Does it look like a person made it, or a brand?** One line.
 
 Then give a verdict on its own line: `SHIP`, `FIX` (say exactly what) or `KILL` (say why the

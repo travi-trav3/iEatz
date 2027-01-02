@@ -198,4 +198,12 @@ See `../concepts/approved.md`.
   have on these channels". (Same day, Travis loosened Claude's first version, which banned any dish
   that could pass for store-bought.)
 
-_Add the next rule here as F-038._
+- **F-038 (Jan 2 2027)** A recipe is real work with real ingredients. Travis: "in general all ieatz
+  recipes and components of recipes (i.e. the dip is one component, tortillas are another) should have
+  at least 3 steps and 3 raw ingredients (spices count)." So count each component by itself, not the
+  dish as a whole. Plain yogurt with honey on top is not a dip recipe; apples diced, cooked in honey
+  butter and cinnamon, and spooned over yogurt is. "In general": an exception needs a reason, written
+  in the film note. He also asked that it be obvious iEatz gave the recipe and the food was the
+  result, so the film says both.
+
+_Add the next rule here as F-039._

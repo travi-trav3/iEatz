@@ -49,6 +49,8 @@ You are designing tonight's three films. Nobody renders anything in this stage.
   photo is used until the new app is recorded.** Read F-036 before the limits below.
 - **It is obvious the dish was made (F-037).** Each card says how the film makes the raw ingredients
   and what they became clear on one quick view. No dish is ruled out for looking store-bought good.
+- **Each component has at least 3 steps and 3 raw ingredients, spices included (F-038).** The card
+  lists them by component, and says how the film makes clear that iEatz gave the recipe.
 - **No recipe repeated within the last six films.** If the real recipes run out, say so at the
   top of the file. Do not invent one and do not reuse one quietly.
 - **At most one "good intentions fail" story per batch.** Six of the first seven films are that

@@ -8,13 +8,13 @@ Travis said "Build them now" on Jan 1.
 |---|---|---|---|---|---|
 | C5, the gym bag | `3d-gym-bag.mp4` | 12.6 s | Mon Jan 18, 12:00 | `6b38bc3257624d7ef739c470` | `6b38bc34392b2fb2d32cf6af` |
 | C2, the egg carton | `3d-egg-carton.mp4` | 13.3 s | Tue Jan 26, 12:00 | `6b38bc3785d68a419cae7698` | `6b38bc3a5491fab3509e0bcc` |
-| C3, the couch | `3d-couch.mp4` | 14.0 s | Thu Jan 28, 12:00 | `6b38bc3d5871fb99d5e3f27d` | `6b38bc3f5871fb99d5e3f28d` |
+| C3, the couch | `3d-couch.mp4` | 15.7 s (v2) | Thu Jan 28, 12:00 | `6b38bc3d5871fb99d5e3f27d` | `6b38bc3f5871fb99d5e3f28d` |
 
 What each film shows, what was fixed and how it was rendered: `night/2026-12-31-C2.md`, `-C3.md`, `-C5.md`.
 
-**Update, Jan 2, after Travis watched them:** "solid videos, sound works well for all 3." Hold the couch
-film: on a quick first view its snack reads as store-bought, because the recipe card moves too fast.
-The dish can stay. It needs clearer ingredients and a longer hold on the card (F-037).
+**Update, Jan 2, after Travis watched them:** "solid videos, sound works well for all 3." The couch film was
+then revised at his request and is now version 2 (15.7 s, same file name, both drafts updated). Notes on the
+couch film further down describe version 1. Version 2 still needs his look and listen.
 
 ## Before you schedule
 

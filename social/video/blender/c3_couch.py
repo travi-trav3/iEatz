@@ -1,8 +1,7 @@
 # C3 The couch. "You both said there is nothing to eat."
 # Structure: a rally. Two lines of dialogue go left, right, left, right across a couch, and an empty bowl slides with them.
 # Then the phone between them lights up, the bowl stops, and by that light a snack card lands. The bowl comes back full.
-from c3_crisps import *
-import json
+from c3_apple import *
 
 
 L1, L2, L3, L4, LIT, CARD, LAST, END = 14, 42, 70, 94, 116, 186, 282, 336          # the four lines, the phone, the card, the way to the bowl, the end
@@ -118,8 +117,10 @@ for k in range(26):                                                            #
     a, r = random.uniform(0, 6.28), 0.046 * math.sqrt(random.random()); o = bpy.data.objects.new('crumb', sp); scene.collection.objects.link(o); o.parent = bowl_g; o.location = (r * math.cos(a), r * math.sin(a), 0.0125 + max(0, r - 0.040) * 0.55); s = random.uniform(0.0006, 0.0021); o.scale = (s, s * 0.8, s * 0.55); o.rotation_euler = (a, a * 2, a * 3); crumbs.append(o)
 
 
-DIPX, DIPY = 0.168, -0.335; dip_g = group((DIPX, DIPY, 0), (0, 0, 0.5)); lathe('dip', DIP, ceramic, dip_g, 128)
-for o in yogurt_dip((0, 0, 0)): o.parent = dip_g
+DIPX, DIPY = 0.160, -0.352; dip_g = group((DIPX, DIPY, 0), (0, 0, 0.5)); lathe('dip', DIP, ceramic, dip_g, 128)
+_y, _t, _o = apple_dip(); cook(1.0, 0.38)
+for o in [_y, _o] + _t: mw = o.matrix_world.copy(); o.parent = dip_g; o.matrix_basis = mw
+dip_g.scale = (1.42,) * 3; OFF = [o for o in dip_g.children if o.hide_render]
 dip_g.location.z = ground(DIPX, DIPY) - 0.001; e_ = 0.03; dip_g.rotation_euler = (math.atan((ground(DIPX, DIPY + e_) - ground(DIPX, DIPY - e_)) / (2 * e_)), -math.atan((ground(DIPX + e_, DIPY) - ground(DIPX - e_, DIPY)) / (2 * e_)), 0.3)
 
 
@@ -174,12 +175,12 @@ HELD = {900: 0, 910: CARD + 14, 920: LAST + 10}
 
 # distance, elevation, target, f-stop
 A0, A1, A2 = (0, 0.02, 0.165), (0, 0.0, 0.155), (0, -0.01, 0.140)
-B0, B1 = (0.0, CARDMID.y, CARDMID.z + 0.012), (0.0, CARDMID.y, CARDMID.z + 0.008); Z0 = (0.055, -0.470, -0.010); FZ = Vector((0.03, -0.45, 0.03))
-KEYS = [(0, 4.15, 35, A0, 5.6), (L1 - 2, 4.15, 35, A0, 5.6), (LIT, 3.85, 35, A1, 5.6), (CARD - 20, 3.2, 33, A2, 5.6), (CARD + 2, 0.83, 25, B0, 9), (LAST - 1, 0.83, 25, B0, 9), (LAST, 1.42, 42, Z0, 8), (END, 1.42, 42, Z0, 8)]        # a cut at LAST: some minutes later
+B0, B1 = (0.0, CARDMID.y, CARDMID.z + 0.012), (0.0, CARDMID.y, CARDMID.z + 0.008); Z0 = (0.050, -0.420, 0.024); FZ = Vector((0.03, -0.45, 0.03))
+KEYS = [(0, 4.15, 35, A0, 5.6), (L1 - 2, 4.15, 35, A0, 5.6), (LIT, 3.85, 35, A1, 5.6), (CARD - 20, 3.2, 33, A2, 5.6), (CARD + 2, 0.83, 25, B0, 9), (LAST - 1, 0.83, 25, B0, 9), (LAST, 1.36, 42, Z0, 8), (END, 1.36, 42, Z0, 8)]        # a cut at LAST: some minutes later
 
 
 def bowl_x(f):
-    if f >= LAST: return 0.0
+    if f >= LAST: return -0.022
     a, x = 0.0, 0.0
     for at, to, d in ((L1, 0.19, 15), (L2, -0.19, 15), (L3, 0.19, 12), (L4, -0.19, 30)):
         if f >= at + 3:
@@ -200,7 +201,7 @@ def state(f, lv=None):
     for o in crumbs: o.hide_render = full
     label.hide_render = not full
     for o in ph.children: o.hide_render = full
-    for o in dip_g.children: o.hide_render = not full
+    for o in dip_g.children: o.hide_render = not full or o in OFF
     on = 0 if f < LIT else min(1, (f - LIT + 1) / 3); GLOW.default_value = 0.62 * on; PL.data.energy = 0.9 * on * (1 - smooth((f - CARD + 22) / 20)); PL.hide_render = on == 0 or f >= CARD - 2
     lv = TV[f] if lv is None else lv; dim = 0.55 if full else 1 - 0.72 * smooth((f - LIT) / 14); TVL.data.energy = 60 * (LO + (HI - LO) * lv) * dim; TVL.data.color = (0.46 + 0.12 * lv, 0.68 + 0.05 * lv, 1.0)
     WARM.data.energy = 11.0; WARM.hide_render = not full

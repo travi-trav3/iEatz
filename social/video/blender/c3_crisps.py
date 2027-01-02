@@ -98,7 +98,7 @@ def yogurt_dip(loc):
     # thick yogurt, swirled with a spoon, honey run over it, one crisp standing in it
     N = 420; S = 0.090; a = np.linspace(-S / 2, S / 2, N); X, Y = np.meshgrid(a, a); R = np.hypot(X, Y); T = np.arctan2(Y, X)
     ph = T - R * 190 + 0.5 * waves2(X, Y, 0.05, 4); sw = (0.5 + 0.5 * np.cos(ph)) ** 1.6; env = np.clip(R / 0.010, 0, 1) * np.clip((0.0435 - R) / 0.010, 0, 1)
-    Z = 0.0345 + 0.0042 * sw * env + 0.0030 * np.exp(-(R / 0.009) ** 2) + 0.0005 * waves2(X, Y, 0.022, 5) + 0.00010 * waves2(X, Y, 0.005, 6) - 0.0012 * np.clip((R - 0.036) / 0.007, 0, 1)
+    Z = 0.0345 + 0.0042 * sw * env + 0.0030 * np.exp(-(R / 0.009) ** 2) + 0.0005 * waves2(X, Y, 0.022, 5) + 0.00002 * waves2(X, Y, 0.005, 6) - 0.0012 * np.clip((R - 0.036) / 0.007, 0, 1)
     yog = mat('yogurt', (0.90, 0.87, 0.80), 0.30, **{'Subsurface Weight': 0.4, 'Subsurface Scale': 0.005, 'Coat Weight': 0.25, 'Coat Roughness': 0.15})
     idx = np.arange(N * N).reshape(N, N); q = np.stack([idx[:-1, :-1], idx[:-1, 1:], idx[1:, 1:], idx[1:, :-1]], -1).reshape(-1, 4)
     # honey: a ribbon that thickens the surface, glossy amber
