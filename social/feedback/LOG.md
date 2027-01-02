@@ -312,3 +312,9 @@ One entry per note or idea, newest last. Format:
 - Cloud scheduled task "iEatz video concepts", Mondays and Thursdays 8:41 AM Pacific, on Fable 5.2, designs five cards and sends a reminder to his own Slack DM. The Mac side is a Claude Desktop scheduled task that only Travis can create; the fields are in ROUTINE.md.
 - Known limit, told to Travis: the app's real content. Twelve recipe photos, one bundle, one macros screen. Six films a week uses them up in about two weeks.
 - Dec 30: Travis on the concept reminder: "i wont have a notification from a dm to myself and it will appear as if it is read... more likely i see a notification from claude on my phone". Slack is out of the video routine. The designer's last reply is the notice, sent as a Claude phone notification. He added the repository to the scheduled task himself. Note for later: the TikTok link reminders (F-033) also go to his own DM and have the same weakness.
+
+## 2027-01-02 · First night run: three photoreal shorts made and drafted
+- Travis kept C2, C3 and C5 on Dec 31, with no app screens and no app recipe photos. The Dec 31 run made nothing (Mac asleep). Travis, Jan 1: "Build them now". All three were built on his Mac that evening: egg carton, couch, gym bag. Notes in `video/night/`.
+- Drafted on Instagram and TikTok with the AI-generated flag set (ids in `manifest/animated-shorts.json`): gym bag Mon Jan 18 12:00 PT, egg carton Tue Jan 26 12:00, couch Thu Jan 28 12:00. Nothing is scheduled. TikTok captions say "link in the comments", so Travis posts and pins the link by hand (F-033).
+- All nine blind reviews said FIX. What was fixed and what was left is in each note. The last fixes were not blind-reviewed.
+- All dishes are made up for the films, and nobody has cooked them. Travis has not seen the films yet.

@@ -1,43 +1,48 @@
-# Night report: Thu Dec 31 2026
+# Night report: cards of Thu Dec 31 2026, built Fri Jan 1 2027
 
-**No film was made. Nothing was rendered and nothing was drafted in Buffer.**
-C2, C3 and C5 are still kept and still unbuilt.
+**All three films are finished, pushed and in Buffer as drafts on Instagram and TikTok. Nothing is
+scheduled.** The Dec 31 run itself made nothing, because the Mac was asleep with the lid closed.
+Travis said "Build them now" on Jan 1.
 
-## Why
+| Film | File in `assets/social/animated/` | Length | Suggested slot (PT) | Instagram draft | TikTok draft |
+|---|---|---|---|---|---|
+| C5, the gym bag | `3d-gym-bag.mp4` | 12.6 s | Mon Jan 18, 12:00 | `6b38bc3257624d7ef739c470` | `6b38bc34392b2fb2d32cf6af` |
+| C2, the egg carton | `3d-egg-carton.mp4` | 13.3 s | Tue Jan 26, 12:00 | `6b38bc3785d68a419cae7698` | `6b38bc3a5491fab3509e0bcc` |
+| C3, the couch | `3d-couch.mp4` | 14.0 s | Thu Jan 28, 12:00 | `6b38bc3d5871fb99d5e3f27d` | `6b38bc3f5871fb99d5e3f28d` |
 
-1. **The Mac was asleep with the lid closed, on battery (57% at 10 PM).** The power log shows it
-   waking for 5 to 13 seconds at a time from 10 PM. C2 was started at 10:17 PM and its session
-   died when the computer slept. It had chosen its two dishes (eggs poached in tomato sauce,
-   crispy potatoes with jammy eggs) but left no files in the repo. C3 and C5 were not started.
-2. **The `claude` command on the Mac is signed out in practice.** It says it is logged in, but
-   every request returns "401 OAuth access token is invalid". So `night-run.sh` cannot start a
-   film even with the Mac awake. C2 was started as an agent inside the scheduled session instead.
+What each film shows, what was fixed and how it was rendered: `night/2026-12-31-C2.md`, `-C3.md`, `-C5.md`.
 
-## Fixed
+## Before you schedule
 
-- `night-run.sh` crashed on the Mac before the first film ("FILE_ARGS[@]: unbound variable",
-  bash 3.2). Fixed and pushed. The dry run now passes and picks C2, C3, C5.
+- **Listen to each film.** The sound has only been measured, never heard.
+- **Keep the AI-generated label on.** It is set on all six drafts. Check it is still on when you schedule.
+- **TikTok:** the captions say "link in the comments". Post and pin https://onelink.to/2xynd2 by hand.
+- **Gym bag cover:** both drafts are set to the frame at 3.5 seconds, where the cereal is in shot.
+
+## Decisions for Travis
+
+- **Are these good enough to post?** All nine blind reviews said FIX. Most points were fixed. These were left:
+  - **Couch (the weakest opening):** it starts on a dim couch with no food until about 7.5 seconds. The phone looks blank, because you ruled out app screens.
+  - **Gym bag:** cereal is not in the first frame. "It adjusts your meals" is your line, but the film shows only one dinner.
+  - **Egg carton:** food first appears at about 6 seconds, and the potatoes and tomato sauce still look a little computer-made.
+- **The slots.** The gym bag is earliest because it suits January. The other two come after the Jan 20 draft.
 
 ## Before the next run (Mon Jan 4, 10 PM)
 
 - Lid open, charger in, and "Keep computer awake" on in the app's settings.
-- In a terminal, in `~/ieatz-photo-import`, run `claude` once. Sign in again with `/login`, and
-  decide on the trust question: until the folder is trusted, the 20 allowed commands in
-  `.claude/settings.json` are ignored.
-- The scheduled task starts in `~/Desktop/iEatz`, which is not this repo. The checkout with the
-  Blender films is `~/ieatz-photo-import`. Point the task's folder there.
-
-## Decision for Travis
-
-`pick-cards.js` only reads the card file dated today, so Monday's run will not pick these cards up
-by itself. To build them, run this from the repo with the Mac open and plugged in:
-
-    social/video/night-run.sh --file social/concepts/video-2026-12-31.md
-
-It can take up to eight and a half hours.
+- **Sign in again.** In a terminal, in `~/ieatz-photo-import`, run `claude`, then `/login`. Until then
+  `night-run.sh` cannot start a film: every request returned "401 OAuth access token is invalid", last
+  tested Jan 1 at 6:54 PM. These three were built by agents inside the app session instead.
+- Decide on the trust question `claude` asks there. Until the folder is trusted, the 20 allowed commands
+  in `.claude/settings.json` are ignored.
+- Point the scheduled task's folder at `~/ieatz-photo-import`. It starts in `~/Desktop/iEatz`, which is not this repo.
+- Already fixed: `night-run.sh` crashed on the Mac before the first film.
 
 ## Not checked
 
-- Whether a film session started by `night-run.sh` can render and push: sign-in failed first.
-- The Buffer connector: there was nothing to draft.
-- Any film that comes from these cards will need the AI-generated label when it is scheduled.
+- The sound by ear, and the films in motion. Only stills, contact sheets and loudness were checked.
+- The last fixes on each film were made after its last blind review.
+- The dishes. All four are made up for the films, nobody has cooked them, and the minutes are guesses.
+- The gym bag's "about 40 g protein a serving" is labelled an estimate. 17 of the 123 g behind it are from memory.
+- "Free on iOS and Android" was carried over from earlier films, not checked in the stores.
+- Whether a film session started by `night-run.sh` can render and push.
