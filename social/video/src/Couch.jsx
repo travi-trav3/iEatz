@@ -8,7 +8,7 @@ import { Plate } from './photoreal.jsx';
 import tv from './c3tv.json';
 
 export const CO_TOTAL = 336;
-const L1 = 14, L2 = 42, L3 = 70, L4 = 94, LIT = 116, CARD = 186, LAST = 282;
+const L1 = 14, /* the bowl's first slide; the first line is on screen from frame 0, for the cover */ L2 = 42, L3 = 70, L4 = 94, LIT = 116, CARD = 186, LAST = 282;
 const SHADOW = '0 2px 24px rgba(8,10,12,0.65), 0 1px 4px rgba(8,10,12,0.45)';
 
 const Say = ({ f, at, top, right, tint, children }) => {
@@ -26,23 +26,23 @@ const typed = (f) => Math.max(0, Math.min(WORDS.length, Math.floor((f - LIT - 14
 const LEFT = '#FFF3DC', RIGHT = '#BFE3F2';
 
 // Three held shots: two renders, television dim and bright, blended by what is on. A slow push stands in for the camera.
-const shot = (f) => (f < L1 - 1 ? [900, 0, 1, '50% 50%'] : f >= LAST ? [920, LAST, 1.00045, '46% 52%'] : f >= CARD + 14 ? [910, CARD + 14, 1.0005, '50% 50%'] : null);
+const shot = (f) => (f < L1 - 1 ? [900, 0, 1, '50% 50%'] : f >= LAST ? [920, LAST, 1.00045, '46% 0%', 1.03] : f >= CARD + 14 ? [910, CARD + 14, 1.0005, '50% 50%'] : null);
 
 export const Couch = () => {
   const f = useCurrentFrame(), s = shot(f);
-  const push = s ? s[2] ** (f - s[1]) : 1;
+  const push = s ? (s[4] || 1) * s[2] ** (f - s[1]) : 1;
   return (
     <Plate film="c3" src={s ? s[0] : f} frame={f} grain={0.12} vignette={0.3} scale={push} origin={s ? s[3] : '50% 50%'} over={s ? { src: s[0] + 1, opacity: tv[f] } : null}>
       <Head f={f} out={L3 + 2}>You both said<br />there is nothing to eat.</Head>
-      <Say f={f} at={L1} top={732} tint={LEFT}>“What do we have?”</Say>
-      <Say f={f} at={L2} top={838} tint={RIGHT} right>“Nothing.”</Say>
-      <Say f={f} at={L3} top={944} tint={LEFT}>“You look.”</Say>
-      <Say f={f} at={L4} top={1050} tint={RIGHT} right>“You look.”</Say>
+      <Say f={f} at={-20} top={725} tint={LEFT}>“What do we have?”</Say>
+      <Say f={f} at={L2} top={824} tint={RIGHT} right>“Nothing.”</Say>
+      <Say f={f} at={L3} top={923} tint={LEFT}>“You look.”</Say>
+      <Say f={f} at={L4} top={1018} tint={RIGHT} right>“You look.”</Say>
       <Head f={f} at={LIT + 5} out={CARD - 15}>Type what you’ve got<br />into <span style={{ fontStyle: 'italic', color: C.mint }}>iEatz Healthy.</span></Head>
       {f >= LIT + 14 && f < CARD - 9 && <div style={{ position: 'absolute', left: 74, top: 535, fontFamily: F.sans, fontWeight: 600, fontSize: 66, lineHeight: 1.16, whiteSpace: 'pre', color: C.white, textShadow: SHADOW, opacity: 1 - ramp(f, CARD - 15, CARD - 9, easeIn) }}>{WORDS.slice(0, typed(f))}{f % 12 < 7 || typed(f) < WORDS.length ? '|' : ''}</div>}
-      <Head f={f} at={CARD - 1} out={LAST - 6} top={262} size={96}>You can make it right now<br />from what is already there.</Head>
-      {f >= LAST && <Head f={f} at={LAST + 2} top={296} size={114}>It was never nothing.</Head>}
-      {f >= LAST && <div style={{ position: 'absolute', left: 76, top: 414, fontFamily: F.sans, fontWeight: 600, fontSize: 47, color: C.white, textShadow: SHADOW, opacity: ramp(f, LAST + 12, LAST + 20) }}>Free on iOS and Android</div>}
+      <Head f={f} at={CARD - 1} out={LAST - 6} top={262} size={96}>You can make it right now<br />from what’s already there.</Head>
+      {f >= LAST && <Head f={f} at={LAST + 2} top={272} size={114}>It was never nothing.</Head>}
+      {f >= LAST && <div style={{ position: 'absolute', left: 76, top: 387, fontFamily: F.sans, fontWeight: 600, fontSize: 47, color: C.white, textShadow: SHADOW, opacity: ramp(f, LAST + 12, LAST + 20) }}>Free on iOS and Android</div>}
     </Plate>
   );
 };

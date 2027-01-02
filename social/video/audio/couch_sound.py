@@ -34,7 +34,8 @@ def slide(at, d, gain, p0, p1):
 
 # E on the left, D on the right: next to each other, so it never rests. Each answer comes sooner.
 for f, note, side in ((L1, 'E4', -1), (L2, 'D4', 1), (L3, 'E4', -1), (L4, 'D4', 1)):
-    voice(note, m.at(f), 0.34, side * 0.6); voice(note, m.at(f + 4), 0.20, side * 0.6)
+    a = 1 if f == L1 else f                                                   # the first line is there when the film opens, and the bowl goes at L1
+    voice(note, m.at(a), 0.34, side * 0.6); voice(note, m.at(a + 4), 0.20, side * 0.6)
     slide(m.at(f + 3), (15 if f < L3 else 13) / 24 + 0.1, 0.34, -side * -0.35, -side * 0.45)
 # the phone: the room goes quiet, and the third note comes from the middle
 bz = tt(0.16); m.put(np.sin(2 * np.pi * 165 * bz) * (0.6 + 0.4 * np.sign(np.sin(2 * np.pi * 42 * bz))) * np.sin(np.pi * bz / 0.16) ** 0.5, m.at(LIT - 1), 0.10)
