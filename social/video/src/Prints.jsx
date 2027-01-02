@@ -152,6 +152,48 @@ const ThrowLabel = () => (
   </AbsoluteFill>
 );
 
+// C5, the gym bag. The cereal is nobody's brand. The dish, its card and its picture are made for the film: the food is blender/c5_food.py.
+const Hoop = ({ x, y, r, rot = 0, k = 1 }) => <g transform={`translate(${x} ${y}) rotate(${rot}) scale(1 ${k})`}><circle r={r} fill="none" stroke="#B8742A" strokeWidth={r * 0.72} /><circle r={r * 1.05} fill="none" stroke="#DDA04E" strokeWidth={r * 0.42} /><path d={`M ${-r} ${-r * 0.2} A ${r} ${r} 0 0 1 ${r * 0.3} ${-r}`} fill="none" stroke="#F4CD8A" strokeWidth={r * 0.16} strokeLinecap="round" /></g>;
+const CerealFront = () => (
+  <AbsoluteFill style={{ background: '#F7BE1B' }}>
+    <svg width="1000" height="1432" style={{ position: 'absolute' }}>
+      <path d="M0 0H1000V560Q500 720 0 470Z" fill="#D8281C" />
+      <ellipse cx="500" cy="1290" rx="430" ry="270" fill="#2A63B8" /><ellipse cx="500" cy="1050" rx="430" ry="128" fill="#3B7AD3" /><ellipse cx="500" cy="1058" rx="392" ry="104" fill="#FFF8EA" />
+      {[[230, 1040, 44, 10, .5], [350, 1000, 46, -20, .55], [330, 1095, 48, 30, .5], [470, 1040, 50, 0, .5], [590, 985, 46, 20, .55], [590, 1095, 50, -14, .5], [720, 1030, 48, 8, .5], [800, 1070, 40, -20, .5], [460, 965, 42, 15, .5], [690, 1115, 40, 8, .5]].map(([x, y, r, a, k], i) => <Hoop key={i} x={x} y={y} r={r} rot={a} k={k} />)}
+      <Hoop x={250} y={790} r={56} rot={20} k={0.8} /><Hoop x={770} y={820} r={60} rot={-30} k={0.7} /><Hoop x={520} y={760} r={50} rot={40} k={0.85} />
+    </svg>
+    <div style={{ position: 'absolute', left: 0, right: 0, top: 120, textAlign: 'center', fontFamily: '"Arial Rounded MT Bold", sans-serif', fontWeight: 700, fontSize: 226, letterSpacing: '-0.03em', lineHeight: 1, color: '#FFF8EA', textShadow: '0 12px 0 #8E1510', transform: 'rotate(-4deg)' }}>CEREAL</div>
+    <div style={{ position: 'absolute', left: 0, right: 0, top: 368, textAlign: 'center', fontFamily: '"Arial Rounded MT Bold", sans-serif', fontWeight: 700, fontSize: 84, color: '#FFD84A', transform: 'rotate(-4deg)' }}>crunchy honey rings</div>
+  </AbsoluteFill>
+);
+const CerealSide = () => (
+  <AbsoluteFill style={{ background: '#D8281C' }}>
+    <div style={{ position: 'absolute', left: 50, right: 50, top: 520, height: 800, background: '#FFF8EA', borderRadius: 18 }} />
+    {Array.from({ length: 11 }, (_, i) => <div key={i} style={{ position: 'absolute', left: 86, width: i % 3 ? 250 - (i % 4) * 26 : 250, top: 570 + i * 64, height: i % 5 ? 14 : 26, background: '#3a2b22', opacity: 0.75 }} />)}
+    <div style={{ position: 'absolute', left: 0, right: 0, top: 130, textAlign: 'center', fontFamily: '"Arial Rounded MT Bold", sans-serif', fontWeight: 700, fontSize: 92, color: '#FFF8EA' }}>CEREAL</div>
+  </AbsoluteFill>
+);
+const BagTag = () => (
+  <AbsoluteFill style={{ background: C.green, alignItems: 'center', justifyContent: 'center' }}>
+    <Mark width={176} body="#fff" handle={C.green} />
+    <div style={{ fontFamily: F.sans, fontWeight: 600, fontSize: 138, lineHeight: 0.98, letterSpacing: '-0.03em', color: '#fff', textAlign: 'center', marginTop: 44 }}>iEatz<br />Healthy</div>
+  </AbsoluteFill>
+);
+// Protein worked out from the ingredients, three bowls: 1 lb of 93% lean turkey 85 g, a can of kidney beans 21, a can of tomatoes 3,
+// a cup of corn 4, half a cup of Greek yogurt 10. That is 123 g, 41 a bowl. Shown as "about 40 g" and called an estimate.
+const DinnerCard = () => (
+  <AbsoluteFill style={{ background: '#FDFAF1' }}>
+    <Img src={staticFile('made/c5-turkey-chili.jpg')} style={{ position: 'absolute', left: 0, top: 0, width: 1000, height: 760, objectFit: 'cover', objectPosition: '50% 46%', filter: 'saturate(1.06) contrast(1.03) brightness(1.06)' }} />
+    <div style={{ position: 'absolute', left: 50, right: 40, top: 792 }}>
+      <div style={{ fontFamily: F.serif, fontSize: 138, lineHeight: 0.92, letterSpacing: '-0.02em', color: INK, whiteSpace: 'nowrap' }}>Leg Day<br />Turkey Chili</div>
+      <div style={{ position: 'absolute', right: 10, top: 12, textAlign: 'right', fontFamily: F.sans, fontWeight: 600, fontSize: 66, lineHeight: 1.06, color: C.green }}>30 min</div>
+      <div style={{ fontFamily: F.sans, fontWeight: 600, fontSize: 74, lineHeight: 1.05, letterSpacing: '-0.02em', color: C.green, marginTop: 28, whiteSpace: 'nowrap' }}>about 40 g protein a bowl*</div>
+      <div style={{ fontFamily: F.sans, fontWeight: 600, fontSize: 55, lineHeight: 1.14, letterSpacing: '-0.01em', color: '#262B27', marginTop: 16, whiteSpace: 'nowrap' }}>lean turkey, kidney beans, tomatoes,<br />corn, green onion, Greek yogurt</div>
+      <div style={{ fontFamily: F.sans, fontWeight: 500, fontSize: 46, color: '#4A504B', marginTop: 12 }}>*Estimate. Recipe makes 3 bowls.</div>
+    </div>
+  </AbsoluteFill>
+);
+
 const P2_ITEMS = [['CHICKEN BREAST', '2'], ['BABY SPINACH', '1'], ['QUINOA', '1'], ['LEMONS', '2'], ['POTATOES', '1'], ['CHERRY TOMATOES', '1'], ['BELL PEPPERS', '4'], ['MOZZARELLA', '1'], ['PARSLEY', '1']];
 const P3_ITEMS = [['CHICKEN BREAST', '2'], ['BACON', '1'], ['BABY SPINACH', '1'], ['TOMATOES', '1'], ['OLIVE OIL', '1'], ['BREAD', '1']];
 const NOTES = [['pizza', ['pizza?'], '#F6DC58'], ['leftovers', ['leftovers'], '#F49AB0', 134], ['cereal', ['cereal'], '#8FD0EE'], ['tired', ['too', 'tired'], '#F9B25B'], ['toast', ['toast'], '#BBDD6E'], ['eggs', ['eggs', 'again'], '#F6DC58']];
@@ -173,5 +215,9 @@ const All = [
   ['c2-stamp', 600, 600, EggStamp],
   ['c3-card', 1000, 1434, SnackCard],
   ['c3-label', 900, 420, ThrowLabel],
+  ['c5-box-front', 1000, 1432, CerealFront],
+  ['c5-box-side', 420, 1432, CerealSide],
+  ['c5-tag', 600, 900, BagTag],
+  ['c5-card', 1000, 1408, DinnerCard],
 ];
 registerRoot(() => <>{All.map(([id, w, h, comp]) => <Composition key={id} id={id} component={comp} width={w} height={h} fps={24} durationInFrames={1} />)}</>);
