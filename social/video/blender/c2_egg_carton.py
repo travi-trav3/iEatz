@@ -217,7 +217,7 @@ def state(f):
                 o.rotation_euler = (tilt[0] + 5 * up, tilt[1] + (2 if i else -2) * up, tilt[2])
             o.hide_render = t > 0.48
     for i, (g, s, at, home) in enumerate(labels):
-        k = min(1, max(0, (f - at + 5) / 5)); t = max(0, f - OFF - 2.5 * i) / 24; s.hide_render = f < at - 5 or t > 0.5; g.location = home + Vector((0, -0.02, 0.10)) * (1 - k ** 1.6) + Vector((0.25 * t, -7.5 * t * t, min(0.10, 0.9 * t)))
+        k = min(1, max(0, (f - at + 7) / 7)); side = 1 if home.x > 0 else -1; t = max(0, f - OFF - 2.5 * i) / 24; s.hide_render = f < at - 7 or t > 0.5; g.location = home + Vector((side * 0.30 * (1 - k) ** 1.5, 0, 0.045 * (1 - k ** 3))) + Vector((0.25 * t, -7.5 * t * t, min(0.10, 0.9 * t)))
         g.rotation_euler = (3.0 * t, 1.5 * t, LROT[i])
     for g, s, at, home in cards:
         k = min(1, max(0, (f - at + 7) / 7)); s.hide_render = f < at - 7; drop = 0.16 * (1 - k ** 1.7); t = max(0, f - at) / 24
