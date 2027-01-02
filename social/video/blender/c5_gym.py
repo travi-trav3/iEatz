@@ -6,7 +6,7 @@ from c3_crisps import *
 from mathutils.bvhtree import BVHTree
 import json
 
-BELT, SHAKER, TOWEL, CEREAL, PHONE, CRANE, CARD, LAST, END = 18, 36, 54, 90, 126, 150, 172, 258, 306
+BELT, SHAKER, TOWEL, CEREAL, PHONE, CRANE, CARD, LAST, END = 13, 26, 39, 64, 100, 126, 148, 236, 288
 D = np.load(os.path.join(HERE, '..', 'out', 'c5_cache', 'gym.npz')); BAGV, BAGF, BAGR = D['bag_v'], D['bag_f'], D['bag_r']; LANDED = 12      # the towel's first touch in the cache
 CX, CY = 0.178, -0.035                                                       # the cereal box
 
@@ -89,7 +89,7 @@ SX = 0.105; HANDLE = []
 for side in (0, 1):                                                          # two straps come up the sides and meet over the top as the handles
     A = lambda a: a if side == 0 else math.pi - a; up = np.radians(np.linspace(-38, 62, 60))
     legs = [[skin(BC.x + sx * SX, A(a), 0.0022)[0] for a in up] for sx in (-1, 1)]; p0, p1 = np.array(legs[0][-1]), np.array(legs[1][-1]); d0 = np.array(legs[0][-1]) - np.array(legs[0][-8]); d0 /= np.linalg.norm(d0); d1 = np.array(legs[1][-1]) - np.array(legs[1][-8]); d1 /= np.linalg.norm(d1)
-    lean = np.array([0, -0.035 if side == 0 else 0.004, 0.0]); rise = 0.105 if side == 0 else 0.150; q0, q1 = p0 + d0 * 0.03 + np.array([0.012, 0, rise]) + lean, p1 + d1 * 0.03 + np.array([-0.012, 0, rise]) + lean; t = np.linspace(0, 1, 70)[1:-1, None]; arc = (1 - t) ** 3 * p0 + 3 * (1 - t) ** 2 * t * q0 + 3 * (1 - t) * t * t * q1 + t ** 3 * p1
+    lean = np.array([0, -0.035 if side == 0 else 0.004, 0.0]); rise = 0.105 if side == 0 else 0.128; q0, q1 = p0 + d0 * 0.03 + np.array([0.012, 0, rise]) + lean, p1 + d1 * 0.03 + np.array([-0.012, 0, rise]) + lean; t = np.linspace(0, 1, 70)[1:-1, None]; arc = (1 - t) ** 3 * p0 + 3 * (1 - t) ** 2 * t * q0 + 3 * (1 - t) * t * t * q1 + t ** 3 * p1
     P = relax(even(np.concatenate([legs[0], arc, np.array(legs[1])[::-1]]), 260), 10); T = np.gradient(P, axis=0); T /= np.linalg.norm(T, axis=1)[:, None]; flat = np.array([[1.0, 0, 0]] * len(P)); out_ = np.array([0, -1.0 if side == 0 else 1.0, 0.35]); S = np.cross(T, np.tile(out_, (len(P), 1))); S *= np.sign(S @ np.array([1.0, 0, 0.0]) + 1e-6)[:, None]
     for k in range(1, len(S)):
         if S[k] @ S[k - 1] < 0: S[k] = -S[k]
@@ -111,7 +111,7 @@ for end in (-1, 1):                                                          # p
     c = bpy.data.curves.new('piping', 'CURVE'); c.dimensions, c.bevel_depth, c.bevel_resolution = '3D', 0.0032, 4; s = c.splines.new('NURBS'); s.points.add(len(p_) - 1); s.use_cyclic_u, s.order_u = True, 4; s.points.foreach_set('co', np.concatenate([p_, np.ones((len(p_), 1))], 1).ravel()); o = bpy.data.objects.new('piping', c); scene.collection.objects.link(o); c.materials.append(cord)
 
 # ---- the tag on the bag: only the last shot is close enough to show it, so it turns round for that one ----
-k_ = int(np.argmin(np.abs(FRONT[:130, 0] + 0.079) + 2 * (FRONT[:130, 2] < 0.27))); tp = FRONT[k_]; tag_g = group(Vector(tp) + Vector((0.0, -0.012, -0.012)), (0.05, 0, 0.0)); leather = bumpy(mottled(mat('tag leather', (0.30, 0.14, 0.055), 0.5, **{'Coat Weight': 0.1}), (0.25, 0.110, 0.042), (0.36, 0.175, 0.075), 40), 'ShaderNodeTexVoronoi', 700, 0.25, 0.0006)
+k_ = int(np.argmin(np.abs(FRONT[:130, 0] + 0.054) + 2 * (FRONT[:130, 2] < 0.27))); tp = FRONT[k_]; tag_g = group(Vector(tp) + Vector((0.0, -0.012, -0.012)), (0.05, 0, 0.0)); leather = bumpy(mottled(mat('tag leather', (0.30, 0.14, 0.055), 0.5, **{'Coat Weight': 0.1}), (0.25, 0.110, 0.042), (0.36, 0.175, 0.075), 40), 'ShaderNodeTexVoronoi', 700, 0.25, 0.0006)
 
 
 def rounded(w, h, r, y0, y1, name, m, parent, z0=0.0, ease=0.0008):
@@ -120,11 +120,11 @@ def rounded(w, h, r, y0, y1, name, m, parent, z0=0.0, ease=0.0008):
         pts += [(x * s, y, z * s + z0) for x, z in ring]
         if k: fs += [((k - 1) * N + i, (k - 1) * N + (i + 1) % N, k * N + (i + 1) % N, k * N + i) for i in range(N)]
     fs += [tuple(range(N)), tuple(3 * N + i for i in range(N))]; o = mesh(name, pts, fs, m, parent, 35); return o
-TW, TH = 0.074, 0.106; rounded(TW, TH, 0.010, -0.0042, 0, 'tag', leather, tag_g, -TH / 2 - 0.020)
+TW, TH = 0.088, 0.108; rounded(TW, TH, 0.010, -0.0042, 0, 'tag', leather, tag_g, -TH / 2 - 0.013)
 ys_ = min(skin(tag_g.location.x + dx, a)[0].y for dx in (-0.038, 0, 0.038) for a in np.radians(np.linspace(0, 75, 40)) if skin(tag_g.location.x + dx, a)[0].z < tag_g.location.z - 0.05 and skin(tag_g.location.x + dx, a)[0].z > tag_g.location.z - TH - 0.022)
 tag_g.rotation_euler = (-math.atan2(max(0.0, tag_g.location.y - ys_ + 0.004), TH + 0.02), 0, 0)                 # it leans out over the front of the bag
-lab = sheet('tag face', TW - 0.010, TH - 0.010, picture('tag face', 'c5-tag.png', 0.5, 0.1), tag_g); lab.location = (0, -0.0046, -TH / 2 - 0.020)
-loop = strip('tag loop', relax(even([(0, 0.030, -0.030), (0, 0.030, 0.012), (0, 0.022, 0.021), (0, 0.004, 0.021), (0, -0.0065, 0.010), (0, -0.0060, -0.010), (0, -0.0050, -0.031)], 40), 6), [(1, 0, 0)] * 40, 0.011, leather, 0.0016); loop.parent = tag_g
+lab = sheet('tag face', TW - 0.010, TH - 0.010, picture('tag face', 'c5-tag.png', 0.5, 0.1), tag_g); lab.location = (0, -0.0046, -TH / 2 - 0.013)
+loop = strip('tag loop', relax(even([(0, 0.030, -0.030), (0, 0.030, 0.012), (0, 0.022, 0.021), (0, 0.004, 0.021), (0, -0.0065, 0.010), (0, -0.0060, -0.010), (0, -0.0050, -0.025)], 40), 6), [(1, 0, 0)] * 40, 0.011, leather, 0.0016); loop.parent = tag_g
 
 # ---- a leather lifting belt, rolled up ----
 belt_g = group((0, 0, 0)); hide = mat('belt leather', (0.2, 0.08, 0.03), 0.45, **{'Coat Weight': 0.15, 'Coat Roughness': 0.25}); n, l, M = nodes(hide); v, (bx, by, bz) = coords(hide, 'rest')
@@ -230,7 +230,7 @@ def thing(f, at, g, pts, base, yaw, tilt0, ax0, spin, hz, damp, scale=1.0, bounc
     seat(g, pts, base, yw, a, ax, fall(t, bounce=bounce), scale); return seen
 
 
-WIDE, TOPV, TAGV = (1.96, 13.0, (0.022, -0.05, 0.146), 44, 8.0, 0.0), (0.765, 82.0, (0.0, -0.400, 0.0), 44, 11, 0.0), (1.56, 7.0, (0.080, 0.03, 0.222), 50, 9, -0.02)
+WIDE, TOPV, TAGV = (1.96, 13.0, (0.022, -0.05, 0.146), 44, 8.0, 0.0), (0.765, 82.0, (0.0, -0.400, 0.0), 44, 11, 0.0), (1.95, 11.0, (0.046, 0.03, 0.206), 50, 9, -0.02)
 
 
 def view(v):
@@ -252,7 +252,7 @@ def state(f):
     hide(box_g, not thing(f, CEREAL, box_g, BOXPTS, (CX, CY), -0.10, 0.17, 1.4, 0.2, 3.0, 4.2, 1, 0.006))
     op = 0.25 + 0.75 * smooth((f - CEREAL) / 5) + 0.10 * math.exp(-max(0, f - CEREAL - 5) / 5) * math.sin(max(0, f - CEREAL - 5) * 1.3)
     for (piv, rz, h_), a in zip(FLAPS, (1.95, 1.55, 1.15, 1.35)): piv.rotation_euler = (a * op, 0, rz)
-    hide(ph, not thing(f, PHONE, ph, PHP, (PX, PY), 0.13, 0.34, 0.6, 1.2, 3.0, 3.2, 1, 0.014)); hide(tag_g, not last)
+    hide(ph, not thing(f, PHONE, ph, PHP, (PX, PY), 0.13, 0.34, 0.6, 1.2, 3.0, 3.2, 1, 0.014) or last); hide(tag_g, not last)
     on = min(1, max(0, (f - PHONE - 4) / 3)) * (0 if last else 1); GLOW.default_value = 26 * on
     i = f - TOWEL + LANDED; towel.hide_render = i < 2
     for kb, j in ((KA, i - 1), (KB, i + 1), (towel.data.shape_keys.key_blocks['now'], i), (towel.data.shape_keys.key_blocks[0], i)): kb.data.foreach_set('co', TWV[min(len(TWV) - 1, max(0, j))].ravel())
@@ -269,7 +269,7 @@ MOVING = [belt_g, shk, box_g, ph, card_g, cam] + [o for _, o in RINGS]
 def still(f):
     """The frame that stands for f: most of the film is held."""
     if f < BELT - 8: return 0
-    for a, b in ((BELT + 15, SHAKER - 8), (TOWEL + 24, CEREAL - 8), (PHONE + 12, CRANE), (CARD + 10, LAST), (LAST, END)):
+    for a, b in ((BELT + 13 if SHAKER - BELT > 21 else END, SHAKER - 8), (PHONE + 12, CRANE), (CARD + 10, LAST), (LAST, END)):
         if a <= f < b: return a
     return f
 

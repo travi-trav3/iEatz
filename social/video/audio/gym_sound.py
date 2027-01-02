@@ -6,7 +6,7 @@ import kit
 from kit import *
 
 kit.FPS = 24
-BELT, SHAKER, TOWEL, CEREAL, PHONE, CRANE, CARD, LAST, T = 18, 36, 54, 90, 126, 150, 172, 258, 306 / 24
+BELT, SHAKER, TOWEL, CEREAL, PHONE, CRANE, CARD, LAST, T = 13, 26, 39, 64, 100, 126, 148, 236, 288 / 24
 GOAL = 'gain muscle'
 m = Mix(T); r2 = np.random.RandomState(8)
 air = band(rs.randn(m.n), 90, 900); m.L += air * 0.004; m.R += np.roll(air, 700) * 0.004
@@ -24,7 +24,7 @@ for k, (d, f) in enumerate(((0.0, 2950), (0.055, 2380), (0.13, 3300))): m.put(pi
 rep(m.at(SHAKER), 0.62, 150, -0.25, 0.3); x = tt(0.22); m.put(fade((np.sin(2 * np.pi * 410 * x) + 0.6 * np.sin(2 * np.pi * 905 * x)) * np.exp(-x / 0.035), 0.001, 0.02), m.at(SHAKER), 0.30, -0.25)
 for k in range(7): d = 0.05 + 0.072 * k ** 1.02; m.put(ping(3900 + 260 * (k % 3), 0.09, 0.014) + 0.5 * tick(1500, 0.09, 0.010), m.at(SHAKER) + d, 0.085 * 0.78 ** k, -0.25)        # the wire ball settling as it wobbles
 rep(m.at(TOWEL), 0.34, 105, 0.1, 0.0); m.put(noise(0.30, 120, 900) * np.exp(-tt(0.30) / 0.07), m.at(TOWEL), 0.55, 0.15); m.put(whoosh(0.28, 300, 1800), m.at(TOWEL) - 0.24, 0.09, 0.1)
-# the beat that should be next (frame 72) is empty. The cereal comes after it.
+# the beat that should be next (frame 52) is empty. The cereal comes after it.
 c = m.at(CEREAL); m.put(noise(0.14, 350, 3200) * np.exp(-tt(0.14) / 0.018), c, 0.34, 0.45); x = tt(0.16); m.put(np.sin(2 * np.pi * 240 * x) * np.exp(-x / 0.022), c, 0.34, 0.45)
 for k in range(150):                                                                                                       # a box of hoops, shaken once
     d = r2.exponential(0.085) + 0.004; n_ = r2.uniform(0.005, 0.013); m.put(noise(n_, 2200, 9000) * np.exp(-tt(n_) / 0.003), c + d, 0.20 * r2.uniform(0.3, 1.0), 0.45)
@@ -42,7 +42,7 @@ m.put(pluck(NOTE['G4'], 0.8, 0.2, 0.26), m.at(CRANE), 0.20, -0.3); m.put(pluck(N
 m.put(whoosh(0.85, 250, 1500, 1.5), m.at(CRANE), 0.06)
 # the card: paper on tile, and the tune lands with it
 m.put(whoosh(0.30, 600, 3600), m.at(CARD - 7), 0.08); m.put(noise(0.10, 500, 5200) * np.exp(-tt(0.10) / 0.014), m.at(CARD), 0.26); m.put(thunk(0.18, 130, 85), m.at(CARD), 0.22)
-STEP = 6.14 / 24
+STEP = 6.28 / 24
 m.tune(m.at(CARD), m.at(LAST) - 0.06, ['C5', 'G4', 'E5', 'D5', 'C5', 'A4', 'G4', 'E4', 'G4', 'A4', 'C5', 'D5', 'E5', 'D5'], 0.22, step=STEP, bass=['C2', 'A1', 'F2', 'G2'])
 # the last shot: one more rep, on the beat, and the chord
 rep(m.at(LAST), 0.50, 118, 0.0, 0.15)

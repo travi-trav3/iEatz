@@ -1,4 +1,4 @@
-// "You train hard, then eat cereal for dinner." 12.75 seconds at 24 fps. Picture: blender/c5_gym.py.
+// "You train hard, then eat cereal for dinner." 12 seconds at 24 fps. Picture: blender/c5_gym.py.
 // Structure: a sentence of objects. Things land on a kitchen floor one at a time, heavy and even like reps, and the last word is the joke.
 // The frame takes each landing like a floor does: a small jolt, as heavy as the thing. The dinner, its card and its picture are made for this film (F-036).
 import React from 'react';
@@ -7,9 +7,9 @@ import { C, F, ramp, easeIn } from './kit.jsx';
 import { Plate } from './photoreal.jsx';
 import held from './c5held.json';
 
-export const GB_TOTAL = 306;
-const PHONE = 126, CRANE = 150, CARD = 172, LAST = 258;
-const HITS = [[18, 9], [36, 5], [54, 1.5], [90, 7], [PHONE, 4], [CARD, 2]];
+export const GB_TOTAL = 288;
+const PHONE = 100, CARD = 148, LAST = 236;
+const HITS = [[13, 9], [26, 5], [39, 1.5], [64, 7], [PHONE, 4], [CARD, 2]];
 const INK = '#17160F';
 
 const Head = ({ f, at = -20, out, top = 258, size = 104, children }) => {
@@ -26,11 +26,11 @@ export const GymBag = () => {
   return (
     <Plate film="c5" src={held[f]} frame={f} grain={0.10} vignette={0.16} scale={push} origin={f >= LAST ? '40% 50%' : '50% 55%'} shift={{ x: 0, y: jolt }}>
       <Head f={f} out={PHONE - 4}>You train hard,<br />then eat <span style={{ fontStyle: 'italic', color: '#B3261B' }}>cereal</span> for dinner.</Head>
-      <Head f={f} at={PHONE + 3} out={CARD - 10}>Tell <span style={{ fontStyle: 'italic', color: C.greenDark }}>iEatz Healthy</span><br />your goal:</Head>
-      {f >= PHONE + 10 && f < CARD - 4 && <div style={{ position: 'absolute', left: 470, top: 369, fontFamily: F.sans, fontWeight: 600, fontSize: 76, lineHeight: 1, whiteSpace: 'pre', color: C.green, opacity: 1 - ramp(f, CARD - 10, CARD - 4, easeIn) }}>{GOAL.slice(0, typed(f))}{f % 12 < 7 || typed(f) < GOAL.length ? '|' : ''}</div>}
+      <Head f={f} at={PHONE + 3} out={CARD - 10} size={92}>Tell <span style={{ fontStyle: 'italic', color: C.greenDark }}>iEatz Healthy</span> your goal.</Head>
+      {f >= PHONE + 8 && f < CARD - 4 && <div style={{ position: 'absolute', left: 74, top: 366, width: 520, paddingBottom: 10, borderBottom: `6px solid ${INK}`, fontFamily: F.sans, fontWeight: 600, fontSize: 74, lineHeight: 1, whiteSpace: 'pre', color: '#14713B', opacity: ramp(f, PHONE + 8, PHONE + 13) * (1 - ramp(f, CARD - 10, CARD - 4, easeIn)) }}>{GOAL.slice(0, typed(f))}{f % 12 < 7 || typed(f) < GOAL.length ? '|' : ' '}</div>}
       <Head f={f} at={CARD + 1} out={LAST - 5} top={318} size={112}>It adjusts your meals.</Head>
       {f >= LAST && <Head f={f} at={LAST + 1} top={264} size={108}>Cereal can go back<br />to being breakfast.</Head>}
-      {f >= LAST && <div style={{ position: 'absolute', left: 76, top: 490, fontFamily: F.sans, fontWeight: 600, fontSize: 47, color: INK, opacity: ramp(f, LAST + 12, LAST + 20) }}>Free on iOS and Android</div>}
+      {f >= LAST && <div style={{ position: 'absolute', left: 76, top: 490, fontFamily: F.sans, fontWeight: 600, fontSize: 47, color: INK, opacity: ramp(f, LAST + 12, LAST + 20) }}>iEatz Healthy is free on iOS and Android</div>}
     </Plate>
   );
 };

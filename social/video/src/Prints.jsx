@@ -175,21 +175,21 @@ const CerealSide = () => (
 );
 const BagTag = () => (
   <AbsoluteFill style={{ background: C.green, alignItems: 'center', justifyContent: 'center' }}>
-    <Mark width={176} body="#fff" handle={C.green} />
-    <div style={{ fontFamily: F.sans, fontWeight: 600, fontSize: 138, lineHeight: 0.98, letterSpacing: '-0.03em', color: '#fff', textAlign: 'center', marginTop: 44 }}>iEatz<br />Healthy</div>
+    <Mark width={170} body="#fff" handle={C.green} />
+    <div style={{ fontFamily: F.sans, fontWeight: 600, fontSize: 158, lineHeight: 0.96, letterSpacing: '-0.03em', color: '#fff', textAlign: 'center', marginTop: 34 }}>iEatz<br />Healthy</div>
   </AbsoluteFill>
 );
 // Protein worked out from the ingredients, three bowls: 1 lb of 93% lean turkey 85 g, a can of kidney beans 21, a can of tomatoes 3,
 // a cup of corn 4, half a cup of Greek yogurt 10. That is 123 g, 41 a bowl. Shown as "about 40 g" and called an estimate.
 const DinnerCard = () => (
   <AbsoluteFill style={{ background: '#FDFAF1' }}>
-    <Img src={staticFile('made/c5-turkey-chili.jpg')} style={{ position: 'absolute', left: 0, top: 0, width: 1000, height: 760, objectFit: 'cover', objectPosition: '50% 46%', filter: 'saturate(1.06) contrast(1.03) brightness(1.06)' }} />
-    <div style={{ position: 'absolute', left: 50, right: 40, top: 792 }}>
+    <Img src={staticFile('made/c5-turkey-chili.jpg')} style={{ position: 'absolute', left: 0, top: 0, width: 1000, height: 745, objectFit: 'cover', objectPosition: '50% 46%', filter: 'saturate(1.06) contrast(1.03) brightness(1.06)' }} />
+    <div style={{ position: 'absolute', left: 50, right: 40, top: 774 }}>
       <div style={{ fontFamily: F.serif, fontSize: 138, lineHeight: 0.92, letterSpacing: '-0.02em', color: INK, whiteSpace: 'nowrap' }}>Leg Day<br />Turkey Chili</div>
-      <div style={{ position: 'absolute', right: 10, top: 12, textAlign: 'right', fontFamily: F.sans, fontWeight: 600, fontSize: 66, lineHeight: 1.06, color: C.green }}>30 min</div>
-      <div style={{ fontFamily: F.sans, fontWeight: 600, fontSize: 74, lineHeight: 1.05, letterSpacing: '-0.02em', color: C.green, marginTop: 28, whiteSpace: 'nowrap' }}>about 40 g protein a bowl*</div>
-      <div style={{ fontFamily: F.sans, fontWeight: 600, fontSize: 55, lineHeight: 1.14, letterSpacing: '-0.01em', color: '#262B27', marginTop: 16, whiteSpace: 'nowrap' }}>lean turkey, kidney beans, tomatoes,<br />corn, green onion, Greek yogurt</div>
-      <div style={{ fontFamily: F.sans, fontWeight: 500, fontSize: 46, color: '#4A504B', marginTop: 12 }}>*Estimate. Recipe makes 3 bowls.</div>
+      <div style={{ position: 'absolute', right: 10, top: 12, textAlign: 'right', fontFamily: F.sans, fontWeight: 600, fontSize: 66, lineHeight: 1.06, color: '#14713B' }}>30 min</div>
+      <div style={{ fontFamily: F.sans, fontWeight: 600, fontSize: 74, lineHeight: 1.05, letterSpacing: '-0.02em', color: '#14713B', marginTop: 28, whiteSpace: 'nowrap' }}>about 40 g protein a bowl*</div>
+      <div style={{ fontFamily: F.sans, fontWeight: 600, fontSize: 55, lineHeight: 1.14, letterSpacing: '-0.01em', color: '#262B27', marginTop: 16, whiteSpace: 'nowrap' }}>ground turkey, kidney beans, corn,<br />tomatoes, green onion, Greek yogurt</div>
+      <div style={{ fontFamily: F.sans, fontWeight: 600, fontSize: 54, letterSpacing: '-0.01em', color: '#262B27', marginTop: 12 }}>*Estimate. Recipe makes 3 bowls.</div>
     </div>
   </AbsoluteFill>
 );
@@ -217,7 +217,7 @@ const All = [
   ['c3-label', 900, 420, ThrowLabel],
   ['c5-box-front', 1000, 1432, CerealFront],
   ['c5-box-side', 420, 1432, CerealSide],
-  ['c5-tag', 600, 900, BagTag],
+  ['c5-tag', 660, 829, BagTag],
   ['c5-card', 1000, 1408, DinnerCard],
 ];
 registerRoot(() => <>{All.map(([id, w, h, comp]) => <Composition key={id} id={id} component={comp} width={w} height={h} fps={24} durationInFrames={1} />)}</>);
