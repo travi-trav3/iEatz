@@ -108,6 +108,30 @@ const Tape = () => (
   </AbsoluteFill>
 );
 
+// C2, the egg carton. Dishes, cards and pictures are made for the film (F-036): the food is blender/c2_food.py.
+const RecipeCard = ({ file, name, min, needs, pos = '50% 50%' }) => (
+  <AbsoluteFill style={{ background: '#FDFBF4' }}>
+    <Img src={staticFile('made/' + file)} style={{ position: 'absolute', left: 36, top: 36, width: 928, height: 820, objectFit: 'cover', objectPosition: pos, filter: 'saturate(1.12) contrast(1.06) brightness(0.96)' }} />
+    <div style={{ position: 'absolute', left: 50, right: 30, top: 884 }}>
+      <div style={{ fontFamily: F.serif, fontSize: 118, lineHeight: 0.95, letterSpacing: '-0.015em', color: INK }}>{name.map((l) => <div key={l} style={{ whiteSpace: 'nowrap' }}>{l}</div>)}</div>
+      <div style={{ fontFamily: F.sans, fontWeight: 600, fontSize: 64, color: C.green, marginTop: 16 }}>{min}</div>
+      <div style={{ fontFamily: F.sans, fontWeight: 600, fontSize: 60, lineHeight: 1.1, color: '#262B27', marginTop: 6 }}>{needs.map((l) => <div key={l} style={{ whiteSpace: 'nowrap' }}>{l}</div>)}</div>
+    </div>
+  </AbsoluteFill>
+);
+const EggLabel = () => (
+  <AbsoluteFill style={{ background: '#EFE3C2', alignItems: 'center', justifyContent: 'center' }}>
+    <div style={{ fontFamily: F.marker, fontSize: 186, lineHeight: 1, color: '#1B1B1E', transform: 'rotate(-1.5deg) translateY(-6px)' }}>scrambled</div>
+  </AbsoluteFill>
+);
+const EggStamp = () => (
+  <AbsoluteFill style={{ background: '#fff', alignItems: 'center', justifyContent: 'center' }}>
+    <Mark width={150} body="#000" handle="#fff" />
+    <div style={{ fontFamily: F.sans, fontWeight: 600, fontSize: 150, lineHeight: 1, letterSpacing: '-0.02em', color: '#000', marginTop: 20 }}>iEatz</div>
+    <div style={{ fontFamily: F.sans, fontWeight: 600, fontSize: 92, lineHeight: 1, color: '#000', marginTop: 4 }}>Healthy</div>
+  </AbsoluteFill>
+);
+
 const P2_ITEMS = [['CHICKEN BREAST', '2'], ['BABY SPINACH', '1'], ['QUINOA', '1'], ['LEMONS', '2'], ['POTATOES', '1'], ['CHERRY TOMATOES', '1'], ['BELL PEPPERS', '4'], ['MOZZARELLA', '1'], ['PARSLEY', '1']];
 const P3_ITEMS = [['CHICKEN BREAST', '2'], ['BACON', '1'], ['BABY SPINACH', '1'], ['TOMATOES', '1'], ['OLIVE OIL', '1'], ['BREAD', '1']];
 const NOTES = [['pizza', ['pizza?'], '#F6DC58'], ['leftovers', ['leftovers'], '#F49AB0', 134], ['cereal', ['cereal'], '#8FD0EE'], ['tired', ['too', 'tired'], '#F9B25B'], ['toast', ['toast'], '#BBDD6E'], ['eggs', ['eggs', 'again'], '#F6DC58']];
@@ -123,5 +147,9 @@ const All = [
   ['p3-receipt', 800, 1380, () => <Receipt items={P3_ITEMS} />],
   ['p3-photo', 1200, 780, () => <AbsoluteFill style={{ background: '#FDFCF8', padding: 40 }}><Photo file="app-recipe-bacon-wrapped-chicken.jpg" h={700} /></AbsoluteFill>],
   ['p3-tape', 1640, 156, Tape],
+  ['c2-card-tomato', 1000, 1414, () => <RecipeCard file="c2-tomato-eggs.jpg" name={['Saucy Tomato', 'Skillet Eggs']} min="25 min" needs={['2 eggs, canned tomatoes,', 'onion, parsley']} />],
+  ['c2-card-potato', 1000, 1414, () => <RecipeCard file="c2-potato-eggs.jpg" name={['Crispy Potatoes', 'with Jammy Eggs']} min="35 min" needs={['2 eggs, potatoes,', 'onion, parsley']} />],
+  ['c2-label', 1000, 300, EggLabel],
+  ['c2-stamp', 600, 600, EggStamp],
 ];
 registerRoot(() => <>{All.map(([id, w, h, comp]) => <Composition key={id} id={id} component={comp} width={w} height={h} fps={24} durationInFrames={1} />)}</>);
