@@ -47,8 +47,8 @@ You are designing tonight's three films. Nobody renders anything in this stage.
   (a scroll down one receipt, a dolly along a shelf, a held time-lapse), not its topic.
 - **F-036 (Dec 31): dishes and food pictures may be made for the film, and no app screen or app
   photo is used until the new app is recorded.** Read F-036 before the limits below.
-- **The answer is cooked, never just opened (F-037).** Each card says which raw ingredients are seen
-  and how the film shows them becoming the dish. If the dish could pass for store-bought, drop it.
+- **It is obvious the dish was made (F-037).** Each card says how the film makes the raw ingredients
+  and what they became clear on one quick view. No dish is ruled out for looking store-bought good.
 - **No recipe repeated within the last six films.** If the real recipes run out, say so at the
   top of the file. Do not invent one and do not reuse one quietly.
 - **At most one "good intentions fail" story per batch.** Six of the first seven films are that
@@ -76,6 +76,8 @@ The scheduled Desktop session is a runner. It does no creative work.
 3. When all three sessions have ended, for every film that finished: create a draft on Instagram
    and one on TikTok through the Buffer connector, with a caption, an Instagram first comment and
    a suggested slot, and add the rows to `social/manifest/animated-shorts.json`. Drafts only.
+   Skip a film whose last review says a scrolling viewer would likely read the food as store-bought
+   (F-037), and name it in the report.
    Travis schedules. If the Buffer connector is not available, say so in the report and leave the
    files: any cloud session can draft them.
 4. Write `NIGHT-REPORT.md` (state first, then decisions, then what was not checked), commit and

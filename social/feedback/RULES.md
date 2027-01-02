@@ -186,15 +186,16 @@ See `../concepts/approved.md`.
   the concepts to choose." The notice gives, for each card, the hook, what happens on screen, how
   the app's answer appears and the main risk, in two or three short lines.
 
-- **F-037 (Jan 2 2027)** The app's answer is cooked, never just opened. Travis, on the couch film
-  (tortilla crisps with honey yogurt): "humans are not so dumb that they need an app to tell them
-  they have pita chips and dip.... if the pita chips were made from ingredients they have, then that
-  is awesome - but right now it seems like that video is telling them that the app guided them to get
-  pita chips out of a bag and a dip out of the fridge...thats not a recipe - thats a snack you bought
-  at the grocery store". How we apply it (Claude's reading): judge the picture, not the recipe. That
-  film's card listed three cooking steps and still read as store-bought. So (1) if the finished dish
-  could pass for something from a bag, tub or box, choose another dish; (2) the raw ingredients are
-  seen, and seen becoming the dish, not only typed or in small print; (3) the dish is something the
-  person would not have thought of (F-025, F-028). Applies to films, statics, pins and captions.
+- **F-037 (Jan 2 2027)** It is obvious the dish was made. The test: a reasonable viewer, in scroll
+  mode, on one quick first view, should not be likely to read the app's answer as something
+  store-bought. Travis, on the couch film (tortilla crisps with honey yogurt): "humans are not so
+  dumb that they need an app to tell them they have pita chips and dip.... if the pita chips were
+  made from ingredients they have, then that is awesome". What passes: the film and the recipe
+  clearly show the raw ingredients and what they were turned into, held long enough to take in.
+  A dish that looks good enough to be store-bought is not a problem. Travis: "if its clear that it
+  was made, then thats great and even more impressive". Do not reject a dish for its type. In the
+  couch film the recipe card had the steps but moved too fast: "a quick and first view is all we
+  have on these channels". (Same day, Travis loosened Claude's first version, which banned any dish
+  that could pass for store-bought.)
 
 _Add the next rule here as F-038._

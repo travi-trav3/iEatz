@@ -23,10 +23,11 @@ Answer in this order, briefly.
    photo, text within 40 px of the left or right edge, or text that is unreadable at phone size.
 6. **Product claim.** Flag anything that says or implies the app reads, scans or recognises a
    photo of food, a fridge or a counter. It does not. It imports receipts and takes typed input.
-7. **Cooked or opened?** If food is shown as the app's answer, say whether it looks made from
-   ingredients or looks like something from a bag, tub or box. Go by the pictures at scrolling speed,
-   not the small print. If a stranger could think "I already know I have that, why would I need an
-   app?", the verdict cannot be `SHIP`.
+7. **Made or bought?** If food is shown as the app's answer: on one quick view in scroll mode, would
+   a reasonable viewer likely think it was made from ingredients, or bought? Say what told you, and
+   whether any recipe or ingredients stay up long enough to take in. Food that looks good enough to
+   be store-bought is fine if it is clear it was made. If a viewer would likely read it as bought,
+   the verdict is `FIX`: say what would make the making clearer.
 8. **Does it look like a person made it, or a brand?** One line.
 
 Then give a verdict on its own line: `SHIP`, `FIX` (say exactly what) or `KILL` (say why the

@@ -46,8 +46,9 @@ Measure before you plan. Render one final-quality frame of your first scene and 
 3. Animate. Iterate on previews until the timing reads with the sound off.
 4. Final render. Add type, the app's real content and the sign-off in the Remotion project.
 5. Build the sound in code and mix it in. Check loudness and cue timing.
-6. Give frames only to the `creative-reviewer` agent. Fix what it finds. If it says the food could be
-   store-bought, that is an error of product truth (F-037): the film is not finished.
+6. Give frames only to the `creative-reviewer` agent. Fix what it finds. If it says a
+   scrolling viewer would likely read the food as store-bought, make the ingredients and the making
+   clearer, or hold them longer (F-037). The dish itself can stay.
 7. Then ask yourself one question: is there a change you can name that would make a stranger
    more likely to keep watching, or that fixes something untrue or unreadable? If yes, make it
    and go back to step 6.
@@ -55,7 +56,8 @@ Measure before you plan. Render one final-quality frame of your first scene and 
 Stop on a film when a review round finds no error of fact, legibility or product truth, and you
 cannot name a change of that kind. Polishing past that point is not improvement. Three review
 rounds is the ceiling: after the third, ship what you have and list what still bothers you.
-The exception is F-037: a film whose dish still looks store-bought is not drafted. Say so in the report.
+The exception is F-037: if the last review still says a scrolling viewer would likely read the food as
+store-bought, do not draft the film in Buffer. Say so in the report.
 
 A change that needs a new full render has to be worth two hours. Most improvements at that stage
 belong in the edit, the type or the sound.

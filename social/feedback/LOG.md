@@ -323,3 +323,5 @@ One entry per note or idea, newest last. Format:
 - "solid videos, sound works well for all 3."
 - On the couch film: the crisps read as pita chips from a bag and a dip from the fridge, "thats not a recipe - thats a snack you bought at the grocery store". New rule F-037, with checks added to the concept tests, `video/ROUTINE.md`, `video/OVERNIGHT-RUN.md` and the blind reviewer.
 - The couch film itself is unchanged. Its two Buffer drafts (Jan 28) should not be scheduled until it is fixed or replaced.
+- Later the same day, Travis saw the recipe card on a second look: "it just moves a little fast...so i think you were actually closer than i first assumed", but "a quick and first view is all we have on these channels". He found F-037 overcorrected ("if is too broad here"). Rewritten around his test: a reasonable viewer in scroll mode should not be likely to read it as store-bought, and a dish that is clearly made and looks store-bought good is a plus. Changed in the rule, the concept tests, the blind reviewer and the Buffer step.
+- So the couch film can keep its dish. What it needs is clearer ingredients and a longer hold on the card.
