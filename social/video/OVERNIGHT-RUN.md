@@ -46,7 +46,8 @@ Measure before you plan. Render one final-quality frame of your first scene and 
 3. Animate. Iterate on previews until the timing reads with the sound off.
 4. Final render. Add type, the app's real content and the sign-off in the Remotion project.
 5. Build the sound in code and mix it in. Check loudness and cue timing.
-6. Give frames only to the `creative-reviewer` agent. Fix what it finds.
+6. Give frames only to the `creative-reviewer` agent. Fix what it finds. If it says the food could be
+   store-bought, that is an error of product truth (F-037): the film is not finished.
 7. Then ask yourself one question: is there a change you can name that would make a stranger
    more likely to keep watching, or that fixes something untrue or unreadable? If yes, make it
    and go back to step 6.

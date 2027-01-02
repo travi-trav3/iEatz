@@ -186,4 +186,15 @@ See `../concepts/approved.md`.
   the concepts to choose." The notice gives, for each card, the hook, what happens on screen, how
   the app's answer appears and the main risk, in two or three short lines.
 
-_Add the next rule here as F-037._
+- **F-037 (Jan 2 2027)** The app's answer is cooked, never just opened. Travis, on the couch film
+  (tortilla crisps with honey yogurt): "humans are not so dumb that they need an app to tell them
+  they have pita chips and dip.... if the pita chips were made from ingredients they have, then that
+  is awesome - but right now it seems like that video is telling them that the app guided them to get
+  pita chips out of a bag and a dip out of the fridge...thats not a recipe - thats a snack you bought
+  at the grocery store". How we apply it (Claude's reading): judge the picture, not the recipe. That
+  film's card listed three cooking steps and still read as store-bought. So (1) if the finished dish
+  could pass for something from a bag, tub or box, choose another dish; (2) the raw ingredients are
+  seen, and seen becoming the dish, not only typed or in small print; (3) the dish is something the
+  person would not have thought of (F-025, F-028). Applies to films, statics, pins and captions.
+
+_Add the next rule here as F-038._

@@ -12,6 +12,9 @@ Travis said "Build them now" on Jan 1.
 
 What each film shows, what was fixed and how it was rendered: `night/2026-12-31-C2.md`, `-C3.md`, `-C5.md`.
 
+**Update, Jan 2, after Travis watched them:** "solid videos, sound works well for all 3." Hold the couch
+film: its snack reads as store-bought chips and dip (F-037).
+
 ## Before you schedule
 
 - **Listen to each film.** The sound has only been measured, never heard.

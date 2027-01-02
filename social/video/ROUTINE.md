@@ -47,6 +47,8 @@ You are designing tonight's three films. Nobody renders anything in this stage.
   (a scroll down one receipt, a dolly along a shelf, a held time-lapse), not its topic.
 - **F-036 (Dec 31): dishes and food pictures may be made for the film, and no app screen or app
   photo is used until the new app is recorded.** Read F-036 before the limits below.
+- **The answer is cooked, never just opened (F-037).** Each card says which raw ingredients are seen
+  and how the film shows them becoming the dish. If the dish could pass for store-bought, drop it.
 - **No recipe repeated within the last six films.** If the real recipes run out, say so at the
   top of the file. Do not invent one and do not reuse one quietly.
 - **At most one "good intentions fail" story per batch.** Six of the first seven films are that

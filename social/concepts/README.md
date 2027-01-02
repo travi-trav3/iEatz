@@ -43,6 +43,8 @@ Why it could miss: reads as a list of jokes with the app bolted on at slide 5
 
 - The person in it has a real problem at a real moment (6 pm, Sunday night, after the shop).
 - They could not have solved it without the app (F-025).
+- The app's answer is cooked from ingredients we see, and could not pass for something out of a bag,
+  tub or box (F-037). Chips and dip is a snack they bought, not a recipe.
 - The joke, if there is one, is about them, not about the product.
 - It is not a repeat of something in `approved.md` from the last four weeks (F-024).
 

@@ -317,4 +317,9 @@ One entry per note or idea, newest last. Format:
 - Travis kept C2, C3 and C5 on Dec 31, with no app screens and no app recipe photos. The Dec 31 run made nothing (Mac asleep). Travis, Jan 1: "Build them now". All three were built on his Mac that evening: egg carton, couch, gym bag. Notes in `video/night/`.
 - Drafted on Instagram and TikTok with the AI-generated flag set (ids in `manifest/animated-shorts.json`): gym bag Mon Jan 18 12:00 PT, egg carton Tue Jan 26 12:00, couch Thu Jan 28 12:00. Nothing is scheduled. TikTok captions say "link in the comments", so Travis posts and pins the link by hand (F-033).
 - All nine blind reviews said FIX. What was fixed and what was left is in each note. The last fixes were not blind-reviewed.
-- All dishes are made up for the films, and nobody has cooked them. Travis has not seen the films yet.
+- All dishes are made up for the films, and nobody has cooked them. Travis had not seen the films when this was written.
+
+## 2027-01-02 · Travis on the three night-run films
+- "solid videos, sound works well for all 3."
+- On the couch film: the crisps read as pita chips from a bag and a dip from the fridge, "thats not a recipe - thats a snack you bought at the grocery store". New rule F-037, with checks added to the concept tests, `video/ROUTINE.md`, `video/OVERNIGHT-RUN.md` and the blind reviewer.
+- The couch film itself is unchanged. Its two Buffer drafts (Jan 28) should not be scheduled until it is fixed or replaced.
