@@ -28,7 +28,7 @@ export const GymBag = () => {
       <Head f={f} out={PHONE - 4}>You train hard,<br />then eat <span style={{ fontStyle: 'italic', color: '#B3261B' }}>cereal</span> for dinner.</Head>
       <Head f={f} at={PHONE + 3} out={CRANE} size={92}>Tell <span style={{ fontStyle: 'italic', color: C.greenDark }}>iEatz Healthy</span> your goal.</Head>
       {f >= PHONE + 8 && f < CRANE + 6 && <div style={{ position: 'absolute', left: 74, top: 366, width: 520, paddingBottom: 10, borderBottom: `6px solid ${INK}`, fontFamily: F.sans, fontWeight: 600, fontSize: 74, lineHeight: 1, whiteSpace: 'pre', color: '#14713B', opacity: ramp(f, PHONE + 8, PHONE + 13) * (1 - ramp(f, CRANE, CRANE + 6, easeIn)) }}>{GOAL.slice(0, typed(f))}{f % 12 < 7 || typed(f) < GOAL.length ? '|' : ' '}</div>}
-      <Head f={f} at={CARD + 1} out={LAST - 5} top={318} size={112}>It adjusts your meals.</Head>
+      <Head f={f} at={CARD + 1} out={LAST - 7} top={318} size={112}>It adjusts your meals.</Head>
       {f >= LAST && <Head f={f} at={LAST + 1} top={264} size={108}>Cereal can go back<br />to being breakfast.</Head>}
       {f >= LAST && <div style={{ position: 'absolute', left: 76, top: 490, fontFamily: F.sans, fontWeight: 600, fontSize: 47, color: INK, opacity: ramp(f, LAST + 12, LAST + 20) }}>iEatz Healthy is free on iOS and Android</div>}
     </Plate>
