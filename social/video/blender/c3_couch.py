@@ -144,7 +144,7 @@ def slab(w, l, r, t, z0, name, m, ease=0.0012):
         if k: fs += [((k - 1) * N + i, (k - 1) * N + (i + 1) % N, k * N + (i + 1) % N, k * N + i) for i in range(N)]
     fs += [tuple(range(N))[::-1], tuple((len(lev) - 1) * N + i for i in range(N))]; return mesh(name, pts, fs, m, ph, 30)
 slab(pw, pl, 0.011, pt, 0, 'phone', body_m)
-glassm = mat('screen', (0.006, 0.007, 0.008), 0.06, **{'Coat Weight': 1.0, 'Coat Roughness': 0.02}); n, l = glassm.node_tree.nodes, glassm.node_tree.links
+glassm = mat('screen', (0.006, 0.007, 0.008), 0.42, **{'Specular IOR Level': 0.3}); n, l = glassm.node_tree.nodes, glassm.node_tree.links
 g_ = n.new('ShaderNodeTexGradient'); sc_ = n.new('ShaderNodeMapping'); sc_.inputs['Rotation'].default_value = (0, 0, -1.25); sc_.inputs['Scale'].default_value = (7.5, 7.5, 1); sc_.inputs['Location'].default_value = (0.5, 0.5, 0); l.new(n.new('ShaderNodeTexCoord').outputs['Object'], sc_.inputs['Vector']); l.new(sc_.outputs[0], g_.inputs['Vector'])
 rr_ = ramp_by(glassm, g_.outputs[0], [(0.05, (0.10, 0.50, 0.24)), (0.5, (0.45, 0.85, 0.52)), (1.0, (1.0, 0.86, 0.52))], None); l.new(rr_.outputs[0], n['Principled BSDF'].inputs['Emission Color']); GLOW = n['Principled BSDF'].inputs['Emission Strength']
 slab(pw - 0.005, pl - 0.005, 0.009, 0.0004, pt + 0.0001, 'screen', glassm, 0)
@@ -154,7 +154,7 @@ PL.visible_camera = False
 
 # ---- the card ----
 CW, CH = 0.138, 0.198; face_y = lambda z: min(D[f'back{k}_v'][(np.abs(D[f'back{k}_v'][:, 2] - z) < 0.02) & (np.abs(D[f'back{k}_v'][:, 0]) < 0.11), 1].min() for k in (0,))
-card_g = group((0, 0, 0)); cs = sheet('card', CW, CH, picture('snack card', 'c3-card.png', 0.7, 0.0, 0.16), card_g, lambda u, v: 0.0020 * (2 * u - 1) ** 2, thick=0.0006); cs.data.materials[0].node_tree.nodes['Principled BSDF'].inputs['Specular IOR Level'].default_value = 0.2; cs.location = (0, 0, CH / 2)
+card_g = group((0, 0, 0)); cs = sheet('card', CW, CH, picture('snack card', 'c3-card.png', 0.7, 0.0, 0.24), card_g, lambda u, v: 0.0020 * (2 * u - 1) ** 2, thick=0.0006); cs.data.materials[0].node_tree.nodes['Principled BSDF'].inputs['Specular IOR Level'].default_value = 0.2; cs.location = (0, 0, CH / 2)
 yt = face_y(0.17); yb = yt - 0.050; zb = ph.location.z + 0.0095; LEAN = math.atan2(yt - yb, 0.18); HOME = Vector((0.0, yb - 0.003, zb)); CARDMID = HOME + Vector((0, math.sin(LEAN) * CH / 2, math.cos(LEAN) * CH / 2))
 print('card', HOME[:], 'lean', math.degrees(LEAN), 'label', LABEL, 'phone', ph.location[:], 'throw', D['throw_v'].min(0), D['throw_v'].max(0), flush=True)
 
@@ -163,6 +163,7 @@ TVL = area((-0.25, -2.6, 0.35), (0, 0, 0.15), 1, 1.1, (0.50, 0.70, 1.0), 0.62)
 area((1.45, -0.25, 0.62), (0.0, -0.1, 0.05), 13.0, 0.26, (1.0, 0.62, 0.30)); area((1.1, 0.35, 1.25), (0.2, 0.62, 0.9), 3.0, 0.35, (1.0, 0.64, 0.34)); area((-1.5, -0.8, 1.6), (0, 0, 0.1), 2.0, 1.2, (0.55, 0.68, 0.95))
 world((0.35, 0.45, 0.65), 0.05); scene.view_settings.exposure = 0.58
 WARM = area((0.45, -1.1, 0.75), (0.05, -0.45, 0), 1, 0.35, (1.0, 0.88, 0.74))           # comes up only for the full bowl and the label
+KEYL = area((-0.34, -0.75, 0.50), CARDMID, 1, 0.45, (1.0, 0.93, 0.82))                # a soft light that comes up as the card lands, so the food on it reads
 cam = camera(50); cam.data.dof.use_dof = True
 rl = np.random.RandomState(7); CUTS = [0]
 while CUTS[-1] < END: CUTS.append(CUTS[-1] + int(rl.randint(8, 22)))
@@ -200,9 +201,10 @@ def state(f, lv=None):
     label.hide_render = not full
     for o in ph.children: o.hide_render = full
     for o in dip_g.children: o.hide_render = not full
-    on = 0 if f < LIT else min(1, (f - LIT + 1) / 3); GLOW.default_value = 0.62 * on; PL.data.energy = 0.9 * on * (1 - 0.72 * smooth((f - CARD + 22) / 20)); PL.hide_render = on == 0 or full
+    on = 0 if f < LIT else min(1, (f - LIT + 1) / 3); GLOW.default_value = 0.62 * on; PL.data.energy = 0.9 * on * (1 - smooth((f - CARD + 22) / 20)); PL.hide_render = on == 0 or f >= CARD - 2
     lv = TV[f] if lv is None else lv; dim = 0.55 if full else 1 - 0.72 * smooth((f - LIT) / 14); TVL.data.energy = 60 * (LO + (HI - LO) * lv) * dim; TVL.data.color = (0.46 + 0.12 * lv, 0.68 + 0.05 * lv, 1.0)
     WARM.data.energy = 11.0; WARM.hide_render = not full
+    KEYL.data.energy = 2.1 * smooth((f - CARD + 9) / 12); KEYL.hide_render = f < CARD - 8 or full
     k = min(1, max(0, (f - CARD + 9) / 9)); cs.hide_render = f < CARD - 9 or full; t = max(0, f - CARD) / 24; fall = (1 - k ** 1.8); card_g.location = HOME + Vector((0.03 * fall, -0.10 * fall, 0.34 * fall)); card_g.rotation_euler = (-LEAN + 0.30 * fall + 0.035 * math.exp(-t * 11) * math.sin(t * 38), 0, 0.10 * fall + 0.022)
 
 

@@ -34,15 +34,15 @@ export const Couch = () => {
   return (
     <Plate film="c3" src={s ? s[0] : f} frame={f} grain={0.12} vignette={0.3} scale={push} origin={s ? s[3] : '50% 50%'} over={s ? { src: s[0] + 1, opacity: tv[f] } : null}>
       <Head f={f} out={L3 + 2}>You both said<br />there is nothing to eat.</Head>
-      <Say f={f} at={L1} top={690} tint={LEFT}>“What do we have?”</Say>
-      <Say f={f} at={L2} top={800} tint={RIGHT} right>“Nothing.”</Say>
-      <Say f={f} at={L3} top={910} tint={LEFT}>“You look.”</Say>
-      <Say f={f} at={L4} top={1020} tint={RIGHT} right>“You look.”</Say>
-      <Head f={f} at={LIT + 5} out={CARD - 9}>Type what is there<br />into <span style={{ fontStyle: 'italic', color: C.mint }}>iEatz Healthy.</span></Head>
-      {f >= LIT + 14 && f < CARD - 3 && <div style={{ position: 'absolute', left: 74, top: 535, fontFamily: F.sans, fontWeight: 600, fontSize: 66, lineHeight: 1.16, whiteSpace: 'pre', color: C.white, textShadow: SHADOW, opacity: 1 - ramp(f, CARD - 9, CARD - 3, easeIn) }}>{WORDS.slice(0, typed(f))}{f % 12 < 7 || typed(f) < WORDS.length ? '|' : ''}</div>}
-      <Head f={f} at={CARD - 1} out={LAST - 6} top={262} size={96}>You can make it right now,<br />from what is there.</Head>
-      {f >= LAST && <Head f={f} at={LAST + 2} top={256} size={120}>It was never nothing.</Head>}
-      {f >= LAST && <div style={{ position: 'absolute', left: 76, top: 382, fontFamily: F.sans, fontWeight: 600, fontSize: 50, color: C.white, textShadow: SHADOW, opacity: ramp(f, LAST + 12, LAST + 20) }}>Free on iOS and Android</div>}
+      <Say f={f} at={L1} top={732} tint={LEFT}>“What do we have?”</Say>
+      <Say f={f} at={L2} top={838} tint={RIGHT} right>“Nothing.”</Say>
+      <Say f={f} at={L3} top={944} tint={LEFT}>“You look.”</Say>
+      <Say f={f} at={L4} top={1050} tint={RIGHT} right>“You look.”</Say>
+      <Head f={f} at={LIT + 5} out={CARD - 15}>Type what you’ve got<br />into <span style={{ fontStyle: 'italic', color: C.mint }}>iEatz Healthy.</span></Head>
+      {f >= LIT + 14 && f < CARD - 9 && <div style={{ position: 'absolute', left: 74, top: 535, fontFamily: F.sans, fontWeight: 600, fontSize: 66, lineHeight: 1.16, whiteSpace: 'pre', color: C.white, textShadow: SHADOW, opacity: 1 - ramp(f, CARD - 15, CARD - 9, easeIn) }}>{WORDS.slice(0, typed(f))}{f % 12 < 7 || typed(f) < WORDS.length ? '|' : ''}</div>}
+      <Head f={f} at={CARD - 1} out={LAST - 6} top={262} size={96}>You can make it right now<br />from what is already there.</Head>
+      {f >= LAST && <Head f={f} at={LAST + 2} top={296} size={114}>It was never nothing.</Head>}
+      {f >= LAST && <div style={{ position: 'absolute', left: 76, top: 414, fontFamily: F.sans, fontWeight: 600, fontSize: 47, color: C.white, textShadow: SHADOW, opacity: ramp(f, LAST + 12, LAST + 20) }}>Free on iOS and Android</div>}
     </Plate>
   );
 };

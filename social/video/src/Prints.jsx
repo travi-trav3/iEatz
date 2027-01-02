@@ -140,7 +140,7 @@ const SnackCard = () => (
       <div style={{ fontFamily: F.serif, fontSize: 124, lineHeight: 0.93, letterSpacing: '-0.015em', color: INK, whiteSpace: 'nowrap' }}>Cinnamon<br />Tortilla Crisps</div>
       <div style={{ position: 'absolute', right: 14, top: 0, textAlign: 'right', fontFamily: F.sans, fontWeight: 600, fontSize: 62, lineHeight: 1.06, color: C.green }}>snack for two<br />15 min</div>
       <div style={{ fontFamily: F.sans, fontWeight: 600, fontSize: 59, lineHeight: 1.2, color: '#262B27', marginTop: 40, letterSpacing: '-0.01em', whiteSpace: 'nowrap' }}>
-        {['Brush tortillas with honey butter.', 'Dust with cinnamon and cut up.', 'Bake until crisp. Dip in yogurt.'].map((t, i) => <div key={t} style={{ display: 'flex' }}><span style={{ color: C.tomato, width: 52, flexShrink: 0 }}>{i + 1}</span>{t}</div>)}
+        {['Brush tortillas with honey butter.', 'Dust with cinnamon and cut up.', 'Bake crisp. Dip in honey yogurt.'].map((t, i) => <div key={t} style={{ display: 'flex' }}><span style={{ color: C.tomato, width: 52, flexShrink: 0 }}>{i + 1}</span>{t}</div>)}
       </div>
     </div>
   </AbsoluteFill>
