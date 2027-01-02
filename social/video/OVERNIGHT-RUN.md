@@ -55,6 +55,7 @@ Measure before you plan. Render one final-quality frame of your first scene and 
 Stop on a film when a review round finds no error of fact, legibility or product truth, and you
 cannot name a change of that kind. Polishing past that point is not improvement. Three review
 rounds is the ceiling: after the third, ship what you have and list what still bothers you.
+The exception is F-037: a film whose dish still looks store-bought is not drafted. Say so in the report.
 
 A change that needs a new full render has to be worth two hours. Most improvements at that stage
 belong in the edit, the type or the sound.
