@@ -117,7 +117,7 @@ LEAVE = dict(FL=P1, ML=P2, MR=P3, BL=P4, BR=P5)
 # ---- labels and cards ----
 tape = picture('tape label', 'c2-label.png', 0.7); labels = []
 LROT = (0.05, -0.05, 0.035)
-for (x, y), at, rz, z, tip in (((-P, -P), L1, 0.05, 0.0475, 24), ((-P, 0), L2, -0.05, 0.0625, 36), ((P, 0), L3, 0.035, 0.0625, 36)):        # propped on the posts so the whole word shows
+for (x, y), at, rz, z, tip in (((-P, -P), L1, 0.05, 0.0475, 24), ((-P, -0.004), L2, -0.05, 0.0550, 30), ((P, -0.004), L3, 0.035, 0.0550, 30)):        # propped on the posts so the whole word shows
     g = group((x, y, z), (0, 0, rz)); s = sheet('label', 0.0880, 0.0264, tape, g, lambda u, v: 0.0012 * (2 * u - 1) ** 2, thick=0.0003); s.rotation_euler = (math.radians(-90 + tip), 0, 0); labels.append((g, s, at, Vector(g.location)))
 cards = []
 for x, f_, at, rz in ((-0.0468, 'c2-card-tomato.png', C1, 0.018), (0.0478, 'c2-card-potato.png', C2, -0.014)):
@@ -147,6 +147,14 @@ onion((-0.019, -0.206, 0), (0.22, 0.20, 0.4), 0.0355, 2)
 spud = bumpy(mottled(mat('potato skin', (0.5, 0.33, 0.17), 0.72), (0.33, 0.190, 0.088), (0.48, 0.305, 0.155), 95), 'ShaderNodeTexNoise', 260, 0.5, 0.0012)
 
 
+n, l = spud.node_tree.nodes, spud.node_tree.links; pb = n['Principled BSDF']; prev = pb.inputs['Base Color'].links[0].from_socket
+for sc_, lo_, hi_, amt, c_ in ((330, 0.62, 0.70, 0.75, (0.13, 0.065, 0.028)), (38, 0.50, 0.72, 0.55, (0.24, 0.135, 0.062)), (900, 0.56, 0.72, 0.35, (0.62, 0.45, 0.27))):
+    tx, mr, mx = texture(spud, 'ShaderNodeTexNoise', sc_), n.new('ShaderNodeMapRange'), n.new('ShaderNodeMixRGB'); tx.inputs['Detail'].default_value = 6
+    mr.inputs['From Min'].default_value, mr.inputs['From Max'].default_value, mr.inputs['To Max'].default_value = lo_, hi_, amt
+    l.new(tx.outputs[0], mr.inputs['Value']); l.new(mr.outputs[0], mx.inputs[0]); l.new(prev, mx.inputs[1]); mx.inputs[2].default_value = (*c_, 1); prev = mx.outputs[0]
+l.new(prev, pb.inputs['Base Color'])
+
+
 def potato(loc, rot, size, seed):
     bpy.ops.mesh.primitive_uv_sphere_add(segments=96, ring_count=64, radius=1); o = bpy.context.object; sv = Vector((seed * 3.3, 1, 2)); eyes = [Vector((random.gauss(0, 1), random.gauss(0, 1), random.gauss(0, 1))).normalized() for _ in range(11)]
     for v in o.data.vertices:
@@ -156,15 +164,15 @@ def potato(loc, rot, size, seed):
 
 
 potato((0.052, -0.203, 0), (0.1, 0.1, 0.5), (0.042, 0.030, 0.026), 1); potato((0.114, -0.216, 0), (0.0, 0.2, -0.7), (0.040, 0.031, 0.027), 2); potato((0.044, -0.262, 0), (0.2, 0.0, -0.2), (0.044, 0.030, 0.027), 3)
-herb = mottled(mat('parsley', (0.05, 0.16, 0.02), 0.62, **{'Subsurface Weight': 0.2, 'Subsurface Scale': 0.002}), (0.040, 0.125, 0.014), (0.13, 0.27, 0.045), 160)
+herb = mottled(mat('parsley', (0.05, 0.16, 0.02), 0.62, **{'Subsurface Weight': 0.2, 'Subsurface Scale': 0.002}), (0.020, 0.080, 0.010), (0.095, 0.215, 0.030), 110)
 
 
 def parsley(c, nrm, s, seed):
     pts, fs = [(0, 0, 0)], []; N, R = 54, 5
     for j in range(1, R + 1):
         for i in range(N):
-            a = math.tau * i / N; t = a - math.pi / 2; e_ = (j / R) ** 2; q = j / R * (0.62 + 0.38 * abs(math.cos(2.5 * t)) ** 0.7) * (1 + 0.16 * math.sin(17 * a + seed))
-            pts.append((q * math.cos(a) * s, q * math.sin(a) * s, s * (0.34 * e_ * math.sin(9 * a + seed) + 0.16 * e_ * math.sin(5 * a + 2 * seed) + 0.25 * e_))); k_ = (i + 1) % N; b = 1 + (j - 1) * N
+            a = math.tau * i / N; t = a - math.pi / 2; e_ = (j / R) ** 2; ca = Vector((math.cos(a), math.sin(a), seed * 0.37)); q = j / R * (0.80 + 0.75 * noise.noise(ca * 1.9) + 0.16 * math.sin(13 * a + seed) + 0.25 * noise.noise(ca * 5))
+            pts.append((q * math.cos(a) * s, q * math.sin(a) * s, s * e_ * (0.95 * noise.noise(ca * 3.1 + Vector((7, 0, 0))) + 0.50 * math.sin(7 * a + seed + 3 * noise.noise(ca)) + 0.2))); k_ = (i + 1) % N; b = 1 + (j - 1) * N
             fs.append((0, b + i, b + k_) if j == 1 else (b - N + i, b + i, b + k_, b - N + k_))
     o = mesh('parsley', pts, fs, herb); o.location = c; o.rotation_mode = 'QUATERNION'; o.rotation_quaternion = nrm.to_track_quat('Z', 'Y') @ Quaternion((0, 0, 1), seed * 1.3)
 
@@ -177,7 +185,7 @@ for i in range(26):                                                          # a
         for q in range(6): b = math.tau * q / 6; pts.append(c + Vector((0, math.cos(b), math.sin(b))) * 0.0009); 
         if j: fs += [((j - 1) * 6 + q, (j - 1) * 6 + (q + 1) % 6, j * 6 + (q + 1) % 6, j * 6 + q) for q in range(6)]
     mesh('stem', pts, fs, stem_green)
-    for s_ in range(9): parsley(tip + Vector((random.gauss(0, 0.009), random.gauss(0, 0.008), random.uniform(0, 0.014))), Vector((random.gauss(0, 0.5), random.gauss(-0.2, 0.5), 1)), random.uniform(0.0035, 0.0062), i * 9 + s_)
+    for s_ in range(17): parsley(tip + Vector((random.gauss(0, 0.009), random.gauss(0, 0.008), random.uniform(0, 0.014))), Vector((random.gauss(0, 0.8), random.gauss(-0.2, 0.8), 0.8)), random.uniform(0.0034, 0.0068), i * 17 + s_)
 
 # ---- light: a window on the left, morning ----
 area((-0.95, -0.42, 0.80), (0, 0.04, 0.08), 27, 0.34, (1, 0.91, 0.78)); area((-0.6, 0.9, 0.9), (0, 0, 0.05), 7, 0.4, (1, 0.92, 0.80)); area((0.9, -1.1, 1.0), (0, 0, 0.08), 8, 1.3, (0.86, 0.93, 1)); area((0.25, -1.3, 0.35), (0.03, 0, 0.0), 2.6, 0.6, (1, 0.96, 0.90)); area((-0.5, 0.95, 1.2), (-0.1, 1.42, 0.5), 5, 0.3, (1, 0.88, 0.70))

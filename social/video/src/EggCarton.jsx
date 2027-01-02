@@ -47,7 +47,7 @@ export const EggCarton = () => {
         <div style={{ fontFamily: F.serif, fontSize: 176, lineHeight: 0.96, letterSpacing: '-0.02em', whiteSpace: 'nowrap', paddingTop: 90 }}>Type what you have<br />into <span style={{ fontStyle: 'italic', color: C.greenDark }}>iEatz Healthy.</span></div>
         <div style={{ fontFamily: F.sans, fontWeight: 600, fontSize: 92, lineHeight: 1.14, whiteSpace: 'pre', marginTop: 44 }}>{WORDS.slice(0, typed(f))}{f % 12 < 7 || typed(f) < WORDS.length ? '|' : ''}</div>
       </Printed>}
-      <Over f={f} at={C1 - 2} out={P5 + 1}>iEatz writes the recipe.</Over>
+      <Over f={f} at={C1 - 2} out={P5 + 1}>iEatz Healthy writes the recipe.</Over>
       <Over f={f} at={C2 - 2} out={254}>Then it writes another one.</Over>
       {f >= END - 4 && <Printed on="front" f={f} w={1400} h={186} opacity={ramp(f, END - 4, END + 5) * 0.95}>
         <div style={{ position: 'absolute', right: 8, top: 8, width: 812, textAlign: 'center', whiteSpace: 'nowrap' }}>
