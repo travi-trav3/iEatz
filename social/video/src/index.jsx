@@ -9,6 +9,7 @@ import { SauceShelf, SS_TOTAL } from './SauceShelf.jsx';
 import { FridgePlan, FP_TOTAL } from './FridgePlan.jsx';
 import { SinceNoon, SN_TOTAL } from './SinceNoon.jsx';
 import { EggCarton, EC_TOTAL } from './EggCarton.jsx';
+import { Couch, CO_TOTAL } from './Couch.jsx';
 import { FPS3D } from './photoreal.jsx';
 
 // One composition per short. 1080x1920, 30 fps. Render:
@@ -27,6 +28,7 @@ const Root = () => (
     <Composition id="FridgePlan" component={FridgePlan} durationInFrames={FP_TOTAL} fps={FPS3D} width={1080} height={1920} />
     <Composition id="SinceNoon" component={SinceNoon} durationInFrames={SN_TOTAL} fps={FPS3D} width={1080} height={1920} />
     <Composition id="EggCarton" component={EggCarton} durationInFrames={EC_TOTAL} fps={FPS3D} width={1080} height={1920} />
+    <Composition id="Couch" component={Couch} durationInFrames={CO_TOTAL} fps={FPS3D} width={1080} height={1920} />
   </>
 );
 

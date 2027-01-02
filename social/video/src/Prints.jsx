@@ -132,6 +132,26 @@ const EggStamp = () => (
   </AbsoluteFill>
 );
 
+// C3, the couch. The snack, its card and its picture are made for the film: the food is blender/c3_food.py.
+const SnackCard = () => (
+  <AbsoluteFill style={{ background: '#FDFAF1' }}>
+    <Img src={staticFile('made/c3-tortilla-crisps.jpg')} style={{ position: 'absolute', left: 0, top: 0, width: 1000, height: 800, objectFit: 'cover', objectPosition: '50% 60%', filter: 'saturate(1.10) contrast(1.02) brightness(1.08)' }} />
+    <div style={{ position: 'absolute', left: 54, right: 40, top: 834 }}>
+      <div style={{ fontFamily: F.serif, fontSize: 124, lineHeight: 0.93, letterSpacing: '-0.015em', color: INK, whiteSpace: 'nowrap' }}>Cinnamon<br />Tortilla Crisps</div>
+      <div style={{ position: 'absolute', right: 14, top: 0, textAlign: 'right', fontFamily: F.sans, fontWeight: 600, fontSize: 62, lineHeight: 1.06, color: C.green }}>snack for two<br />15 min</div>
+      <div style={{ fontFamily: F.sans, fontWeight: 600, fontSize: 59, lineHeight: 1.2, color: '#262B27', marginTop: 40, letterSpacing: '-0.01em', whiteSpace: 'nowrap' }}>
+        {['Brush tortillas with honey butter.', 'Dust with cinnamon and cut up.', 'Bake until crisp. Dip in yogurt.'].map((t, i) => <div key={t} style={{ display: 'flex' }}><span style={{ color: C.tomato, width: 52, flexShrink: 0 }}>{i + 1}</span>{t}</div>)}
+      </div>
+    </div>
+  </AbsoluteFill>
+);
+const ThrowLabel = () => (
+  <AbsoluteFill style={{ background: C.green, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 30 }}>
+    <div style={{ position: 'absolute', inset: 22, border: '5px dashed rgba(255,255,255,0.55)' }} />
+    <Mark width={112} body="#fff" handle={C.green} /><div style={{ fontFamily: F.sans, fontWeight: 600, fontSize: 132, lineHeight: 0.98, letterSpacing: '-0.02em', color: '#fff' }}>iEatz<br />Healthy</div>
+  </AbsoluteFill>
+);
+
 const P2_ITEMS = [['CHICKEN BREAST', '2'], ['BABY SPINACH', '1'], ['QUINOA', '1'], ['LEMONS', '2'], ['POTATOES', '1'], ['CHERRY TOMATOES', '1'], ['BELL PEPPERS', '4'], ['MOZZARELLA', '1'], ['PARSLEY', '1']];
 const P3_ITEMS = [['CHICKEN BREAST', '2'], ['BACON', '1'], ['BABY SPINACH', '1'], ['TOMATOES', '1'], ['OLIVE OIL', '1'], ['BREAD', '1']];
 const NOTES = [['pizza', ['pizza?'], '#F6DC58'], ['leftovers', ['leftovers'], '#F49AB0', 134], ['cereal', ['cereal'], '#8FD0EE'], ['tired', ['too', 'tired'], '#F9B25B'], ['toast', ['toast'], '#BBDD6E'], ['eggs', ['eggs', 'again'], '#F6DC58']];
@@ -151,5 +171,7 @@ const All = [
   ['c2-card-potato', 1000, 1414, () => <RecipeCard file="c2-potato-eggs.jpg" name={['Crispy Potatoes', 'with Jammy Eggs']} min="35 min" needs={['2 eggs, potatoes,', 'onion, parsley']} />],
   ['c2-label', 1000, 300, EggLabel],
   ['c2-stamp', 600, 600, EggStamp],
+  ['c3-card', 1000, 1434, SnackCard],
+  ['c3-label', 900, 420, ThrowLabel],
 ];
 registerRoot(() => <>{All.map(([id, w, h, comp]) => <Composition key={id} id={id} component={comp} width={w} height={h} fps={24} durationInFrames={1} />)}</>);
