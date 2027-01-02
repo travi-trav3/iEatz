@@ -6,7 +6,7 @@ import kit
 from kit import *
 
 kit.FPS = 24
-BELT, SHAKER, TOWEL, CEREAL, PHONE, CRANE, CARD, LAST, T = 13, 26, 39, 64, 100, 126, 148, 236, 288 / 24
+BELT, SHAKER, TOWEL, CEREAL, PHONE, CRANE, CARD, LAST, T = 13, 26, 39, 64, 100, 140, 162, 250, 302 / 24
 GOAL = 'gain muscle'
 m = Mix(T); r2 = np.random.RandomState(8)
 air = band(rs.randn(m.n), 90, 900); m.L += air * 0.004; m.R += np.roll(air, 700) * 0.004

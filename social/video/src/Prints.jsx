@@ -187,9 +187,9 @@ const DinnerCard = () => (
     <div style={{ position: 'absolute', left: 50, right: 40, top: 774 }}>
       <div style={{ fontFamily: F.serif, fontSize: 138, lineHeight: 0.92, letterSpacing: '-0.02em', color: INK, whiteSpace: 'nowrap' }}>Leg Day<br />Turkey Chili</div>
       <div style={{ position: 'absolute', right: 10, top: 12, textAlign: 'right', fontFamily: F.sans, fontWeight: 600, fontSize: 66, lineHeight: 1.06, color: '#14713B' }}>30 min</div>
-      <div style={{ fontFamily: F.sans, fontWeight: 600, fontSize: 74, lineHeight: 1.05, letterSpacing: '-0.02em', color: '#14713B', marginTop: 28, whiteSpace: 'nowrap' }}>about 40 g protein a bowl*</div>
+      <div style={{ fontFamily: F.sans, fontWeight: 600, fontSize: 69, lineHeight: 1.1, letterSpacing: '-0.02em', color: '#14713B', marginTop: 28, whiteSpace: 'nowrap' }}>about 40 g protein a serving*</div>
       <div style={{ fontFamily: F.sans, fontWeight: 600, fontSize: 55, lineHeight: 1.14, letterSpacing: '-0.01em', color: '#262B27', marginTop: 16, whiteSpace: 'nowrap' }}>ground turkey, kidney beans, corn,<br />tomatoes, green onion, Greek yogurt</div>
-      <div style={{ fontFamily: F.sans, fontWeight: 600, fontSize: 54, letterSpacing: '-0.01em', color: '#262B27', marginTop: 12 }}>*Estimate. Recipe makes 3 bowls.</div>
+      <div style={{ fontFamily: F.sans, fontWeight: 600, fontSize: 54, letterSpacing: '-0.01em', color: '#262B27', marginTop: 12 }}>*Estimate. Recipe serves 3.</div>
     </div>
   </AbsoluteFill>
 );

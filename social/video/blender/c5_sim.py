@@ -37,7 +37,8 @@ def clear(): [bpy.data.objects.remove(o) for o in list(scene.objects)]
 path = os.path.join(args.out, 'gym.npz'); out = dict(np.load(path)) if os.path.exists(path) else {}; t0 = time.time()
 if not ONLY or 'bag' in ONLY:
     # the bag: canvas blown up from the inside, sagging under its own weight, with things in it pushing out
-    bag, r0 = soft_box('bag', (0.42, 0.215, 0.21), 0.0068, (*BAG, 0.125)); cloth(bag, float(os.environ.get('PB', 230)), -0.025, float(os.environ.get('TB', 30)), 2.0, float(os.environ.get('MB', 0.10)))
+    bag, r0 = soft_box('bag', (0.42, 0.215, 0.21), 0.0068, (*BAG, 0.109)); cloth(bag, float(os.environ.get('PB', 230)), -0.025, float(os.environ.get('TB', 30)), 2.0, float(os.environ.get('MB', 0.10)))
+    vg = bag.vertex_groups.new(name='pin'); vg.add([int(i) for i in np.where(r0[:, 2] < -0.1049)[0]], 1.0, 'REPLACE'); bag.modifiers['cloth'].settings.vertex_group_mass = 'pin'        # a stiff board in the bottom
     solid(box('floor', (3, 3, 0.1), (0, 0, -0.05), paper, 0), 0.002)
     for p, r in (((-0.14, -0.05, 0.10), 0.075), ((0.13, -0.035, 0.085), 0.08), ((0.0, 0.03, 0.07), 0.07)):        # shoes and a jumper
         bpy.ops.mesh.primitive_uv_sphere_add(segments=32, ring_count=20, radius=r); s = bpy.context.object; s.location = (BAG[0] + p[0], BAG[1] + p[1], p[2]); solid(s, 0.004, 5)

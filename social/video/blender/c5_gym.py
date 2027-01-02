@@ -87,8 +87,8 @@ def _web(m, lo, hi):
 _web(web, (0.42, 0.385, 0.315), (0.80, 0.765, 0.67))
 SX = 0.105; HANDLE = []
 for side in (0, 1):                                                          # two straps come up the sides and meet over the top as the handles
-    A = lambda a: a if side == 0 else math.pi - a; up = np.radians(np.linspace(-38, 62, 60))
-    legs = [[skin(BC.x + sx * SX, A(a), 0.0022)[0] for a in up] for sx in (-1, 1)]; p0, p1 = np.array(legs[0][-1]), np.array(legs[1][-1]); d0 = np.array(legs[0][-1]) - np.array(legs[0][-8]); d0 /= np.linalg.norm(d0); d1 = np.array(legs[1][-1]) - np.array(legs[1][-8]); d1 /= np.linalg.norm(d1)
+    A = lambda a: a if side == 0 else math.pi - a; up = np.radians(np.linspace(-72, 62, 90))
+    legs = [[q_ for q_ in (skin(BC.x + sx * SX, A(a), 0.0022)[0] for a in up) if q_.z > 0.0045] for sx in (-1, 1)]; p0, p1 = np.array(legs[0][-1]), np.array(legs[1][-1]); d0 = np.array(legs[0][-1]) - np.array(legs[0][-8]); d0 /= np.linalg.norm(d0); d1 = np.array(legs[1][-1]) - np.array(legs[1][-8]); d1 /= np.linalg.norm(d1)
     lean = np.array([0, -0.035 if side == 0 else 0.004, 0.0]); rise = 0.105 if side == 0 else 0.128; q0, q1 = p0 + d0 * 0.03 + np.array([0.012, 0, rise]) + lean, p1 + d1 * 0.03 + np.array([-0.012, 0, rise]) + lean; t = np.linspace(0, 1, 70)[1:-1, None]; arc = (1 - t) ** 3 * p0 + 3 * (1 - t) ** 2 * t * q0 + 3 * (1 - t) * t * t * q1 + t ** 3 * p1
     P = relax(even(np.concatenate([legs[0], arc, np.array(legs[1])[::-1]]), 260), 10); T = np.gradient(P, axis=0); T /= np.linalg.norm(T, axis=1)[:, None]; flat = np.array([[1.0, 0, 0]] * len(P)); out_ = np.array([0, -1.0 if side == 0 else 1.0, 0.35]); S = np.cross(T, np.tile(out_, (len(P), 1))); S *= np.sign(S @ np.array([1.0, 0, 0.0]) + 1e-6)[:, None]
     for k in range(1, len(S)):
@@ -103,7 +103,7 @@ def zipper(P, side):
         vs += [p + off + nn * 0.0030 + t * a * 0.0009 + s * b * 0.0026 + nn * c * 0.0008 for a, b, c in cb]; fs += [[b0 + i for i in f] for f in ((0, 3, 2, 1), (4, 5, 6, 7), (0, 1, 5, 4), (1, 2, 6, 5), (2, 3, 7, 6), (3, 0, 4, 7))]
     z = npmesh('teeth', vs, fs, steel); z.data.polygons.foreach_set('use_smooth', np.zeros(len(fs), bool)); return Q
 xs = np.linspace(BAGV[:, 0].min() + 0.035, BAGV[:, 0].max() - 0.035, 90); zipper([skin(x, math.radians(93), 0.0015)[0] for x in xs], [(0, 1.0, 0.02)])
-fx = np.linspace(BC.x - SX + 0.022, BC.x + SX - 0.022, 40); FZ = zipper([skin(x, math.radians(20), 0.0012)[0] for x in fx], [(0, -0.3, 1.0)])      # a pocket between the straps
+fx = np.linspace(BC.x - SX + 0.022, BC.x + SX - 0.022, 40); nz = skin(BC.x, math.radians(20))[1]; FZ = zipper([skin(x, math.radians(20), 0.0022)[0] for x in fx], [tuple(Vector((1, 0, 0)).cross(nz).normalized() * (1 if Vector((1, 0, 0)).cross(nz).z > 0 else -1))])      # a pocket between the straps
 pl = box('puller', (0.008, 0.0022, 0.026), (0, 0, 0), steel, 0.001); pl.location = Vector(FZ[4]) + Vector((0.002, -0.0055, -0.014)); pl.rotation_euler = (-0.10, 0, 0.0)
 cord = mat('piping', (0.010, 0.028, 0.10), 0.6)
 for end in (-1, 1):                                                          # piped seams round both ends
@@ -230,7 +230,7 @@ def thing(f, at, g, pts, base, yaw, tilt0, ax0, spin, hz, damp, scale=1.0, bounc
     seat(g, pts, base, yw, a, ax, fall(t, bounce=bounce), scale); return seen
 
 
-WIDE, TOPV, TAGV = (1.96, 13.0, (0.022, -0.05, 0.146), 44, 8.0, 0.0), (0.765, 82.0, (0.0, -0.400, 0.0), 44, 11, 0.0), (1.95, 11.0, (0.046, 0.03, 0.206), 50, 9, -0.02)
+WIDE, TOPV, TAGV = (1.96, 13.0, (0.022, -0.05, 0.146), 44, 8.0, 0.0), (0.765, 82.0, (0.0, -0.400, 0.0), 44, 11, 0.0), (2.14, 11.0, (0.030, 0.03, 0.215), 50, 9, -0.02)
 
 
 def view(v):
@@ -252,7 +252,7 @@ def state(f):
     hide(box_g, not thing(f, CEREAL, box_g, BOXPTS, (CX, CY), -0.10, 0.17, 1.4, 0.2, 3.0, 4.2, 1, 0.006))
     op = 0.25 + 0.75 * smooth((f - CEREAL) / 5) + 0.10 * math.exp(-max(0, f - CEREAL - 5) / 5) * math.sin(max(0, f - CEREAL - 5) * 1.3)
     for (piv, rz, h_), a in zip(FLAPS, (1.95, 1.55, 1.15, 1.35)): piv.rotation_euler = (a * op, 0, rz)
-    hide(ph, not thing(f, PHONE, ph, PHP, (PX, PY), 0.13, 0.34, 0.6, 1.2, 3.0, 3.2, 1, 0.014) or last); hide(tag_g, not last)
+    hide(ph, not thing(f, PHONE, ph, PHP, (PX, PY), 0.13 + math.pi, 0.34, 0.6, 1.2, 3.0, 3.2, 1, 0.014) or last); hide(tag_g, not last)
     on = min(1, max(0, (f - PHONE - 4) / 3)) * (0 if last else 1); GLOW.default_value = 26 * on
     i = f - TOWEL + LANDED; towel.hide_render = i < 2
     for kb, j in ((KA, i - 1), (KB, i + 1), (towel.data.shape_keys.key_blocks['now'], i), (towel.data.shape_keys.key_blocks[0], i)): kb.data.foreach_set('co', TWV[min(len(TWV) - 1, max(0, j))].ravel())
